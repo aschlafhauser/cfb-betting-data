@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "cfb-frozen-pre-kickoff-v2",
+  "snapshotType": "frozen-pre-kickoff",
+  "sport": "CFB",
+  "season": 2026,
+  "week": 13,
+  "canonicalGameId": "ESPN-401856757",
+  "matchup": "Auburn at Alabama",
+  "kickoff": "2026-11-29T00:30:00.000Z",
+  "frozenAt": "2026-11-28T19:24:30.806Z",
+  "minutesBeforeKickoff": 305.5,
+  "immutable": true,
+  "market": {
+    "spread": "Alabama -14",
+    "total": 51.5,
+    "moneyline": "Auburn +455 / Alabama -625",
+    "source": "ESPN DraftKings",
+    "observedAt": "2026-11-28T19:24:30.405Z"
+  },
+  "models": {
+    "marketCalibratedFair": "Alabama -15",
+    "marketCalibratedHomeMargin": 14.776735507376573,
+    "marketCalibratedEdge": 0.7767355073765732,
+    "independentFair": "Alabama -10",
+    "independentHomeMargin": 9.776239736017091,
+    "independentEdge": 4.223760263982909,
+    "independentSide": "Auburn",
+    "ensembleFair": "Alabama -12",
+    "ensembleHomeMargin": 12.026462833128857,
+    "ensembleEdge": 1.973537166871143,
+    "selectedModel": "ensemble",
+    "governedFair": "Alabama -12",
+    "governedTotal": 51.5
+  },
+  "shadowModels": {
+    "version": "market-anchor-candidate-v1",
+    "researchOnly": true,
+    "promoted": false,
+    "inputDates": {
+      "fpi": "2026-11-28T19:22:00.036Z",
+      "phil": "2026-11-22",
+      "metrics": "2026-11-28T19:22:00.003Z",
+      "live": "2026-09-06T08:41:55-05:00"
+    },
+    "computedAt": "2026-11-28T19:22:40.241Z",
+    "marketAnchorCandidate": {
+      "homeMargin": 14.776735507376573
+    },
+    "ensembleAnchorCandidate": {
+      "homeMargin": 12.026462833128857
+    }
+  },
+  "modelComputation": {
+    "version": "1.2-input-integrity",
+    "computedAt": "2026-11-28T19:22:40.241Z",
+    "inputDates": {
+      "fpi": "2026-11-28T19:22:00.036Z",
+      "phil": "2026-11-22",
+      "metrics": "2026-11-28T19:22:00.003Z",
+      "live": "2026-09-06T08:41:55-05:00"
+    },
+    "marketAnchorSource": "preserved-named-market-model",
+    "comparableCoverage": true
+  },
+  "marketModelAnchor": {
+    "baseHomeMargin": 14,
+    "source": "selected-week-opening-market",
+    "sourceMarket": "Alabama -14",
+    "sourceObservedAt": "2026-11-22T04:24:07.613Z",
+    "calibrationStatus": "prospective-week-initialization"
+  },
+  "decision": {
+    "stage": "deep-dive-complete-source-limited",
+    "priority": "low",
+    "action": "PASS/WATCH pending Bet Activation Gate",
+    "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET AVAILABLE",
+    "finalExecutableEdge": null
+  },
+  "availability": {
+    "injuryStatus": null,
+    "weather": null
+  },
+  "provenance": {
+    "boardUpdatedAt": "2026-11-28T19:24:30.405Z",
+    "runtimePersistence": {
+      "status": "ACTIVE",
+      "source": "https://cfb-betting-intelligence.netlify.app/",
+      "capturedAt": "2026-11-28T19:24:30.405Z",
+      "selectedWeek": "Week 13",
+      "modelPromotion": {
+        "marketCount": 65,
+        "independentCount": 65,
+        "ensembleCount": 65,
+        "rejected": 0
+      },
+      "renderedRowCount": 69,
+      "deepDiveCompleteCount": 69,
+      "deepDiveFullEvidenceCount": 0,
+      "deepDiveSourceLimitedCount": 69
+    }
+  },
+  "governance": "Immutable prospective snapshot written before kickoff. Never overwrite or reconstruct after kickoff."
+}
