@@ -1,6 +1,6 @@
 {
   "week": 14,
-  "updatedAt": "2026-11-29T09:21:55.095Z",
+  "updatedAt": "2026-11-29T09:25:34.235Z",
   "marketSource": "CBS Sports Week 2 boards + targeted current-book cross-checks; complete slate sourced from current Week 2 schedule feed",
   "scheduleCoverage": {
     "completeSlate": true,
@@ -11,7 +11,7 @@
     "scheduleHydrationError": null,
     "marketGameCount": 9,
     "deepDiveCompleteCount": 10,
-    "note": "Canonical Week 14 refreshed from one ESPN snapshot: schedule=10; priced markets=9. Fresh indicative CBS fallback quotes retain their own source and timestamp. Missing quotes remain null and are never carried forward as a mixed snapshot.",
+    "note": "Canonical Week 14: schedule=10/10; completed research=10/10; full-evidence=0; source-limited=10.",
     "deepDiveFullEvidenceCount": 0,
     "deepDiveSourceLimitedCount": 10,
     "marketSnapshotAt": "2026-11-29T09:21:55.095Z"
@@ -31,12 +31,12 @@
       "currentMoneyline": "Jacksonville State +425 / Liberty -575",
       "marketSource": "ESPN Draft Kings",
       "modelSpread": "Liberty -10.5",
-      "modelTotal": 52.5,
-      "modelEdgeMagnitude": 2.861411439772086,
+      "modelTotal": null,
+      "modelEdgeMagnitude": 2.979221439772086,
       "finalExecutableEdge": null,
-      "independentFootballFair": "Liberty -7.5",
-      "independentFootballHomeMargin": 7.266933446935135,
-      "independentFootballEdge": 6.233066553064865,
+      "independentFootballFair": "Liberty -7",
+      "independentFootballHomeMargin": 7.052733446935135,
+      "independentFootballEdge": 6.447266553064865,
       "independentFootballSide": "Jacksonville State",
       "independentFootballConfidence": "High",
       "priority": "low",
@@ -55,8 +55,8 @@
         "sourceObservedAt": "2026-11-29T04:24:50.316Z",
         "calibrationStatus": "prospective-week-initialization"
       },
-      "modelLean": "Lean Liberty",
-      "modelGrade": "Watch",
+      "modelLean": null,
+      "modelGrade": null,
       "modelComponents": {
         "base": 13.5,
         "power": 0.10535714285714284,
@@ -321,9 +321,10 @@
           "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
           "totalImpact": 0
         },
-        "sourceValid": true
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
       },
-      "modelHomeMargin": 10.638588560227914,
+      "modelHomeMargin": 10.520778560227914,
       "spreadLean": "Jacksonville State",
       "selectedModel": "ensemble",
       "shadowModels": {
@@ -331,26 +332,26 @@
         "researchOnly": true,
         "promoted": false,
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
-        "computedAt": "2026-11-29T08:24:49.425Z",
+        "computedAt": "2026-11-29T09:22:37.050Z",
         "marketAnchorCandidate": {
           "homeMargin": 14.759500365363536
         },
         "ensembleAnchorCandidate": {
-          "homeMargin": 10.638588560227914
+          "homeMargin": 10.520778560227914
         }
       },
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-11-29T08:24:49.425Z",
+        "computedAt": "2026-11-29T09:22:37.050Z",
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": "preserved-named-market-model",
@@ -383,9 +384,9 @@
           }
         },
         "independent": {
-          "fair": "Liberty -7.5",
-          "homeMargin": 7.266933446935135,
-          "edge": 6.233066553064865,
+          "fair": "Liberty -7",
+          "homeMargin": 7.052733446935135,
+          "edge": 6.447266553064865,
           "side": "Jacksonville State",
           "confidence": "High",
           "modelVersion": "1.2-input-integrity",
@@ -398,7 +399,7 @@
               },
               {
                 "name": "ESPN FPI",
-                "margin": 12.401,
+                "margin": 11.789000000000001,
                 "weight": 0.35
               },
               {
@@ -412,20 +413,20 @@
         },
         "ensemble": {
           "fair": "Liberty -10.5",
-          "homeMargin": 10.638588560227914,
-          "edge": 2.861411439772086,
+          "homeMargin": 10.520778560227914,
+          "edge": 2.979221439772086,
           "side": "Jacksonville State",
           "confidence": "Medium",
           "modelVersion": "1.2-input-integrity",
           "components": {
-            "independent": 7.266933446935135,
+            "independent": 7.052733446935135,
             "marketCalibrated": 14.759500365363536,
             "independentWeight": 0.55,
             "marketWeight": 0.44999999999999996,
             "agreement": false
           },
           "tags": [],
-          "decisionScore": 2.861411439772086
+          "decisionScore": 2.979221439772086
         }
       },
       "marketUpdatedAt": "2026-11-29T09:21:55.095Z",
@@ -442,13 +443,13 @@
       "currentTotal": 50.5,
       "currentMoneyline": "Louisiana Tech +130 / Georgia Southern -155",
       "marketSource": "ESPN Draft Kings",
-      "modelSpread": "Georgia Southern -2",
-      "modelTotal": 50,
-      "modelEdgeMagnitude": 1.6068544298736884,
+      "modelSpread": "Georgia Southern -3",
+      "modelTotal": null,
+      "modelEdgeMagnitude": 0.6385444298736882,
       "finalExecutableEdge": null,
-      "independentFootballFair": "Georgia Southern -1.5",
-      "independentFootballHomeMargin": 1.286757055858419,
-      "independentFootballEdge": 2.213242944141581,
+      "independentFootballFair": "Georgia Southern -3",
+      "independentFootballHomeMargin": 2.900607055858419,
+      "independentFootballEdge": 0.5993929441415808,
       "independentFootballSide": "Louisiana Tech",
       "independentFootballConfidence": "High",
       "priority": "low",
@@ -467,8 +468,8 @@
         "sourceObservedAt": "2026-11-29T04:24:50.319Z",
         "calibrationStatus": "prospective-week-initialization"
       },
-      "modelLean": "Lean Louisiana Tech",
-      "modelGrade": "Watch",
+      "modelLean": null,
+      "modelGrade": null,
       "modelComponents": {
         "base": 3.5,
         "power": -0.18571428571428567,
@@ -733,9 +734,10 @@
           "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
           "totalImpact": 0
         },
-        "sourceValid": true
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
       },
-      "modelHomeMargin": 1.8931455701263116,
+      "modelHomeMargin": 2.861455570126312,
       "spreadLean": "Louisiana Tech",
       "selectedModel": "ensemble",
       "shadowModels": {
@@ -743,26 +745,26 @@
         "researchOnly": true,
         "promoted": false,
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
-        "computedAt": "2026-11-29T08:24:49.434Z",
+        "computedAt": "2026-11-29T09:22:37.060Z",
         "marketAnchorCandidate": {
           "homeMargin": 2.8027283415281503
         },
         "ensembleAnchorCandidate": {
-          "homeMargin": 1.8931455701263116
+          "homeMargin": 2.861455570126312
         }
       },
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-11-29T08:24:49.434Z",
+        "computedAt": "2026-11-29T09:22:37.060Z",
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": "preserved-named-market-model",
@@ -795,9 +797,9 @@
           }
         },
         "independent": {
-          "fair": "Georgia Southern -1.5",
-          "homeMargin": 1.286757055858419,
-          "edge": 2.213242944141581,
+          "fair": "Georgia Southern -3",
+          "homeMargin": 2.900607055858419,
+          "edge": 0.5993929441415808,
           "side": "Louisiana Tech",
           "confidence": "High",
           "modelVersion": "1.2-input-integrity",
@@ -810,7 +812,7 @@
               },
               {
                 "name": "ESPN FPI",
-                "margin": 0.20600000000000018,
+                "margin": 4.817,
                 "weight": 0.35
               },
               {
@@ -823,25 +825,24 @@
           }
         },
         "ensemble": {
-          "fair": "Georgia Southern -2",
-          "homeMargin": 1.8931455701263116,
-          "edge": 1.6068544298736884,
+          "fair": "Georgia Southern -3",
+          "homeMargin": 2.861455570126312,
+          "edge": 0.6385444298736882,
           "side": "Louisiana Tech",
           "confidence": "High",
           "modelVersion": "1.2-input-integrity",
           "components": {
-            "independent": 1.286757055858419,
+            "independent": 2.900607055858419,
             "marketCalibrated": 2.8027283415281503,
             "independentWeight": 0.6,
             "marketWeight": 0.4,
             "agreement": true
           },
           "tags": [
-            "Competitive-Game Edge",
             "Key-Number Cross",
             "Model Consensus"
           ],
-          "decisionScore": 3.1603624044459
+          "decisionScore": 1.9790242044458997
         }
       },
       "marketUpdatedAt": "2026-11-29T09:21:55.095Z",
@@ -858,13 +859,13 @@
       "currentTotal": 60.5,
       "currentMoneyline": "Texas Tech +120 / Utah -142",
       "marketSource": "ESPN Draft Kings",
-      "modelSpread": "Texas Tech -2.5",
-      "modelTotal": 60,
-      "modelEdgeMagnitude": 4.793704611881745,
+      "modelSpread": "Texas Tech -2",
+      "modelTotal": null,
+      "modelEdgeMagnitude": 4.724789611881745,
       "finalExecutableEdge": null,
       "independentFootballFair": "Texas Tech -6",
-      "independentFootballHomeMargin": -6.214210386268655,
-      "independentFootballEdge": 8.714210386268654,
+      "independentFootballHomeMargin": -6.088910386268655,
+      "independentFootballEdge": 8.588910386268655,
       "independentFootballSide": "Texas Tech",
       "independentFootballConfidence": "High",
       "priority": "low",
@@ -883,8 +884,8 @@
         "sourceObservedAt": "2026-11-29T04:24:50.320Z",
         "calibrationStatus": "prospective-week-initialization"
       },
-      "modelLean": "Lean Texas Tech",
-      "modelGrade": "Watch",
+      "modelLean": null,
+      "modelGrade": null,
       "modelComponents": {
         "base": 2.5,
         "power": -0.014166666666666754,
@@ -1149,9 +1150,10 @@
           "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
           "totalImpact": 0
         },
-        "sourceValid": true
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
       },
-      "modelHomeMargin": -2.293704611881745,
+      "modelHomeMargin": -2.2247896118817447,
       "spreadLean": "Texas Tech",
       "selectedModel": "ensemble",
       "shadowModels": {
@@ -1159,26 +1161,26 @@
         "researchOnly": true,
         "promoted": false,
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
-        "computedAt": "2026-11-29T08:24:49.434Z",
+        "computedAt": "2026-11-29T09:22:37.060Z",
         "marketAnchorCandidate": {
           "homeMargin": 2.4980246679244793
         },
         "ensembleAnchorCandidate": {
-          "homeMargin": -2.293704611881745
+          "homeMargin": -2.2247896118817447
         }
       },
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-11-29T08:24:49.434Z",
+        "computedAt": "2026-11-29T09:22:37.060Z",
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": "preserved-named-market-model",
@@ -1212,8 +1214,8 @@
         },
         "independent": {
           "fair": "Texas Tech -6",
-          "homeMargin": -6.214210386268655,
-          "edge": 8.714210386268654,
+          "homeMargin": -6.088910386268655,
+          "edge": 8.588910386268655,
           "side": "Texas Tech",
           "confidence": "High",
           "modelVersion": "1.2-input-integrity",
@@ -1226,7 +1228,7 @@
               },
               {
                 "name": "ESPN FPI",
-                "margin": 1.8100000000000023,
+                "margin": 2.168000000000003,
                 "weight": 0.35
               },
               {
@@ -1239,14 +1241,14 @@
           }
         },
         "ensemble": {
-          "fair": "Texas Tech -2.5",
-          "homeMargin": -2.293704611881745,
-          "edge": 4.793704611881745,
+          "fair": "Texas Tech -2",
+          "homeMargin": -2.2247896118817447,
+          "edge": 4.724789611881745,
           "side": "Texas Tech",
           "confidence": "Medium",
           "modelVersion": "1.2-input-integrity",
           "components": {
-            "independent": -6.214210386268655,
+            "independent": -6.088910386268655,
             "marketCalibrated": 2.4980246679244793,
             "independentWeight": 0.55,
             "marketWeight": 0.44999999999999996,
@@ -1256,7 +1258,7 @@
             "Winner Flip",
             "Competitive-Game Edge"
           ],
-          "decisionScore": 7.348319626495729
+          "decisionScore": 7.264243326495729
         }
       },
       "marketUpdatedAt": "2026-11-29T09:21:55.095Z",
@@ -1274,12 +1276,12 @@
       "currentMoneyline": "San Diego State +525 / Boise State -750",
       "marketSource": "ESPN Draft Kings",
       "modelSpread": "Boise State -11",
-      "modelTotal": 58,
-      "modelEdgeMagnitude": 5.46804328501633,
+      "modelTotal": null,
+      "modelEdgeMagnitude": 5.457333285016329,
       "finalExecutableEdge": null,
       "independentFootballFair": "Boise State -9",
-      "independentFootballHomeMargin": 9.038211364172229,
-      "independentFootballEdge": 7.461788635827771,
+      "independentFootballHomeMargin": 9.05606136417223,
+      "independentFootballEdge": 7.44393863582777,
       "independentFootballSide": "San Diego State",
       "independentFootballConfidence": "High",
       "priority": "low",
@@ -1298,8 +1300,8 @@
         "sourceObservedAt": "2026-11-29T04:24:50.323Z",
         "calibrationStatus": "prospective-week-initialization"
       },
-      "modelLean": "San Diego State ATS",
-      "modelGrade": "B+",
+      "modelLean": null,
+      "modelGrade": null,
       "modelComponents": {
         "base": 14.5,
         "power": 0.24380952380952378,
@@ -1564,9 +1566,10 @@
           "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
           "totalImpact": 0
         },
-        "sourceValid": true
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
       },
-      "modelHomeMargin": 11.03195671498367,
+      "modelHomeMargin": 11.042666714983671,
       "spreadLean": "San Diego State",
       "selectedModel": "ensemble",
       "shadowModels": {
@@ -1574,26 +1577,26 @@
         "researchOnly": true,
         "promoted": false,
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
-        "computedAt": "2026-11-29T08:24:49.445Z",
+        "computedAt": "2026-11-29T09:22:37.073Z",
         "marketAnchorCandidate": {
           "homeMargin": 16.022574741200827
         },
         "ensembleAnchorCandidate": {
-          "homeMargin": 12.181174883835098
+          "homeMargin": 12.190992383835098
         }
       },
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-11-29T08:24:49.445Z",
+        "computedAt": "2026-11-29T09:22:37.073Z",
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": "preserved-named-market-model",
@@ -1627,8 +1630,8 @@
         },
         "independent": {
           "fair": "Boise State -9",
-          "homeMargin": 9.038211364172229,
-          "edge": 7.461788635827771,
+          "homeMargin": 9.05606136417223,
+          "edge": 7.44393863582777,
           "side": "San Diego State",
           "confidence": "High",
           "modelVersion": "1.2-input-integrity",
@@ -1641,7 +1644,7 @@
               },
               {
                 "name": "ESPN FPI",
-                "margin": 18.134999999999998,
+                "margin": 18.186,
                 "weight": 0.35
               },
               {
@@ -1655,13 +1658,13 @@
         },
         "ensemble": {
           "fair": "Boise State -11",
-          "homeMargin": 11.03195671498367,
-          "edge": 5.46804328501633,
+          "homeMargin": 11.042666714983671,
+          "edge": 5.457333285016329,
           "side": "San Diego State",
           "confidence": "High",
           "modelVersion": "1.2-input-integrity",
           "components": {
-            "independent": 9.038211364172229,
+            "independent": 9.05606136417223,
             "marketCalibrated": 14.02257474120083,
             "independentWeight": 0.6,
             "marketWeight": 0.4,
@@ -1670,7 +1673,7 @@
           "tags": [
             "Model Consensus"
           ],
-          "decisionScore": 6.01804328501633
+          "decisionScore": 6.007333285016329
         }
       },
       "marketUpdatedAt": "2026-11-29T09:21:55.095Z",
@@ -1723,11 +1726,11 @@
       "shadowModels": null,
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-11-29T08:24:49.447Z",
+        "computedAt": "2026-11-29T09:22:37.075Z",
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": null,
@@ -1754,14 +1757,14 @@
       "currentTotal": 58.5,
       "currentMoneyline": "Wake Forest +120 / Miami -142",
       "marketSource": "ESPN Draft Kings",
-      "modelSpread": "Miami -3.5",
-      "modelTotal": 58.5,
-      "modelEdgeMagnitude": 0.2674157405219484,
+      "modelSpread": "Miami -3",
+      "modelTotal": null,
+      "modelEdgeMagnitude": 0.13709324052194827,
       "finalExecutableEdge": null,
       "independentFootballFair": "Miami -3",
-      "independentFootballHomeMargin": 3.2263076140489417,
-      "independentFootballEdge": 0.22630761404894173,
-      "independentFootballSide": "Miami",
+      "independentFootballHomeMargin": 2.9893576140489406,
+      "independentFootballEdge": 0.010642385951059374,
+      "independentFootballSide": "Wake Forest",
       "independentFootballConfidence": "High",
       "priority": "low",
       "stage": "deep-dive-complete-source-limited",
@@ -1779,8 +1782,8 @@
         "sourceObservedAt": "2026-11-29T04:24:50.325Z",
         "calibrationStatus": "prospective-week-initialization"
       },
-      "modelLean": "Lean Miami",
-      "modelGrade": "Watch",
+      "modelLean": null,
+      "modelGrade": null,
       "modelComponents": {
         "base": 3,
         "power": 0.3989285714285714,
@@ -2045,9 +2048,10 @@
           "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
           "totalImpact": 0
         },
-        "sourceValid": true
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
       },
-      "modelHomeMargin": 3.2674157405219484,
+      "modelHomeMargin": 3.1370932405219483,
       "spreadLean": "Miami",
       "selectedModel": "ensemble",
       "shadowModels": {
@@ -2055,26 +2059,26 @@
         "researchOnly": true,
         "promoted": false,
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
-        "computedAt": "2026-11-29T08:24:49.447Z",
+        "computedAt": "2026-11-29T09:22:37.076Z",
         "marketAnchorCandidate": {
           "homeMargin": 3.3176590062111795
         },
         "ensembleAnchorCandidate": {
-          "homeMargin": 3.2674157405219484
+          "homeMargin": 3.1370932405219483
         }
       },
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-11-29T08:24:49.447Z",
+        "computedAt": "2026-11-29T09:22:37.076Z",
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": "preserved-named-market-model",
@@ -2108,9 +2112,9 @@
         },
         "independent": {
           "fair": "Miami -3",
-          "homeMargin": 3.2263076140489417,
-          "edge": 0.22630761404894173,
-          "side": "Miami",
+          "homeMargin": 2.9893576140489406,
+          "edge": 0.010642385951059374,
+          "side": "Wake Forest",
           "confidence": "High",
           "modelVersion": "1.2-input-integrity",
           "components": {
@@ -2122,7 +2126,7 @@
               },
               {
                 "name": "ESPN FPI",
-                "margin": 4.060000000000002,
+                "margin": 3.382999999999999,
                 "weight": 0.35
               },
               {
@@ -2135,21 +2139,21 @@
           }
         },
         "ensemble": {
-          "fair": "Miami -3.5",
-          "homeMargin": 3.2674157405219484,
-          "edge": 0.2674157405219484,
+          "fair": "Miami -3",
+          "homeMargin": 3.1370932405219483,
+          "edge": 0.13709324052194827,
           "side": "Miami",
           "confidence": "Medium",
           "modelVersion": "1.2-input-integrity",
           "components": {
-            "independent": 3.2263076140489417,
+            "independent": 2.9893576140489406,
             "marketCalibrated": 3.3176590062111795,
             "independentWeight": 0.55,
             "marketWeight": 0.44999999999999996,
             "agreement": false
           },
           "tags": [],
-          "decisionScore": 0.32624720343677704
+          "decisionScore": 0.16725375343677687
         }
       },
       "marketUpdatedAt": "2026-11-29T09:21:55.095Z",
@@ -2167,12 +2171,12 @@
       "currentMoneyline": "Toledo -265 / Buffalo +215",
       "marketSource": "ESPN Draft Kings",
       "modelSpread": "Toledo -6",
-      "modelTotal": 49,
-      "modelEdgeMagnitude": 1.04388097884517,
+      "modelTotal": null,
+      "modelEdgeMagnitude": 1.0327159788451699,
       "finalExecutableEdge": null,
       "independentFootballFair": "Toledo -5",
-      "independentFootballHomeMargin": -5.069028323814134,
-      "independentFootballEdge": 1.930971676185866,
+      "independentFootballHomeMargin": -5.089328323814135,
+      "independentFootballEdge": 1.9106716761858653,
       "independentFootballSide": "Buffalo",
       "independentFootballConfidence": "High",
       "priority": "low",
@@ -2191,8 +2195,8 @@
         "sourceObservedAt": "2026-11-29T04:24:50.327Z",
         "calibrationStatus": "prospective-week-initialization"
       },
-      "modelLean": "Lean Toledo",
-      "modelGrade": "Watch",
+      "modelLean": null,
+      "modelGrade": null,
       "modelComponents": {
         "base": -7,
         "power": -0.1266666666666666,
@@ -2457,9 +2461,10 @@
           "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
           "totalImpact": 0
         },
-        "sourceValid": true
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
       },
-      "modelHomeMargin": -5.95611902115483,
+      "modelHomeMargin": -5.96728402115483,
       "spreadLean": "Buffalo",
       "selectedModel": "ensemble",
       "shadowModels": {
@@ -2467,26 +2472,26 @@
         "researchOnly": true,
         "promoted": false,
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
-        "computedAt": "2026-11-29T08:24:49.454Z",
+        "computedAt": "2026-11-29T09:22:37.083Z",
         "marketAnchorCandidate": {
           "homeMargin": -7.040340984571236
         },
         "ensembleAnchorCandidate": {
-          "homeMargin": -5.95611902115483
+          "homeMargin": -5.96728402115483
         }
       },
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-11-29T08:24:49.454Z",
+        "computedAt": "2026-11-29T09:22:37.083Z",
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": "preserved-named-market-model",
@@ -2520,8 +2525,8 @@
         },
         "independent": {
           "fair": "Toledo -5",
-          "homeMargin": -5.069028323814134,
-          "edge": 1.930971676185866,
+          "homeMargin": -5.089328323814135,
+          "edge": 1.9106716761858653,
           "side": "Buffalo",
           "confidence": "High",
           "modelVersion": "1.2-input-integrity",
@@ -2534,7 +2539,7 @@
               },
               {
                 "name": "ESPN FPI",
-                "margin": -7.305999999999999,
+                "margin": -7.364,
                 "weight": 0.35
               },
               {
@@ -2548,20 +2553,20 @@
         },
         "ensemble": {
           "fair": "Toledo -6",
-          "homeMargin": -5.95611902115483,
-          "edge": 1.04388097884517,
+          "homeMargin": -5.96728402115483,
+          "edge": 1.0327159788451699,
           "side": "Buffalo",
           "confidence": "Low",
           "modelVersion": "1.2-input-integrity",
           "components": {
-            "independent": -5.069028323814134,
+            "independent": -5.089328323814135,
             "marketCalibrated": -7.040340984571236,
             "independentWeight": 0.55,
             "marketWeight": 0.44999999999999996,
             "agreement": false
           },
           "tags": [],
-          "decisionScore": 1.2735347941911073
+          "decisionScore": 1.2599134941911072
         }
       },
       "marketUpdatedAt": "2026-11-29T09:21:55.095Z",
@@ -2579,12 +2584,12 @@
       "currentMoneyline": "Texas +245 / Georgia -305",
       "marketSource": "ESPN Draft Kings",
       "modelSpread": "Georgia -5.5",
-      "modelTotal": 44.5,
-      "modelEdgeMagnitude": 4.223388973264879,
+      "modelTotal": null,
+      "modelEdgeMagnitude": 4.011708973264879,
       "finalExecutableEdge": null,
-      "independentFootballFair": "Georgia -3",
-      "independentFootballHomeMargin": 3.023093740210707,
-      "independentFootballEdge": 6.476906259789293,
+      "independentFootballFair": "Georgia -3.5",
+      "independentFootballHomeMargin": 3.3758937402107083,
+      "independentFootballEdge": 6.124106259789292,
       "independentFootballSide": "Texas",
       "independentFootballConfidence": "High",
       "priority": "low",
@@ -2596,8 +2601,8 @@
       "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET AVAILABLE",
       "action": "PASS/WATCH pending Bet Activation Gate",
       "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward.",
-      "modelLean": "Lean Texas",
-      "modelGrade": "Watch",
+      "modelLean": null,
+      "modelGrade": null,
       "modelComponents": {
         "base": 9.5,
         "power": 0,
@@ -2862,9 +2867,10 @@
           "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
           "totalImpact": 0
         },
-        "sourceValid": true
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
       },
-      "modelHomeMargin": 5.276611026735121,
+      "modelHomeMargin": 5.488291026735121,
       "spreadLean": "Texas",
       "selectedModel": "ensemble",
       "shadowModels": {
@@ -2872,26 +2878,26 @@
         "researchOnly": true,
         "promoted": false,
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
-        "computedAt": "2026-11-29T08:24:49.464Z",
+        "computedAt": "2026-11-29T09:22:37.094Z",
         "marketAnchorCandidate": {
           "homeMargin": 8.65688695652174
         },
         "ensembleAnchorCandidate": {
-          "homeMargin": 5.276611026735121
+          "homeMargin": 5.488291026735121
         }
       },
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-11-29T08:24:49.464Z",
+        "computedAt": "2026-11-29T09:22:37.094Z",
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": "preserved-named-market-model",
@@ -2924,9 +2930,9 @@
           }
         },
         "independent": {
-          "fair": "Georgia -3",
-          "homeMargin": 3.023093740210707,
-          "edge": 6.476906259789293,
+          "fair": "Georgia -3.5",
+          "homeMargin": 3.3758937402107083,
+          "edge": 6.124106259789292,
           "side": "Texas",
           "confidence": "High",
           "modelVersion": "1.2-input-integrity",
@@ -2939,7 +2945,7 @@
               },
               {
                 "name": "ESPN FPI",
-                "margin": 3.881999999999998,
+                "margin": 4.890000000000001,
                 "weight": 0.35
               },
               {
@@ -2953,13 +2959,13 @@
         },
         "ensemble": {
           "fair": "Georgia -5.5",
-          "homeMargin": 5.276611026735121,
-          "edge": 4.223388973264879,
+          "homeMargin": 5.488291026735121,
+          "edge": 4.011708973264879,
           "side": "Texas",
           "confidence": "High",
           "modelVersion": "1.2-input-integrity",
           "components": {
-            "independent": 3.023093740210707,
+            "independent": 3.3758937402107083,
             "marketCalibrated": 8.65688695652174,
             "independentWeight": 0.6,
             "marketWeight": 0.4,
@@ -2970,7 +2976,7 @@
             "Key-Number Cross",
             "Model Consensus"
           ],
-          "decisionScore": 6.3525345473831525
+          "decisionScore": 6.094284947383152
         }
       },
       "marketUpdatedAt": "2026-11-29T09:21:55.095Z",
@@ -2995,12 +3001,12 @@
       "currentMoneyline": "North Texas +220 / UTSA -270",
       "marketSource": "ESPN Draft Kings",
       "modelSpread": "UTSA -5",
-      "modelTotal": 53,
-      "modelEdgeMagnitude": 2.5328197859302257,
+      "modelTotal": null,
+      "modelEdgeMagnitude": 2.5632347859302254,
       "finalExecutableEdge": null,
       "independentFootballFair": "UTSA -2",
-      "independentFootballHomeMargin": 1.8721075669844691,
-      "independentFootballEdge": 5.627892433015531,
+      "independentFootballHomeMargin": 1.816807566984469,
+      "independentFootballEdge": 5.683192433015531,
       "independentFootballSide": "North Texas",
       "independentFootballConfidence": "High",
       "priority": "low",
@@ -3019,8 +3025,8 @@
         "sourceObservedAt": "2026-11-29T04:24:50.332Z",
         "calibrationStatus": "prospective-week-initialization"
       },
-      "modelLean": "Lean UTSA",
-      "modelGrade": "Watch",
+      "modelLean": null,
+      "modelGrade": null,
       "modelComponents": {
         "base": 7.5,
         "power": 0.4677380952380952,
@@ -3285,9 +3291,10 @@
           "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
           "totalImpact": 0
         },
-        "sourceValid": true
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
       },
-      "modelHomeMargin": 4.967180214069774,
+      "modelHomeMargin": 4.936765214069775,
       "spreadLean": "North Texas",
       "selectedModel": "ensemble",
       "shadowModels": {
@@ -3295,26 +3302,26 @@
         "researchOnly": true,
         "promoted": false,
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
-        "computedAt": "2026-11-29T08:24:49.470Z",
+        "computedAt": "2026-11-29T09:22:37.101Z",
         "marketAnchorCandidate": {
           "homeMargin": 8.750046782729592
         },
         "ensembleAnchorCandidate": {
-          "homeMargin": 4.967180214069774
+          "homeMargin": 4.936765214069775
         }
       },
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-11-29T08:24:49.470Z",
+        "computedAt": "2026-11-29T09:22:37.101Z",
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": "preserved-named-market-model",
@@ -3348,8 +3355,8 @@
         },
         "independent": {
           "fair": "UTSA -2",
-          "homeMargin": 1.8721075669844691,
-          "edge": 5.627892433015531,
+          "homeMargin": 1.816807566984469,
+          "edge": 5.683192433015531,
           "side": "North Texas",
           "confidence": "High",
           "modelVersion": "1.2-input-integrity",
@@ -3362,7 +3369,7 @@
               },
               {
                 "name": "ESPN FPI",
-                "margin": -0.516,
+                "margin": -0.6739999999999999,
                 "weight": 0.35
               },
               {
@@ -3376,13 +3383,13 @@
         },
         "ensemble": {
           "fair": "UTSA -5",
-          "homeMargin": 4.967180214069774,
-          "edge": 2.5328197859302257,
+          "homeMargin": 4.936765214069775,
+          "edge": 2.5632347859302254,
           "side": "North Texas",
           "confidence": "Low",
           "modelVersion": "1.2-input-integrity",
           "components": {
-            "independent": 1.8721075669844691,
+            "independent": 1.816807566984469,
             "marketCalibrated": 8.750046782729592,
             "independentWeight": 0.55,
             "marketWeight": 0.44999999999999996,
@@ -3392,7 +3399,7 @@
             "Competitive-Game Edge",
             "Key-Number Cross"
           ],
-          "decisionScore": 3.740040138834875
+          "decisionScore": 3.7771464388348748
         }
       },
       "marketUpdatedAt": "2026-11-29T09:21:55.095Z",
@@ -3445,11 +3452,11 @@
       "shadowModels": null,
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-11-29T08:24:49.471Z",
+        "computedAt": "2026-11-29T09:22:37.102Z",
         "inputDates": {
-          "fpi": "2026-11-29T08:24:08.518Z",
+          "fpi": "2026-11-29T09:22:12.224Z",
           "phil": "2026-11-22",
-          "metrics": "2026-11-29T08:24:08.440Z",
+          "metrics": "2026-11-29T09:22:11.893Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": null,
@@ -3476,7 +3483,7 @@
   "runtimePersistence": {
     "status": "ACTIVE",
     "source": "https://cfb-betting-intelligence.netlify.app/",
-    "capturedAt": "2026-11-29T08:27:40.035Z",
+    "capturedAt": "2026-11-29T09:25:34.235Z",
     "selectedWeek": "Week 14",
     "modelPromotion": {
       "marketCount": 8,
@@ -3491,11 +3498,11 @@
   },
   "modelRuntime": {
     "week": 14,
-    "promotedGameCount": 8,
-    "totalPromotedGameCount": 8,
-    "independentGameCount": 8,
-    "rejectedFallbackCount": 2,
-    "generatedAt": "2026-11-29T08:24:49.146Z",
+    "promotedGameCount": 0,
+    "totalPromotedGameCount": 0,
+    "independentGameCount": 0,
+    "rejectedFallbackCount": 10,
+    "generatedAt": "2026-11-29T09:22:36.755Z",
     "status": "browser-governed-model-active",
     "note": "Only source-valid model outputs are promoted. Zero-information Pick/0.0 fallbacks are explicitly rejected; finalExecutableEdge remains separately gated."
   },
