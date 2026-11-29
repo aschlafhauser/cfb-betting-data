@@ -1,7 +1,7 @@
 // Verify production as a decision system, not merely as a rendered table.
 import { chromium } from 'playwright';
 const portal=process.env.CFB_PORTAL_URL||'https://cfb-betting-intelligence.netlify.app/';
-const expected=Number(process.env.CFB_EXPECTED_GAMES||86),minModels=Number(process.env.CFB_MIN_MEANINGFUL_MODELS||40),minMarkets=Number(process.env.CFB_MIN_MARKET_GAMES||60);
+const expected=Number(process.env.CFB_EXPECTED_GAMES||86),configuredMinModels=Number(process.env.CFB_MIN_MEANINGFUL_MODELS||40),minModels=Math.min(configuredMinModels,expected),minMarkets=Number(process.env.CFB_MIN_MARKET_GAMES||60);
 const browser=await chromium.launch({headless:true}),page=await browser.newPage();let diag=null;
 let browserErrors=[];
 page.on('pageerror',err=>browserErrors.push(String(err?.message||err)));
