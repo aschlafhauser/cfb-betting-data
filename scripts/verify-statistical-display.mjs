@@ -70,12 +70,14 @@ const live=await page.evaluate(async({allSample,fpiSample})=>{
       const p=document.getElementById('cfbMatchupStatsPanel');
       let signedId='';
       try{signedId=String(JSON.parse(p?.dataset?.signature||'[]')?.[0]||'');}catch{}
-      const panelText=p?.innerText||'';
+      // The canonical selector event owns rendering. Read the signed DOM content even
+      // when Matchup Center v2 has placed the Statistical Profile inside a collapsed
+      // disclosure; innerText is empty for correctly rendered hidden disclosure content.
+      const panelText=p?.textContent||'';
       const teamMatch=panelText.toLowerCase().includes(String(g.away).toLowerCase())&&panelText.toLowerCase().includes(String(g.home).toLowerCase());
       const selectedPanel=p&&(signedId===String(g.id)||teamMatch);
       const fpiReady=/ESPN FPI/.test(panelText)&&/FPI\s+[+-]?\d/i.test(panelText);
       if(selectedPanel&&(!requireFpi||fpiReady))return{panelText,signedId};
-      if(n===10&&typeof window.CFB_MATCHUP_CENTER_V2?.render==='function')window.CFB_MATCHUP_CENTER_V2.render();
       await sleep(100);
     }
     return null;
