@@ -1,14 +1,14 @@
 {
   "season": 2026,
   "week": 14,
-  "updatedAt": "2026-11-29T06:42:11.064Z",
+  "updatedAt": "2026-11-29T07:26:00.342Z",
   "status": "FAIL",
   "healthyDefinition": "No hard data/runtime gate may fail. Persisted live-browser, statistical-display and market-derived-integrity failures are sticky until their explicit clean verification path clears them.",
   "gates": {
     "currentWeekContent": {
       "status": "PASS-WITH-SOURCE-LIMITS",
       "blocking": false,
-      "checkedAt": "2026-11-29T06:34:27.169Z",
+      "checkedAt": "2026-11-29T07:26:00.342Z",
       "unstartedGames": 10,
       "expertContextGames": 0,
       "materialWrittenAnalysisGames": 0,
@@ -88,7 +88,7 @@
     "marketDerivedIntegrity": {
       "status": "PASS",
       "blocking": true,
-      "verifiedAt": "2026-11-29T06:34:27.123Z",
+      "verifiedAt": "2026-11-29T07:26:00.294Z",
       "artifact": "data/market-derived-integrity-2026-w14.json",
       "detail": "Independently reconciled 24 model/market arithmetic records across 8 fully comparable priced games; 1 priced games remain explicitly coverage-limited rather than receiving zero-information model fallbacks. Verified Football Independent fair invariance under market mutation and sampled rendered Ensemble fair/edge agreement."
     },
@@ -123,13 +123,12 @@
     "productionVerifier": {
       "status": "FAIL",
       "priorFailure": true,
-      "verifiedAt": "2026-11-29T06:42:11.064Z",
-      "detail": "Explicit live-browser certification failed and remains sticky until every dedicated verifier passes. Outcomes: failure failure failure."
+      "detail": "Persisted live-browser verification failure remains unresolved: Explicit live-browser certification failed and remains sticky until every dedicated verifier passes. Outcomes: failure failure failure.. This hard FAIL is sticky across ordinary manifest regeneration and may be cleared only by an explicit clean live-browser verification with zero browser/page/runtime errors."
     },
     "finalSnapshotIntegrity": {
       "status": "IN_PROGRESS",
       "blocking": false,
-      "verifiedAt": "2026-11-29T06:33:49.044Z",
+      "verifiedAt": "2026-11-29T07:25:20.559Z",
       "artifact": "data/final-snapshot-integrity-2026-w14.json",
       "validSnapshots": 0,
       "pendingBeforeKickoff": 10,
