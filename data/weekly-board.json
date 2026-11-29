@@ -1,6 +1,6 @@
 {
   "week": 14,
-  "updatedAt": "2026-11-29T04:24:05.225Z",
+  "updatedAt": "2026-11-29T04:27:46.196Z",
   "marketSource": "CBS Sports Week 2 boards + targeted current-book cross-checks; complete slate sourced from current Week 2 schedule feed",
   "scheduleCoverage": {
     "completeSlate": true,
@@ -10,8 +10,10 @@
     "scheduleHydration": "ROLLED-FORWARD",
     "scheduleHydrationError": null,
     "marketGameCount": 7,
-    "deepDiveCompleteCount": 0,
-    "note": "Governed rollover from Week 13 to Week 14. Prior-week immutable audit debt remains in prior-week artifacts and is not backfilled."
+    "deepDiveCompleteCount": 10,
+    "note": "Canonical Week 14: schedule=10/10; completed research=10/10; full-evidence=0; source-limited=10.",
+    "deepDiveFullEvidenceCount": 0,
+    "deepDiveSourceLimitedCount": 10
   },
   "governance": "Bet Activation Gate v1.1. Preseason priors preserved; conservative Week 1 opponent-adjusted team/unit updates only. No system-level weights changed. Expert Intelligence v1 is qualitative residual only. Independent Football Fair/Edge may be recorded only when genuinely emitted by the underlying engine; none is reverse-engineered here.",
   "modelStatus": "CURRENT-PERSISTED",
@@ -27,24 +29,404 @@
       "currentTotal": 52.5,
       "currentMoneyline": "Jacksonville State +410 / Liberty -550",
       "marketSource": "ESPN DraftKings",
-      "modelSpread": null,
-      "modelTotal": null,
-      "modelEdgeMagnitude": null,
+      "modelSpread": "Liberty -10.5",
+      "modelTotal": 52.5,
+      "modelEdgeMagnitude": 2.861411439772086,
       "finalExecutableEdge": null,
-      "independentFootballFair": null,
-      "independentFootballHomeMargin": null,
-      "independentFootballEdge": null,
-      "independentFootballSide": null,
-      "independentFootballConfidence": null,
+      "independentFootballFair": "Liberty -7.5",
+      "independentFootballHomeMargin": 7.266933446935135,
+      "independentFootballEdge": 6.233066553064865,
+      "independentFootballSide": "Jacksonville State",
+      "independentFootballConfidence": "High",
       "priority": "low",
-      "stage": "deep-dive-pending",
-      "deepDiveStatus": "PENDING",
-      "deepDiveEvidenceCount": 0,
-      "confidence": "pending",
+      "stage": "deep-dive-complete-source-limited",
+      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
+      "deepDiveEvidenceCount": 9,
+      "confidence": "Medium",
       "informationQuality": "market-available",
-      "thresholdStatus": "MARKET AVAILABLE · DEEP DIVE PENDING",
-      "action": "RESEARCH — Deep Dive not yet evidence-complete",
-      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward."
+      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET AVAILABLE",
+      "action": "PASS/WATCH pending Bet Activation Gate",
+      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward.",
+      "marketModelAnchor": {
+        "baseHomeMargin": 13.5,
+        "source": "selected-week-opening-market",
+        "sourceMarket": "Liberty -13.5",
+        "sourceObservedAt": "2026-11-29T04:24:50.316Z",
+        "calibrationStatus": "prospective-week-initialization"
+      },
+      "modelLean": "Lean Liberty",
+      "modelGrade": "Watch",
+      "modelComponents": {
+        "base": 13.5,
+        "power": 0.10535714285714284,
+        "units": 0.30414322250639386,
+        "confidence": 0.7550000000000001,
+        "prePhilHomeMargin": 13.909500365363536,
+        "anchorSource": "preserved-named-market-model",
+        "modelVersion": "input-integrity-v2",
+        "philInseason": {
+          "adjustment": 0.85,
+          "powerAdj": 1.2871498903909389,
+          "profileAdj": -0.21704755483885244,
+          "matchupAdj": -0.01717771892388376,
+          "profileRaw": -0.3100679354840749,
+          "matchupRaw": -0.02020908108692207,
+          "powerMargin": 18.2,
+          "philCompositeMargin": 17.965774726237264,
+          "coverage": 6,
+          "cap": 0.85,
+          "sourceDate": "2026-11-22",
+          "categoryResiduals": {
+            "agg": {
+              "home": {
+                "actual": 0.25547445255474455,
+                "expected": 0.2184770927920644,
+                "residual": 0.03699735976268015
+              },
+              "away": {
+                "actual": -0.3284671532846715,
+                "expected": -0.3792892280070413,
+                "residual": 0.05082207472236977
+              },
+              "diff": -0.013824714959689621
+            },
+            "passD": {
+              "home": {
+                "actual": 0.7518248175182481,
+                "expected": 0.1458238278766461,
+                "residual": 0.6060009896416021
+              },
+              "away": {
+                "actual": -0.0948905109489051,
+                "expected": -0.25315883873008826,
+                "residual": 0.15826832778118316
+              },
+              "diff": 0.44773266186041893
+            },
+            "offYpp": {
+              "home": {
+                "actual": 0.781021897810219,
+                "expected": 0.10720379190139637,
+                "residual": 0.6738181059088226
+              },
+              "away": {
+                "actual": 0.708029197080292,
+                "expected": -0.18611215917454318,
+                "residual": 0.8941413562548352
+              }
+            },
+            "defYpp": {
+              "home": {
+                "actual": 0.708029197080292,
+                "expected": 0.1318494534720023,
+                "residual": 0.5761797436082897
+              },
+              "away": {
+                "actual": 0.5328467153284672,
+                "expected": -0.22889849357407102,
+                "residual": 0.7617452089025382
+              }
+            },
+            "offOppYpg": {
+              "home": {
+                "actual": 0.4744525547445255,
+                "expected": 0.14024931862378692,
+                "residual": 0.3342032361207386
+              },
+              "away": {
+                "actual": 0.15328467153284672,
+                "expected": -0.2434811590978013,
+                "residual": 0.396765830630648
+              }
+            },
+            "defOppYpg": {
+              "home": {
+                "actual": 0.7956204379562044,
+                "expected": 0.1574914391668686,
+                "residual": 0.6381289987893358
+              },
+              "away": {
+                "actual": 0.35766423357664234,
+                "expected": -0.27312506769572154,
+                "residual": 0.6307893012723639
+              }
+            },
+            "st": {
+              "home": {
+                "actual": -0.15328467153284672,
+                "expected": 0.05649979081072156,
+                "residual": -0.2097844623435683
+              },
+              "away": {
+                "actual": 0.6934306569343066,
+                "expected": -0.09808699742976568,
+                "residual": 0.7915176543640723
+              },
+              "diff": -1.0013021167076406
+            }
+          },
+          "matchupDetail": {
+            "homeOffEdge": -0.08792710299371553,
+            "awayOffEdge": 0.31796161264654543,
+            "yppMatchup": -0.20294435782013048,
+            "homeOppAdjYpgEdge": -0.2965860651516253,
+            "awayOppAdjYpgEdge": -0.2413631681586878,
+            "oppAdjYpgMatchup": -0.027611448496468738,
+            "passResidualDiff": 0.44773266186041893
+          },
+          "home": {
+            "power": {
+              "start": 108,
+              "current": 123,
+              "delta": 15,
+              "team": "Liberty"
+            },
+            "agg": {
+              "rank": 52,
+              "agg": 104.42,
+              "team": "Liberty"
+            },
+            "passD": {
+              "rank": 18,
+              "yards": 195.2,
+              "att": 360,
+              "comp": 205,
+              "compPct": 56.9,
+              "td": 15,
+              "int": 10,
+              "grade": 11.7,
+              "opp": 13.01,
+              "team": "Liberty"
+            },
+            "offYpp": {
+              "rank": 16,
+              "rushAtt": 461,
+              "passAtt": 244,
+              "yards": 4681,
+              "ypp": 6.6,
+              "team": "Liberty"
+            },
+            "defYpp": {
+              "rank": 21,
+              "rushAtt": 306,
+              "passAtt": 360,
+              "yards": 3174,
+              "ypp": 4.8,
+              "team": "Liberty"
+            },
+            "offOppYpg": {
+              "rank": 37,
+              "average": 51.7,
+              "team": "Liberty"
+            },
+            "defOppYpg": {
+              "rank": 15,
+              "average": 84.3,
+              "team": "Liberty"
+            },
+            "st": {
+              "rank": 47,
+              "stIncK": 11.5,
+              "netPunts": 38.1,
+              "prOff": 4.5,
+              "oppNetP": 39.5,
+              "krOff": 23.8,
+              "oppNetKo": 40.6,
+              "netKo": 41.4,
+              "td": 0,
+              "stRating": 7.8,
+              "stRank": 80,
+              "kickerRating": 3.71,
+              "kickerRank": 15,
+              "fgTotal": "14-14",
+              "fgPct": 100,
+              "fg50Plus": "0-0",
+              "team": "Liberty"
+            }
+          },
+          "away": {
+            "power": {
+              "start": 110,
+              "current": 107,
+              "delta": -3,
+              "team": "Jacksonville St"
+            },
+            "agg": {
+              "rank": 92,
+              "agg": 95.37,
+              "team": "Jacksonville St"
+            },
+            "passD": {
+              "rank": 76,
+              "yards": 173.5,
+              "att": 302,
+              "comp": 198,
+              "compPct": 65.6,
+              "td": 12,
+              "int": 8,
+              "grade": 9.1,
+              "opp": 12.25,
+              "team": "Jacksonville St"
+            },
+            "offYpp": {
+              "rank": 21,
+              "rushAtt": 366,
+              "passAtt": 300,
+              "yards": 4275,
+              "ypp": 6.4,
+              "team": "Jacksonville St"
+            },
+            "defYpp": {
+              "rank": 33,
+              "rushAtt": 408,
+              "passAtt": 302,
+              "yards": 3559,
+              "ypp": 5,
+              "team": "Jacksonville St"
+            },
+            "offOppYpg": {
+              "rank": 59,
+              "average": 17.4,
+              "team": "Jacksonville St"
+            },
+            "defOppYpg": {
+              "rank": 45,
+              "average": 38,
+              "team": "Jacksonville St"
+            },
+            "st": {
+              "rank": 21,
+              "stIncK": 12.8,
+              "netPunts": 44.2,
+              "prOff": 11.2,
+              "oppNetP": 37.1,
+              "krOff": 25.3,
+              "oppNetKo": 39.9,
+              "netKo": 40.7,
+              "td": 2,
+              "stRating": 9.7,
+              "stRank": 22,
+              "kickerRating": 3.1,
+              "kickerRank": 44,
+              "fgTotal": "13-16",
+              "fgPct": 81,
+              "fg50Plus": "1-2",
+              "team": "Jacksonville St"
+            }
+          },
+          "baseFairHomeMargin": 13.909500365363536,
+          "adjustedFairHomeMargin": 14.759500365363536,
+          "governance": "ACTIVE_CAPPED_RESIDUAL",
+          "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
+          "totalImpact": 0
+        },
+        "sourceValid": true
+      },
+      "modelHomeMargin": 10.638588560227914,
+      "spreadLean": "Jacksonville State",
+      "selectedModel": "ensemble",
+      "shadowModels": {
+        "version": "market-anchor-candidate-v1",
+        "researchOnly": true,
+        "promoted": false,
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "computedAt": "2026-11-29T04:24:52.057Z",
+        "marketAnchorCandidate": {
+          "homeMargin": 14.759500365363536
+        },
+        "ensembleAnchorCandidate": {
+          "homeMargin": 10.638588560227914
+        }
+      },
+      "modelComputation": {
+        "version": "1.2-input-integrity",
+        "computedAt": "2026-11-29T04:24:52.057Z",
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "marketAnchorSource": "preserved-named-market-model",
+        "comparableCoverage": true
+      },
+      "marketCalibratedFair": "Liberty -15",
+      "marketCalibratedHomeMargin": 14.759500365363536,
+      "multiModel": {
+        "market": {
+          "fair": "Liberty -15",
+          "homeMargin": 14.759500365363536,
+          "edge": 1.259500365363536,
+          "side": "Liberty",
+          "confidence": "High",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "base": 13.5,
+            "power": 0.10535714285714284,
+            "units": 0.30414322250639386,
+            "anchorSource": "preserved-named-market-model",
+            "philInseason": {
+              "adjustment": 0.85,
+              "powerMargin": 18.2,
+              "powerAdj": 1.2871498903909389,
+              "profileAdj": -0.21704755483885244,
+              "matchupAdj": -0.01717771892388376,
+              "cap": 0.85,
+              "sourceDate": "2026-11-22"
+            }
+          }
+        },
+        "independent": {
+          "fair": "Liberty -7.5",
+          "homeMargin": 7.266933446935135,
+          "edge": 6.233066553064865,
+          "side": "Jacksonville State",
+          "confidence": "High",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "sources": [
+              {
+                "name": "Independent preseason/unit composite",
+                "margin": 2.956040920716113,
+                "weight": 0.45
+              },
+              {
+                "name": "ESPN FPI",
+                "margin": 12.401,
+                "weight": 0.35
+              },
+              {
+                "name": "Phil current power",
+                "margin": 7.98182516306442,
+                "weight": 0.2
+              }
+            ],
+            "opponentAdjustedLive": 0
+          }
+        },
+        "ensemble": {
+          "fair": "Liberty -10.5",
+          "homeMargin": 10.638588560227914,
+          "edge": 2.861411439772086,
+          "side": "Jacksonville State",
+          "confidence": "Medium",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "independent": 7.266933446935135,
+            "marketCalibrated": 14.759500365363536,
+            "independentWeight": 0.55,
+            "marketWeight": 0.44999999999999996,
+            "agreement": false
+          },
+          "tags": [],
+          "decisionScore": 2.861411439772086
+        }
+      }
     },
     {
       "gameId": "ESPN-401869546",
@@ -57,24 +439,408 @@
       "currentTotal": 50.5,
       "currentMoneyline": "Louisiana Tech +130 / Georgia Southern -155",
       "marketSource": "ESPN DraftKings",
-      "modelSpread": null,
-      "modelTotal": null,
-      "modelEdgeMagnitude": null,
+      "modelSpread": "Georgia Southern -2",
+      "modelTotal": 50,
+      "modelEdgeMagnitude": 1.6068544298736884,
       "finalExecutableEdge": null,
-      "independentFootballFair": null,
-      "independentFootballHomeMargin": null,
-      "independentFootballEdge": null,
-      "independentFootballSide": null,
-      "independentFootballConfidence": null,
+      "independentFootballFair": "Georgia Southern -1.5",
+      "independentFootballHomeMargin": 1.286757055858419,
+      "independentFootballEdge": 2.213242944141581,
+      "independentFootballSide": "Louisiana Tech",
+      "independentFootballConfidence": "High",
       "priority": "low",
-      "stage": "deep-dive-pending",
-      "deepDiveStatus": "PENDING",
-      "deepDiveEvidenceCount": 0,
-      "confidence": "pending",
+      "stage": "deep-dive-complete-source-limited",
+      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
+      "deepDiveEvidenceCount": 9,
+      "confidence": "High",
       "informationQuality": "market-available",
-      "thresholdStatus": "MARKET AVAILABLE · DEEP DIVE PENDING",
-      "action": "RESEARCH — Deep Dive not yet evidence-complete",
-      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward."
+      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET AVAILABLE",
+      "action": "PASS/WATCH pending Bet Activation Gate",
+      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward.",
+      "marketModelAnchor": {
+        "baseHomeMargin": 3.5,
+        "source": "selected-week-opening-market",
+        "sourceMarket": "Georgia Southern -3.5",
+        "sourceObservedAt": "2026-11-29T04:24:50.319Z",
+        "calibrationStatus": "prospective-week-initialization"
+      },
+      "modelLean": "Lean Louisiana Tech",
+      "modelGrade": "Watch",
+      "modelComponents": {
+        "base": 3.5,
+        "power": -0.18571428571428567,
+        "units": -0.08848123883263848,
+        "confidence": 0.5050000000000001,
+        "prePhilHomeMargin": 3.225804475453076,
+        "anchorSource": "preserved-named-market-model",
+        "modelVersion": "input-integrity-v2",
+        "philInseason": {
+          "adjustment": -0.42307613392492593,
+          "powerAdj": -0.0077413426359227875,
+          "profileAdj": -0.3493866400606399,
+          "matchupAdj": -0.0659481512283632,
+          "profileRaw": -0.4991237715151999,
+          "matchupRaw": -0.07758606026866259,
+          "powerMargin": 3.2,
+          "philCompositeMargin": 2.784665208710997,
+          "coverage": 6,
+          "cap": 0.85,
+          "sourceDate": "2026-11-22",
+          "categoryResiduals": {
+            "agg": {
+              "home": {
+                "actual": 0.15328467153284672,
+                "expected": 0.2558374878420085,
+                "residual": -0.10255281630916177
+              },
+              "away": {
+                "actual": 0.2116788321167883,
+                "expected": 0.2184770927920644,
+                "residual": -0.0067982606752760855
+              },
+              "diff": -0.09575455563388569
+            },
+            "passD": {
+              "home": {
+                "actual": 0.15328467153284672,
+                "expected": 0.170760244539567,
+                "residual": -0.017475573006720285
+              },
+              "away": {
+                "actual": 0.6934306569343066,
+                "expected": 0.1458238278766461,
+                "residual": 0.5476068290576606
+              },
+              "diff": -0.5650824020643809
+            },
+            "offYpp": {
+              "home": {
+                "actual": 0.41605839416058393,
+                "expected": 0.1255360388436426,
+                "residual": 0.29052235531694137
+              },
+              "away": {
+                "actual": 0.5036496350364964,
+                "expected": 0.10720379190139637,
+                "residual": 0.3964458431351
+              }
+            },
+            "defYpp": {
+              "home": {
+                "actual": 0.6496350364963503,
+                "expected": 0.15439620016238187,
+                "residual": 0.4952388363339685
+              },
+              "away": {
+                "actual": 0.6642335766423357,
+                "expected": 0.1318494534720023,
+                "residual": 0.5323841231703335
+              }
+            },
+            "offOppYpg": {
+              "home": {
+                "actual": 0.35766423357664234,
+                "expected": 0.16423247348138617,
+                "residual": 0.19343176009525617
+              },
+              "away": {
+                "actual": 0.18248175182481752,
+                "expected": 0.14024931862378692,
+                "residual": 0.042232433201030595
+              }
+            },
+            "defOppYpg": {
+              "home": {
+                "actual": 0.6642335766423357,
+                "expected": 0.18440497084578047,
+                "residual": 0.4798286057965553
+              },
+              "away": {
+                "actual": 0.31386861313868614,
+                "expected": 0.1574914391668686,
+                "residual": 0.15637717397181752
+              }
+            },
+            "st": {
+              "home": {
+                "actual": -0.7956204379562044,
+                "expected": 0.06616146507575202,
+                "residual": -0.8617819030319565
+              },
+              "away": {
+                "actual": 0.635036496350365,
+                "expected": 0.05649979081072156,
+                "residual": 0.5785367055396434
+              },
+              "diff": -1.4403186085715998
+            }
+          },
+          "matchupDetail": {
+            "homeOffEdge": -0.24186176785339208,
+            "awayOffEdge": -0.09879299319886847,
+            "yppMatchup": -0.0715343873272618,
+            "homeOppAdjYpgEdge": 0.03705458612343865,
+            "awayOppAdjYpgEdge": -0.4375961725955247,
+            "oppAdjYpgMatchup": 0.23732537935948167,
+            "passResidualDiff": -0.5650824020643809
+          },
+          "home": {
+            "power": {
+              "start": 108,
+              "current": 124,
+              "delta": 16,
+              "team": "Georgia Southern"
+            },
+            "agg": {
+              "rank": 59,
+              "agg": 103.33,
+              "team": "Georgia Southern"
+            },
+            "passD": {
+              "rank": 59,
+              "yards": 180.9,
+              "att": 299,
+              "comp": 175,
+              "compPct": 58.5,
+              "td": 15,
+              "int": 7,
+              "grade": 9.7,
+              "opp": 12.1,
+              "team": "Georgia Southern"
+            },
+            "offYpp": {
+              "rank": 41,
+              "rushAtt": 334,
+              "passAtt": 409,
+              "yards": 4499,
+              "ypp": 6.1,
+              "team": "Georgia Southern"
+            },
+            "defYpp": {
+              "rank": 25,
+              "rushAtt": 368,
+              "passAtt": 299,
+              "yards": 3269,
+              "ypp": 4.9,
+              "team": "Georgia Southern"
+            },
+            "offOppYpg": {
+              "rank": 45,
+              "average": 37,
+              "team": "Georgia Southern"
+            },
+            "defOppYpg": {
+              "rank": 24,
+              "average": 68.4,
+              "team": "Georgia Southern"
+            },
+            "st": {
+              "rank": 125,
+              "stIncK": 8.6,
+              "netPunts": 35.9,
+              "prOff": 7.1,
+              "oppNetP": 38.8,
+              "krOff": 17.9,
+              "oppNetKo": 41.4,
+              "netKo": 39.9,
+              "td": -2,
+              "stRating": 6.24,
+              "stRank": 124,
+              "kickerRating": 2.33,
+              "kickerRank": 101,
+              "fgTotal": "15-23",
+              "fgPct": 65,
+              "fg50Plus": "0-4",
+              "team": "Georgia Southern"
+            }
+          },
+          "away": {
+            "power": {
+              "start": 108,
+              "current": 123,
+              "delta": 15,
+              "team": "Louisiana Tech"
+            },
+            "agg": {
+              "rank": 55,
+              "agg": 103.79,
+              "team": "Louisiana Tech"
+            },
+            "passD": {
+              "rank": 22,
+              "yards": 202,
+              "att": 327,
+              "comp": 185,
+              "compPct": 56.6,
+              "td": 10,
+              "int": 17,
+              "grade": 11.4,
+              "opp": 11.86,
+              "team": "Louisiana Tech"
+            },
+            "offYpp": {
+              "rank": 35,
+              "rushAtt": 398,
+              "passAtt": 327,
+              "yards": 4445,
+              "ypp": 6.1,
+              "team": "Louisiana Tech"
+            },
+            "defYpp": {
+              "rank": 24,
+              "rushAtt": 402,
+              "passAtt": 327,
+              "yards": 3564,
+              "ypp": 4.9,
+              "team": "Louisiana Tech"
+            },
+            "offOppYpg": {
+              "rank": 57,
+              "average": 19.4,
+              "team": "LOUISIANA TECH"
+            },
+            "defOppYpg": {
+              "rank": 48,
+              "average": 35.3,
+              "team": "LOUISIANA TECH"
+            },
+            "st": {
+              "rank": 69,
+              "stIncK": 10.8,
+              "netPunts": 39.8,
+              "prOff": 13.4,
+              "oppNetP": 35.5,
+              "krOff": 18.2,
+              "oppNetKo": 42.2,
+              "netKo": 43.9,
+              "td": 1,
+              "stRating": 9.47,
+              "stRank": 26,
+              "kickerRating": 1.34,
+              "kickerRank": 136,
+              "fgTotal": "7-16",
+              "fgPct": 44,
+              "fg50Plus": "0-4",
+              "team": "Louisiana Tech"
+            }
+          },
+          "baseFairHomeMargin": 3.225804475453076,
+          "adjustedFairHomeMargin": 2.8027283415281503,
+          "governance": "ACTIVE_CAPPED_RESIDUAL",
+          "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
+          "totalImpact": 0
+        },
+        "sourceValid": true
+      },
+      "modelHomeMargin": 1.8931455701263116,
+      "spreadLean": "Louisiana Tech",
+      "selectedModel": "ensemble",
+      "shadowModels": {
+        "version": "market-anchor-candidate-v1",
+        "researchOnly": true,
+        "promoted": false,
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "computedAt": "2026-11-29T04:24:52.065Z",
+        "marketAnchorCandidate": {
+          "homeMargin": 2.8027283415281503
+        },
+        "ensembleAnchorCandidate": {
+          "homeMargin": 1.8931455701263116
+        }
+      },
+      "modelComputation": {
+        "version": "1.2-input-integrity",
+        "computedAt": "2026-11-29T04:24:52.065Z",
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "marketAnchorSource": "preserved-named-market-model",
+        "comparableCoverage": true
+      },
+      "marketCalibratedFair": "Georgia Southern -3",
+      "marketCalibratedHomeMargin": 2.8027283415281503,
+      "multiModel": {
+        "market": {
+          "fair": "Georgia Southern -3",
+          "homeMargin": 2.8027283415281503,
+          "edge": 0.6972716584718497,
+          "side": "Louisiana Tech",
+          "confidence": "Low",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "base": 3.5,
+            "power": -0.18571428571428567,
+            "units": -0.08848123883263848,
+            "anchorSource": "preserved-named-market-model",
+            "philInseason": {
+              "adjustment": -0.42307613392492593,
+              "powerMargin": 3.2,
+              "powerAdj": -0.0077413426359227875,
+              "profileAdj": -0.3493866400606399,
+              "matchupAdj": -0.0659481512283632,
+              "cap": 0.85,
+              "sourceDate": "2026-11-22"
+            }
+          }
+        },
+        "independent": {
+          "fair": "Georgia Southern -1.5",
+          "homeMargin": 1.286757055858419,
+          "edge": 2.213242944141581,
+          "side": "Louisiana Tech",
+          "confidence": "High",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "sources": [
+              {
+                "name": "Independent preseason/unit composite",
+                "margin": 1.5608538696002525,
+                "weight": 0.45
+              },
+              {
+                "name": "ESPN FPI",
+                "margin": 0.20600000000000018,
+                "weight": 0.35
+              },
+              {
+                "name": "Phil current power",
+                "margin": 2.5613640726915263,
+                "weight": 0.2
+              }
+            ],
+            "opponentAdjustedLive": 0
+          }
+        },
+        "ensemble": {
+          "fair": "Georgia Southern -2",
+          "homeMargin": 1.8931455701263116,
+          "edge": 1.6068544298736884,
+          "side": "Louisiana Tech",
+          "confidence": "High",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "independent": 1.286757055858419,
+            "marketCalibrated": 2.8027283415281503,
+            "independentWeight": 0.6,
+            "marketWeight": 0.4,
+            "agreement": true
+          },
+          "tags": [
+            "Competitive-Game Edge",
+            "Key-Number Cross",
+            "Model Consensus"
+          ],
+          "decisionScore": 3.1603624044459
+        }
+      }
     },
     {
       "gameId": "ESPN-401869533",
@@ -87,24 +853,407 @@
       "currentTotal": 60.5,
       "currentMoneyline": "Texas Tech +114 / Utah -135",
       "marketSource": "ESPN DraftKings",
-      "modelSpread": null,
-      "modelTotal": null,
-      "modelEdgeMagnitude": null,
+      "modelSpread": "Texas Tech -2.5",
+      "modelTotal": 60,
+      "modelEdgeMagnitude": 4.793704611881745,
       "finalExecutableEdge": null,
-      "independentFootballFair": null,
-      "independentFootballHomeMargin": null,
-      "independentFootballEdge": null,
-      "independentFootballSide": null,
-      "independentFootballConfidence": null,
+      "independentFootballFair": "Texas Tech -6",
+      "independentFootballHomeMargin": -6.214210386268655,
+      "independentFootballEdge": 8.714210386268654,
+      "independentFootballSide": "Texas Tech",
+      "independentFootballConfidence": "High",
       "priority": "low",
-      "stage": "deep-dive-pending",
-      "deepDiveStatus": "PENDING",
-      "deepDiveEvidenceCount": 0,
-      "confidence": "pending",
+      "stage": "deep-dive-complete-source-limited",
+      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
+      "deepDiveEvidenceCount": 9,
+      "confidence": "Medium",
       "informationQuality": "market-available",
-      "thresholdStatus": "MARKET AVAILABLE · DEEP DIVE PENDING",
-      "action": "RESEARCH — Deep Dive not yet evidence-complete",
-      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward."
+      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET AVAILABLE",
+      "action": "PASS/WATCH pending Bet Activation Gate",
+      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward.",
+      "marketModelAnchor": {
+        "baseHomeMargin": 2.5,
+        "source": "selected-week-opening-market",
+        "sourceMarket": "Utah -2.5",
+        "sourceObservedAt": "2026-11-29T04:24:50.320Z",
+        "calibrationStatus": "prospective-week-initialization"
+      },
+      "modelLean": "Lean Texas Tech",
+      "modelGrade": "Watch",
+      "modelComponents": {
+        "base": 2.5,
+        "power": -0.014166666666666754,
+        "units": -0.2295652173913043,
+        "confidence": 0.6233333333333334,
+        "prePhilHomeMargin": 2.256268115942029,
+        "anchorSource": "preserved-named-market-model",
+        "modelVersion": "input-integrity-v2",
+        "philInseason": {
+          "adjustment": 0.24175655198245058,
+          "powerAdj": -0.07688043478260864,
+          "profileAdj": 0.06151869068163971,
+          "matchupAdj": 0.2571182960834195,
+          "profileRaw": 0.08788384383091388,
+          "matchupRaw": 0.3024921130393171,
+          "powerMargin": 2,
+          "philCompositeMargin": 2.3186369867650596,
+          "coverage": 6,
+          "cap": 0.85,
+          "sourceDate": "2026-11-22",
+          "categoryResiduals": {
+            "agg": {
+              "home": {
+                "actual": 0.8686131386861314,
+                "expected": 0.7415226234912818,
+                "residual": 0.1270905151948496
+              },
+              "away": {
+                "actual": 0.5036496350364964,
+                "expected": 0.6668018333913935,
+                "residual": -0.16315219835489714
+              },
+              "diff": 0.29024271354974673
+            },
+            "passD": {
+              "home": {
+                "actual": 0.9708029197080292,
+                "expected": 0.49493366115753873,
+                "residual": 0.4758692585504905
+              },
+              "away": {
+                "actual": 0.31386861313868614,
+                "expected": 0.44506082783169687,
+                "residual": -0.13119221469301073
+              },
+              "diff": 0.6070614732435012
+            },
+            "offYpp": {
+              "home": {
+                "actual": 0.8540145985401459,
+                "expected": 0.3638552490928435,
+                "residual": 0.49015934944730244
+              },
+              "away": {
+                "actual": 0.7226277372262774,
+                "expected": 0.327190755208351,
+                "residual": 0.3954369820179264
+              }
+            },
+            "defYpp": {
+              "home": {
+                "actual": 0.31386861313868614,
+                "expected": 0.4475039071373164,
+                "residual": -0.13363529399863028
+              },
+              "away": {
+                "actual": 0.0948905109489051,
+                "expected": 0.40241041375655723,
+                "residual": -0.3075199028076521
+              }
+            },
+            "offOppYpg": {
+              "home": {
+                "actual": 0.8686131386861314,
+                "expected": 0.4760134866301766,
+                "residual": 0.3925996520559548
+              },
+              "away": {
+                "actual": 0.5328467153284672,
+                "expected": 0.42804717691497807,
+                "residual": 0.1047995384134891
+              }
+            },
+            "defOppYpg": {
+              "home": {
+                "actual": 0.5766423357664233,
+                "expected": 0.534280882671635,
+                "residual": 0.04236145309478834
+              },
+              "away": {
+                "actual": 0.051094890510948905,
+                "expected": 0.4804538193138111,
+                "residual": -0.4293589288028622
+              }
+            },
+            "st": {
+              "home": {
+                "actual": 0.1386861313868613,
+                "expected": 0.1917632305211479,
+                "residual": -0.0530770991342866
+              },
+              "away": {
+                "actual": 0.5036496350364964,
+                "expected": 0.17243988199108698,
+                "residual": 0.33120975304540945
+              },
+              "diff": -0.38428685217969605
+            }
+          },
+          "matchupDetail": {
+            "homeOffEdge": 0.7976792522549545,
+            "awayOffEdge": 0.5290722760165567,
+            "yppMatchup": 0.1343034881191989,
+            "homeOppAdjYpgEdge": 0.821958580858817,
+            "awayOppAdjYpgEdge": 0.062438085318700765,
+            "oppAdjYpgMatchup": 0.3797602477700581,
+            "passResidualDiff": 0.6070614732435012
+          },
+          "home": {
+            "power": {
+              "start": 132,
+              "current": 137,
+              "delta": 5,
+              "team": "Utah"
+            },
+            "agg": {
+              "rank": 10,
+              "agg": 118.54,
+              "team": "Utah"
+            },
+            "passD": {
+              "rank": 3,
+              "yards": 233.3,
+              "att": 391,
+              "comp": 204,
+              "compPct": 52.2,
+              "td": 10,
+              "int": 16,
+              "grade": 14.1,
+              "opp": 13.75,
+              "team": "Utah"
+            },
+            "offYpp": {
+              "rank": 11,
+              "rushAtt": 427,
+              "passAtt": 328,
+              "yards": 5135,
+              "ypp": 6.8,
+              "team": "Utah"
+            },
+            "defYpp": {
+              "rank": 48,
+              "rushAtt": 313,
+              "passAtt": 391,
+              "yards": 3708,
+              "ypp": 5.3,
+              "team": "Utah"
+            },
+            "offOppYpg": {
+              "rank": 10,
+              "average": 98.4,
+              "team": "UTAH"
+            },
+            "defOppYpg": {
+              "rank": 30,
+              "average": 55.8,
+              "team": "UTAH"
+            },
+            "st": {
+              "rank": 81,
+              "stIncK": 10.5,
+              "netPunts": 43.4,
+              "prOff": 5.7,
+              "oppNetP": 41,
+              "krOff": 15.2,
+              "oppNetKo": 40.7,
+              "netKo": 41.8,
+              "td": 0,
+              "stRating": 8.34,
+              "stRank": 60,
+              "kickerRating": 2.17,
+              "kickerRank": 107,
+              "fgTotal": "8-11",
+              "fgPct": 73,
+              "fg50Plus": "2-2",
+              "team": "Utah"
+            }
+          },
+          "away": {
+            "power": {
+              "start": 137,
+              "current": 135,
+              "delta": -2,
+              "team": "Texas Tech"
+            },
+            "agg": {
+              "rank": 35,
+              "agg": 109.94,
+              "team": "Texas Tech"
+            },
+            "passD": {
+              "rank": 48,
+              "yards": 283.2,
+              "att": 440,
+              "comp": 282,
+              "compPct": 64.1,
+              "td": 20,
+              "int": 15,
+              "grade": 10,
+              "opp": 14.6,
+              "team": "Texas Tech"
+            },
+            "offYpp": {
+              "rank": 20,
+              "rushAtt": 452,
+              "passAtt": 304,
+              "yards": 4889,
+              "ypp": 6.5,
+              "team": "Texas Tech"
+            },
+            "defYpp": {
+              "rank": 63,
+              "rushAtt": 361,
+              "passAtt": 440,
+              "yards": 4353,
+              "ypp": 5.4,
+              "team": "Texas Tech"
+            },
+            "offOppYpg": {
+              "rank": 33,
+              "average": 60.6,
+              "team": "TEXAS TECH"
+            },
+            "defOppYpg": {
+              "rank": 66,
+              "average": 17.1,
+              "team": "TEXAS TECH"
+            },
+            "st": {
+              "rank": 22,
+              "stIncK": 12.7,
+              "netPunts": 41.7,
+              "prOff": 8,
+              "oppNetP": 38.9,
+              "krOff": 27.3,
+              "oppNetKo": 38,
+              "netKo": 41.2,
+              "td": 0,
+              "stRating": 9.1,
+              "stRank": 35,
+              "kickerRating": 3.63,
+              "kickerRank": 18,
+              "fgTotal": "19-23",
+              "fgPct": 83,
+              "fg50Plus": "2-4",
+              "team": "Texas Tech"
+            }
+          },
+          "baseFairHomeMargin": 2.256268115942029,
+          "adjustedFairHomeMargin": 2.4980246679244793,
+          "governance": "ACTIVE_CAPPED_RESIDUAL",
+          "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
+          "totalImpact": 0
+        },
+        "sourceValid": true
+      },
+      "modelHomeMargin": -2.293704611881745,
+      "spreadLean": "Texas Tech",
+      "selectedModel": "ensemble",
+      "shadowModels": {
+        "version": "market-anchor-candidate-v1",
+        "researchOnly": true,
+        "promoted": false,
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "computedAt": "2026-11-29T04:24:52.066Z",
+        "marketAnchorCandidate": {
+          "homeMargin": 2.4980246679244793
+        },
+        "ensembleAnchorCandidate": {
+          "homeMargin": -2.293704611881745
+        }
+      },
+      "modelComputation": {
+        "version": "1.2-input-integrity",
+        "computedAt": "2026-11-29T04:24:52.066Z",
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "marketAnchorSource": "preserved-named-market-model",
+        "comparableCoverage": true
+      },
+      "marketCalibratedFair": "Utah -2.5",
+      "marketCalibratedHomeMargin": 2.4980246679244793,
+      "multiModel": {
+        "market": {
+          "fair": "Utah -2.5",
+          "homeMargin": 2.4980246679244793,
+          "edge": 0.001975332075520697,
+          "side": "Texas Tech",
+          "confidence": "Medium",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "base": 2.5,
+            "power": -0.014166666666666754,
+            "units": -0.2295652173913043,
+            "anchorSource": "preserved-named-market-model",
+            "philInseason": {
+              "adjustment": 0.24175655198245058,
+              "powerMargin": 2,
+              "powerAdj": -0.07688043478260864,
+              "profileAdj": 0.06151869068163971,
+              "matchupAdj": 0.2571182960834195,
+              "cap": 0.85,
+              "sourceDate": "2026-11-22"
+            }
+          }
+        },
+        "independent": {
+          "fair": "Texas Tech -6",
+          "homeMargin": -6.214210386268655,
+          "edge": 8.714210386268654,
+          "side": "Texas Tech",
+          "confidence": "High",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "sources": [
+              {
+                "name": "Independent preseason/unit composite",
+                "margin": -15.538346700767256,
+                "weight": 0.45
+              },
+              {
+                "name": "ESPN FPI",
+                "margin": 1.8100000000000023,
+                "weight": 0.35
+              },
+              {
+                "name": "Phil current power",
+                "margin": 0.7227281453830534,
+                "weight": 0.2
+              }
+            ],
+            "opponentAdjustedLive": 0
+          }
+        },
+        "ensemble": {
+          "fair": "Texas Tech -2.5",
+          "homeMargin": -2.293704611881745,
+          "edge": 4.793704611881745,
+          "side": "Texas Tech",
+          "confidence": "Medium",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "independent": -6.214210386268655,
+            "marketCalibrated": 2.4980246679244793,
+            "independentWeight": 0.55,
+            "marketWeight": 0.44999999999999996,
+            "agreement": false
+          },
+          "tags": [
+            "Winner Flip",
+            "Competitive-Game Edge"
+          ],
+          "decisionScore": 7.348319626495729
+        }
+      }
     },
     {
       "gameId": "ESPN-401869542",
@@ -117,24 +1266,404 @@
       "currentTotal": 57.5,
       "currentMoneyline": "San Diego State +500 / Boise State -700",
       "marketSource": "ESPN DraftKings",
-      "modelSpread": null,
-      "modelTotal": null,
-      "modelEdgeMagnitude": null,
+      "modelSpread": "Boise State -11.5",
+      "modelTotal": 58,
+      "modelEdgeMagnitude": 3.2188251161649006,
       "finalExecutableEdge": null,
-      "independentFootballFair": null,
-      "independentFootballHomeMargin": null,
-      "independentFootballEdge": null,
-      "independentFootballSide": null,
-      "independentFootballConfidence": null,
+      "independentFootballFair": "Boise State -9",
+      "independentFootballHomeMargin": 9.038211364172229,
+      "independentFootballEdge": 5.461788635827771,
+      "independentFootballSide": "San Diego State",
+      "independentFootballConfidence": "High",
       "priority": "low",
-      "stage": "deep-dive-pending",
-      "deepDiveStatus": "PENDING",
-      "deepDiveEvidenceCount": 0,
-      "confidence": "pending",
+      "stage": "deep-dive-complete-source-limited",
+      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
+      "deepDiveEvidenceCount": 9,
+      "confidence": "Medium",
       "informationQuality": "market-available",
-      "thresholdStatus": "MARKET AVAILABLE · DEEP DIVE PENDING",
-      "action": "RESEARCH — Deep Dive not yet evidence-complete",
-      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward."
+      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET AVAILABLE",
+      "action": "PASS/WATCH pending Bet Activation Gate",
+      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward.",
+      "marketModelAnchor": {
+        "baseHomeMargin": 14.5,
+        "source": "selected-week-opening-market",
+        "sourceMarket": "Boise State -14.5",
+        "sourceObservedAt": "2026-11-29T04:24:50.323Z",
+        "calibrationStatus": "prospective-week-initialization"
+      },
+      "modelLean": "Lean San Diego State",
+      "modelGrade": "Watch",
+      "modelComponents": {
+        "base": 14.5,
+        "power": 0.24380952380952378,
+        "units": 0.12876521739130437,
+        "confidence": 0.6733333333333333,
+        "prePhilHomeMargin": 14.872574741200829,
+        "anchorSource": "preserved-named-market-model",
+        "modelVersion": "input-integrity-v2",
+        "philInseason": {
+          "adjustment": -0.85,
+          "powerAdj": -1.7017724223602488,
+          "profileAdj": 0.12334461446603125,
+          "matchupAdj": 0.32383739395620226,
+          "profileRaw": 0.17620659209433037,
+          "matchupRaw": 0.38098516936023796,
+          "powerMargin": 9.2,
+          "philCompositeMargin": 9.647182008422233,
+          "coverage": 6,
+          "cap": 0.85,
+          "sourceDate": "2026-11-22",
+          "categoryResiduals": {
+            "agg": {
+              "home": {
+                "actual": 0.4306569343065693,
+                "expected": 0.2184770927920644,
+                "residual": 0.21217984151450492
+              },
+              "away": {
+                "actual": -0.5620437956204379,
+                "expected": -0.04304567255754435,
+                "residual": -0.5189981230628936
+              },
+              "diff": 0.7311779645773986
+            },
+            "passD": {
+              "home": {
+                "actual": -0.31386861313868614,
+                "expected": 0.1458238278766461,
+                "residual": -0.45969244101533224
+              },
+              "away": {
+                "actual": -0.6204379562043796,
+                "expected": -0.028731088763800185,
+                "residual": -0.5917068674405794
+              },
+              "diff": 0.1320144264252472
+            },
+            "offYpp": {
+              "home": {
+                "actual": 0.8248175182481752,
+                "expected": 0.10720379190139637,
+                "residual": 0.7176137263467788
+              },
+              "away": {
+                "actual": -0.5620437956204379,
+                "expected": -0.02112193669432718,
+                "residual": -0.5409218589261108
+              }
+            },
+            "defYpp": {
+              "home": {
+                "actual": -0.8540145985401459,
+                "expected": 0.1318494534720023,
+                "residual": -0.9858640520121482
+              },
+              "away": {
+                "actual": -0.25547445255474455,
+                "expected": -0.02597777336065478,
+                "residual": -0.22949667919408978
+              }
+            },
+            "offOppYpg": {
+              "home": {
+                "actual": 0.7956204379562044,
+                "expected": 0.14024931862378692,
+                "residual": 0.6553711193324174
+              },
+              "away": {
+                "actual": -0.8102189781021898,
+                "expected": -0.027632765379407915,
+                "residual": -0.7825862127227818
+              }
+            },
+            "defOppYpg": {
+              "home": {
+                "actual": -0.10948905109489052,
+                "expected": 0.1574914391668686,
+                "residual": -0.26698049026175913
+              },
+              "away": {
+                "actual": -0.38686131386861317,
+                "expected": -0.030903282585514568,
+                "residual": -0.3559580312830986
+              }
+            },
+            "st": {
+              "home": {
+                "actual": -0.08029197080291971,
+                "expected": 0.05649979081072156,
+                "residual": -0.13679176161364126
+              },
+              "away": {
+                "actual": 0.9708029197080292,
+                "expected": -0.011131929044491605,
+                "residual": 0.9819348487525208
+              },
+              "diff": -1.1187266103661622
+            }
+          },
+          "matchupDetail": {
+            "homeOffEdge": 0.9471104055408686,
+            "awayOffEdge": 0.44494219308603744,
+            "yppMatchup": 0.25108410622741556,
+            "homeOppAdjYpgEdge": 1.011329150615516,
+            "awayOppAdjYpgEdge": -0.5156057224610227,
+            "oppAdjYpgMatchup": 0.7634674365382693,
+            "passResidualDiff": 0.1320144264252472
+          },
+          "home": {
+            "power": {
+              "start": 124,
+              "current": 123,
+              "delta": -1,
+              "team": "Boise St"
+            },
+            "agg": {
+              "rank": 40,
+              "agg": 107.67,
+              "team": "Boise St"
+            },
+            "passD": {
+              "rank": 91,
+              "yards": 274.1,
+              "att": 370,
+              "comp": 218,
+              "compPct": 58.9,
+              "td": 23,
+              "int": 9,
+              "grade": 8.4,
+              "opp": 13.44,
+              "team": "Boise St"
+            },
+            "offYpp": {
+              "rank": 13,
+              "rushAtt": 444,
+              "passAtt": 322,
+              "yards": 5195,
+              "ypp": 6.8,
+              "team": "Boise St"
+            },
+            "defYpp": {
+              "rank": 128,
+              "rushAtt": 296,
+              "passAtt": 370,
+              "yards": 4307,
+              "ypp": 6.5,
+              "team": "Boise St"
+            },
+            "offOppYpg": {
+              "rank": 15,
+              "average": 88.7,
+              "team": "BOISE ST"
+            },
+            "defOppYpg": {
+              "rank": 77,
+              "average": 6.8,
+              "team": "BOISE ST"
+            },
+            "st": {
+              "rank": 63,
+              "stIncK": 11,
+              "netPunts": 41.9,
+              "prOff": 7,
+              "oppNetP": 41.3,
+              "krOff": 18.9,
+              "oppNetKo": 42.9,
+              "netKo": 41.9,
+              "td": 1,
+              "stRating": 7.94,
+              "stRank": 75,
+              "kickerRating": 3.04,
+              "kickerRank": 50,
+              "fgTotal": "11-12",
+              "fgPct": 92,
+              "fg50Plus": "0-0",
+              "team": "Boise St"
+            }
+          },
+          "away": {
+            "power": {
+              "start": 114,
+              "current": 116,
+              "delta": 2,
+              "team": "San Diego St"
+            },
+            "agg": {
+              "rank": 108,
+              "agg": 90.66,
+              "team": "San Diego St"
+            },
+            "passD": {
+              "rank": 112,
+              "yards": 274.4,
+              "att": 382,
+              "comp": 251,
+              "compPct": 65.7,
+              "td": 20,
+              "int": 9,
+              "grade": 7.6,
+              "opp": 13.63,
+              "team": "San Diego St"
+            },
+            "offYpp": {
+              "rank": 108,
+              "rushAtt": 397,
+              "passAtt": 309,
+              "yards": 3737,
+              "ypp": 5.3,
+              "team": "San Diego St"
+            },
+            "defYpp": {
+              "rank": 87,
+              "rushAtt": 442,
+              "passAtt": 382,
+              "yards": 4671,
+              "ypp": 5.7,
+              "team": "San Diego St"
+            },
+            "offOppYpg": {
+              "rank": 125,
+              "average": -54.5,
+              "team": "SAN DIEGO ST"
+            },
+            "defOppYpg": {
+              "rank": 96,
+              "average": -8.2,
+              "team": "SAN DIEGO ST"
+            },
+            "st": {
+              "rank": 1,
+              "stIncK": 15.4,
+              "netPunts": 39.6,
+              "prOff": 7.6,
+              "oppNetP": 34.9,
+              "krOff": 27.5,
+              "oppNetKo": 34.9,
+              "netKo": 39.5,
+              "td": 6,
+              "stRating": 11.33,
+              "stRank": 3,
+              "kickerRating": 4.09,
+              "kickerRank": 5,
+              "fgTotal": "15-16",
+              "fgPct": 94,
+              "fg50Plus": "1-1",
+              "team": "San Diego St"
+            }
+          },
+          "baseFairHomeMargin": 14.872574741200829,
+          "adjustedFairHomeMargin": 14.02257474120083,
+          "governance": "ACTIVE_CAPPED_RESIDUAL",
+          "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
+          "totalImpact": 0
+        },
+        "sourceValid": true
+      },
+      "modelHomeMargin": 11.2811748838351,
+      "spreadLean": "San Diego State",
+      "selectedModel": "ensemble",
+      "shadowModels": {
+        "version": "market-anchor-candidate-v1",
+        "researchOnly": true,
+        "promoted": false,
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "computedAt": "2026-11-29T04:24:52.077Z",
+        "marketAnchorCandidate": {
+          "homeMargin": 14.02257474120083
+        },
+        "ensembleAnchorCandidate": {
+          "homeMargin": 11.2811748838351
+        }
+      },
+      "modelComputation": {
+        "version": "1.2-input-integrity",
+        "computedAt": "2026-11-29T04:24:52.077Z",
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "marketAnchorSource": "preserved-named-market-model",
+        "comparableCoverage": true
+      },
+      "marketCalibratedFair": "Boise State -14",
+      "marketCalibratedHomeMargin": 14.02257474120083,
+      "multiModel": {
+        "market": {
+          "fair": "Boise State -14",
+          "homeMargin": 14.02257474120083,
+          "edge": 0.47742525879917075,
+          "side": "San Diego State",
+          "confidence": "Medium",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "base": 14.5,
+            "power": 0.24380952380952378,
+            "units": 0.12876521739130437,
+            "anchorSource": "preserved-named-market-model",
+            "philInseason": {
+              "adjustment": -0.85,
+              "powerMargin": 9.2,
+              "powerAdj": -1.7017724223602488,
+              "profileAdj": 0.12334461446603125,
+              "matchupAdj": 0.32383739395620226,
+              "cap": 0.85,
+              "sourceDate": "2026-11-22"
+            }
+          }
+        },
+        "independent": {
+          "fair": "Boise State -9",
+          "homeMargin": 9.038211364172229,
+          "edge": 5.461788635827771,
+          "side": "San Diego State",
+          "confidence": "High",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "sources": [
+              {
+                "name": "Independent preseason/unit composite",
+                "margin": 3.877892583120205,
+                "weight": 0.45
+              },
+              {
+                "name": "ESPN FPI",
+                "margin": 18.134999999999998,
+                "weight": 0.35
+              },
+              {
+                "name": "Phil current power",
+                "margin": 4.729548508840684,
+                "weight": 0.2
+              }
+            ],
+            "opponentAdjustedLive": 0
+          }
+        },
+        "ensemble": {
+          "fair": "Boise State -11.5",
+          "homeMargin": 11.2811748838351,
+          "edge": 3.2188251161649006,
+          "side": "San Diego State",
+          "confidence": "Medium",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "independent": 9.038211364172229,
+            "marketCalibrated": 14.02257474120083,
+            "independentWeight": 0.55,
+            "marketWeight": 0.44999999999999996,
+            "agreement": false
+          },
+          "tags": [],
+          "decisionScore": 3.2188251161649006
+        }
+      }
     },
     {
       "gameId": "ESPN-401874049",
@@ -157,14 +1686,49 @@
       "independentFootballSide": null,
       "independentFootballConfidence": null,
       "priority": "low",
-      "stage": "deep-dive-pending",
-      "deepDiveStatus": "PENDING",
-      "deepDiveEvidenceCount": 0,
-      "confidence": "pending",
+      "stage": "deep-dive-complete-source-limited",
+      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
+      "deepDiveEvidenceCount": 6,
+      "confidence": "coverage-limited",
       "informationQuality": "source-limited",
-      "thresholdStatus": "MARKET/EXECUTION PENDING · DEEP DIVE PENDING",
-      "action": "RESEARCH — Deep Dive not yet evidence-complete",
-      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward."
+      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET LIMITED",
+      "action": "PASS/WATCH pending Bet Activation Gate",
+      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward.",
+      "modelLean": null,
+      "modelGrade": null,
+      "modelComponents": {
+        "base": null,
+        "power": 0,
+        "units": 0,
+        "confidence": 0.7250000000000001,
+        "prePhilHomeMargin": null,
+        "anchorSource": "preserved-named-market-model",
+        "modelVersion": "input-integrity-v2",
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
+      },
+      "modelHomeMargin": null,
+      "spreadLean": null,
+      "shadowModels": null,
+      "modelComputation": {
+        "version": "1.2-input-integrity",
+        "computedAt": "2026-11-29T04:24:52.078Z",
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "marketAnchorSource": null,
+        "comparableCoverage": false
+      },
+      "marketCalibratedFair": null,
+      "marketCalibratedHomeMargin": null,
+      "multiModel": {
+        "market": null,
+        "independent": null,
+        "ensemble": null
+      }
     },
     {
       "gameId": "ESPN-401858318",
@@ -177,24 +1741,404 @@
       "currentTotal": 57.5,
       "currentMoneyline": "Wake Forest +120 / Miami -142",
       "marketSource": "ESPN DraftKings",
-      "modelSpread": null,
-      "modelTotal": null,
-      "modelEdgeMagnitude": null,
+      "modelSpread": "Miami -3.5",
+      "modelTotal": 57.5,
+      "modelEdgeMagnitude": 0.2674157405219484,
       "finalExecutableEdge": null,
-      "independentFootballFair": null,
-      "independentFootballHomeMargin": null,
-      "independentFootballEdge": null,
-      "independentFootballSide": null,
-      "independentFootballConfidence": null,
+      "independentFootballFair": "Miami -3",
+      "independentFootballHomeMargin": 3.2263076140489417,
+      "independentFootballEdge": 0.22630761404894173,
+      "independentFootballSide": "Miami",
+      "independentFootballConfidence": "High",
       "priority": "low",
-      "stage": "deep-dive-pending",
-      "deepDiveStatus": "PENDING",
-      "deepDiveEvidenceCount": 0,
-      "confidence": "pending",
+      "stage": "deep-dive-complete-source-limited",
+      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
+      "deepDiveEvidenceCount": 9,
+      "confidence": "Medium",
       "informationQuality": "market-available",
-      "thresholdStatus": "MARKET AVAILABLE · DEEP DIVE PENDING",
-      "action": "RESEARCH — Deep Dive not yet evidence-complete",
-      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward."
+      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET AVAILABLE",
+      "action": "PASS/WATCH pending Bet Activation Gate",
+      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward.",
+      "marketModelAnchor": {
+        "baseHomeMargin": 3,
+        "source": "selected-week-opening-market",
+        "sourceMarket": "Miami -3",
+        "sourceObservedAt": "2026-11-29T04:24:50.325Z",
+        "calibrationStatus": "prospective-week-initialization"
+      },
+      "modelLean": "Lean Miami",
+      "modelGrade": "Watch",
+      "modelComponents": {
+        "base": 3,
+        "power": 0.3989285714285714,
+        "units": 0.7687304347826087,
+        "confidence": 0.6216666666666668,
+        "prePhilHomeMargin": 4.16765900621118,
+        "anchorSource": "preserved-named-market-model",
+        "modelVersion": "input-integrity-v2",
+        "philInseason": {
+          "adjustment": -0.85,
+          "powerAdj": -2,
+          "profileAdj": -0.07763957768427503,
+          "matchupAdj": 0.010396936567259357,
+          "profileRaw": -0.11091368240610719,
+          "matchupRaw": 0.012231690079128655,
+          "powerMargin": -6,
+          "philCompositeMargin": -6.067242641117016,
+          "coverage": 6,
+          "cap": 0.85,
+          "sourceDate": "2026-11-22",
+          "categoryResiduals": {
+            "agg": {
+              "home": {
+                "actual": 0.9562043795620438,
+                "expected": 0.81624341359117,
+                "residual": 0.13996096597087382
+              },
+              "away": {
+                "actual": 0.9416058394160584,
+                "expected": 1,
+                "residual": -0.058394160583941646
+              },
+              "diff": 0.19835512655481546
+            },
+            "passD": {
+              "home": {
+                "actual": -0.1678832116788321,
+                "expected": 0.5448064944833805,
+                "residual": -0.7126897061622126
+              },
+              "away": {
+                "actual": 0.0072992700729927005,
+                "expected": 0.6944249944609059,
+                "residual": -0.6871257243879132
+              },
+              "diff": -0.025563981774299416
+            },
+            "offYpp": {
+              "home": {
+                "actual": 0.9562043795620438,
+                "expected": 0.40051974297733595,
+                "residual": 0.5556846365847079
+              },
+              "away": {
+                "actual": 1,
+                "expected": 0.5105132246308133,
+                "residual": 0.4894867753691867
+              }
+            },
+            "defYpp": {
+              "home": {
+                "actual": 0.45985401459854014,
+                "expected": 0.4925974005180756,
+                "residual": -0.03274338591953546
+              },
+              "away": {
+                "actual": 0.8102189781021898,
+                "expected": 0.6278778806603531,
+                "residual": 0.18234109744183669
+              }
+            },
+            "offOppYpg": {
+              "home": {
+                "actual": 0.9854014598540146,
+                "expected": 0.5239797963453752,
+                "residual": 0.46142166350863945
+              },
+              "away": {
+                "actual": 0.8102189781021898,
+                "expected": 0.6678787254909707,
+                "residual": 0.14234025261121908
+              }
+            },
+            "defOppYpg": {
+              "home": {
+                "actual": 0.635036496350365,
+                "expected": 0.5881079460294587,
+                "residual": 0.04692855032090626
+              },
+              "away": {
+                "actual": 0.7518248175182481,
+                "expected": 0.74958913610293,
+                "residual": 0.002235681415318158
+              }
+            },
+            "st": {
+              "home": {
+                "actual": 0.0072992700729927005,
+                "expected": 0.2110865790512088,
+                "residual": -0.20378730897821612
+              },
+              "away": {
+                "actual": 0.8978102189781022,
+                "expected": 0.2690566246413915,
+                "residual": 0.6287535943367106
+              },
+              "diff": -0.8325409033149267
+            }
+          },
+          "matchupDetail": {
+            "homeOffEdge": 0.3733435391428712,
+            "awayOffEdge": 0.5222301612887221,
+            "yppMatchup": -0.07444331107292546,
+            "homeOppAdjYpgEdge": 0.4591859820933213,
+            "awayOppAdjYpgEdge": 0.09541170229031282,
+            "oppAdjYpgMatchup": 0.18188713990150424,
+            "passResidualDiff": -0.025563981774299416
+          },
+          "home": {
+            "power": {
+              "start": 144,
+              "current": 139,
+              "delta": -5,
+              "team": "Miami, Fl"
+            },
+            "agg": {
+              "rank": 4,
+              "agg": 122.85,
+              "team": "Miami, Fl"
+            },
+            "passD": {
+              "rank": 81,
+              "yards": 246.6,
+              "att": 403,
+              "comp": 256,
+              "compPct": 63.5,
+              "td": 18,
+              "int": 5,
+              "grade": 8.9,
+              "opp": 13.58,
+              "team": "Miami, Fl"
+            },
+            "offYpp": {
+              "rank": 4,
+              "rushAtt": 394,
+              "passAtt": 380,
+              "yards": 5584,
+              "ypp": 7.2,
+              "team": "Miami, Fl"
+            },
+            "defYpp": {
+              "rank": 38,
+              "rushAtt": 271,
+              "passAtt": 403,
+              "yards": 3462,
+              "ypp": 5.1,
+              "team": "Miami, Fl"
+            },
+            "offOppYpg": {
+              "rank": 2,
+              "average": 157.4,
+              "team": "MIAMI (FL)"
+            },
+            "defOppYpg": {
+              "rank": 26,
+              "average": 62.8,
+              "team": "MIAMI (FL)"
+            },
+            "st": {
+              "rank": 45,
+              "stIncK": 11.6,
+              "netPunts": 41.2,
+              "prOff": 11.7,
+              "oppNetP": 38.4,
+              "krOff": 18.1,
+              "oppNetKo": 39,
+              "netKo": 39.6,
+              "td": 0,
+              "stRating": 8.06,
+              "stRank": 69,
+              "kickerRating": 3.57,
+              "kickerRank": 20,
+              "fgTotal": "11-12",
+              "fgPct": 92,
+              "fg50Plus": "1-2",
+              "team": "Miami, Fl"
+            }
+          },
+          "away": {
+            "power": {
+              "start": 122,
+              "current": 145,
+              "delta": 23,
+              "team": "Wake Forest"
+            },
+            "agg": {
+              "rank": 5,
+              "agg": 122.79,
+              "team": "Wake Forest"
+            },
+            "passD": {
+              "rank": 69,
+              "yards": 212.2,
+              "att": 396,
+              "comp": 279,
+              "compPct": 70.5,
+              "td": 12,
+              "int": 6,
+              "grade": 9.3,
+              "opp": 14.21,
+              "team": "Wake Forest"
+            },
+            "offYpp": {
+              "rank": 1,
+              "rushAtt": 412,
+              "passAtt": 323,
+              "yards": 5531,
+              "ypp": 7.5,
+              "team": "Wake Forest"
+            },
+            "defYpp": {
+              "rank": 14,
+              "rushAtt": 354,
+              "passAtt": 396,
+              "yards": 3454,
+              "ypp": 4.6,
+              "team": "Wake Forest"
+            },
+            "offOppYpg": {
+              "rank": 14,
+              "average": 91.5,
+              "team": "WAKE FOREST"
+            },
+            "defOppYpg": {
+              "rank": 18,
+              "average": 79.5,
+              "team": "WAKE FOREST"
+            },
+            "st": {
+              "rank": 8,
+              "stIncK": 13.5,
+              "netPunts": 43.7,
+              "prOff": 18.3,
+              "oppNetP": 38.1,
+              "krOff": 21.6,
+              "oppNetKo": 39.9,
+              "netKo": 42.9,
+              "td": 2,
+              "stRating": 10.24,
+              "stRank": 8,
+              "kickerRating": 3.3,
+              "kickerRank": 31,
+              "fgTotal": "13-14",
+              "fgPct": 93,
+              "fg50Plus": "0-0",
+              "team": "Wake Forest"
+            }
+          },
+          "baseFairHomeMargin": 4.16765900621118,
+          "adjustedFairHomeMargin": 3.3176590062111795,
+          "governance": "ACTIVE_CAPPED_RESIDUAL",
+          "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
+          "totalImpact": 0
+        },
+        "sourceValid": true
+      },
+      "modelHomeMargin": 3.2674157405219484,
+      "spreadLean": "Miami",
+      "selectedModel": "ensemble",
+      "shadowModels": {
+        "version": "market-anchor-candidate-v1",
+        "researchOnly": true,
+        "promoted": false,
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "computedAt": "2026-11-29T04:24:52.079Z",
+        "marketAnchorCandidate": {
+          "homeMargin": 3.3176590062111795
+        },
+        "ensembleAnchorCandidate": {
+          "homeMargin": 3.2674157405219484
+        }
+      },
+      "modelComputation": {
+        "version": "1.2-input-integrity",
+        "computedAt": "2026-11-29T04:24:52.079Z",
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "marketAnchorSource": "preserved-named-market-model",
+        "comparableCoverage": true
+      },
+      "marketCalibratedFair": "Miami -3.5",
+      "marketCalibratedHomeMargin": 3.3176590062111795,
+      "multiModel": {
+        "market": {
+          "fair": "Miami -3.5",
+          "homeMargin": 3.3176590062111795,
+          "edge": 0.3176590062111795,
+          "side": "Miami",
+          "confidence": "Medium",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "base": 3,
+            "power": 0.3989285714285714,
+            "units": 0.7687304347826087,
+            "anchorSource": "preserved-named-market-model",
+            "philInseason": {
+              "adjustment": -0.85,
+              "powerMargin": -6,
+              "powerAdj": -2,
+              "profileAdj": -0.07763957768427503,
+              "matchupAdj": 0.010396936567259357,
+              "cap": 0.85,
+              "sourceDate": "2026-11-22"
+            }
+          }
+        },
+        "independent": {
+          "fair": "Miami -3",
+          "homeMargin": 3.2263076140489417,
+          "edge": 0.22630761404894173,
+          "side": "Miami",
+          "confidence": "High",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "sources": [
+              {
+                "name": "Independent preseason/unit composite",
+                "margin": 4.975432225063939,
+                "weight": 0.45
+              },
+              {
+                "name": "ESPN FPI",
+                "margin": 4.060000000000002,
+                "weight": 0.35
+              },
+              {
+                "name": "Phil current power",
+                "margin": -2.1681844361491565,
+                "weight": 0.2
+              }
+            ],
+            "opponentAdjustedLive": 0
+          }
+        },
+        "ensemble": {
+          "fair": "Miami -3.5",
+          "homeMargin": 3.2674157405219484,
+          "edge": 0.2674157405219484,
+          "side": "Miami",
+          "confidence": "Medium",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "independent": 3.2263076140489417,
+            "marketCalibrated": 3.3176590062111795,
+            "independentWeight": 0.55,
+            "marketWeight": 0.44999999999999996,
+            "agreement": false
+          },
+          "tags": [],
+          "decisionScore": 0.32624720343677704
+        }
+      }
     },
     {
       "gameId": "ESPN-401869536",
@@ -207,24 +2151,404 @@
       "currentTotal": 49.5,
       "currentMoneyline": "Toledo -265 / Buffalo +215",
       "marketSource": "ESPN DraftKings",
-      "modelSpread": null,
-      "modelTotal": null,
-      "modelEdgeMagnitude": null,
+      "modelSpread": "Toledo -6",
+      "modelTotal": 49,
+      "modelEdgeMagnitude": 1.04388097884517,
       "finalExecutableEdge": null,
-      "independentFootballFair": null,
-      "independentFootballHomeMargin": null,
-      "independentFootballEdge": null,
-      "independentFootballSide": null,
-      "independentFootballConfidence": null,
+      "independentFootballFair": "Toledo -5",
+      "independentFootballHomeMargin": -5.069028323814134,
+      "independentFootballEdge": 1.930971676185866,
+      "independentFootballSide": "Buffalo",
+      "independentFootballConfidence": "High",
       "priority": "low",
-      "stage": "deep-dive-pending",
-      "deepDiveStatus": "PENDING",
-      "deepDiveEvidenceCount": 0,
-      "confidence": "pending",
+      "stage": "deep-dive-complete-source-limited",
+      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
+      "deepDiveEvidenceCount": 9,
+      "confidence": "Low",
       "informationQuality": "market-available",
-      "thresholdStatus": "MARKET AVAILABLE · DEEP DIVE PENDING",
-      "action": "RESEARCH — Deep Dive not yet evidence-complete",
-      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward."
+      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET AVAILABLE",
+      "action": "PASS/WATCH pending Bet Activation Gate",
+      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward.",
+      "marketModelAnchor": {
+        "baseHomeMargin": -7,
+        "source": "selected-week-opening-market",
+        "sourceMarket": "Toledo -7",
+        "sourceObservedAt": "2026-11-29T04:24:50.327Z",
+        "calibrationStatus": "prospective-week-initialization"
+      },
+      "modelLean": "Lean Toledo",
+      "modelGrade": "Watch",
+      "modelComponents": {
+        "base": -7,
+        "power": -0.1266666666666666,
+        "units": -0.1646224256292906,
+        "confidence": 0.43000000000000005,
+        "prePhilHomeMargin": -7.2912890922959575,
+        "anchorSource": "preserved-named-market-model",
+        "modelVersion": "input-integrity-v2",
+        "philInseason": {
+          "adjustment": 0.25094810772472176,
+          "powerAdj": 1.2873867276887871,
+          "profileAdj": -0.2864386199640655,
+          "matchupAdj": -0.75,
+          "profileRaw": -0.4091980285200936,
+          "matchupRaw": -0.8862199213837934,
+          "powerMargin": -3,
+          "philCompositeMargin": -4.036438619964065,
+          "coverage": 6,
+          "cap": 0.85,
+          "sourceDate": "2026-11-22",
+          "categoryResiduals": {
+            "agg": {
+              "home": {
+                "actual": -0.7664233576642335,
+                "expected": -0.3792892280070413,
+                "residual": -0.38713412965719224
+              },
+              "away": {
+                "actual": -0.1386861313868613,
+                "expected": -0.26720804285720895,
+                "residual": 0.12852191147034764
+              },
+              "diff": -0.5156560411275399
+            },
+            "passD": {
+              "home": {
+                "actual": -0.1386861313868613,
+                "expected": -0.25315883873008826,
+                "residual": 0.11447270734322695
+              },
+              "away": {
+                "actual": 0.3284671532846715,
+                "expected": -0.1783495887413256,
+                "residual": 0.5068167420259971
+              },
+              "diff": -0.3923440346827702
+            },
+            "offYpp": {
+              "home": {
+                "actual": -0.7518248175182481,
+                "expected": -0.18611215917454318,
+                "residual": -0.565712658343705
+              },
+              "away": {
+                "actual": 0.635036496350365,
+                "expected": -0.13111541834780452,
+                "residual": 0.7661519146981695
+              }
+            },
+            "defYpp": {
+              "home": {
+                "actual": -0.10948905109489052,
+                "expected": -0.22889849357407102,
+                "residual": 0.1194094424791805
+              },
+              "away": {
+                "actual": 0.8978102189781022,
+                "expected": -0.16125825350293227,
+                "residual": 1.0590684724810344
+              }
+            },
+            "offOppYpg": {
+              "home": {
+                "actual": -0.2846715328467153,
+                "expected": -0.2434811590978013,
+                "residual": -0.041190373748914016
+              },
+              "away": {
+                "actual": 0.6496350364963503,
+                "expected": -0.1715316945250035,
+                "residual": 0.8211667310213538
+              }
+            },
+            "defOppYpg": {
+              "home": {
+                "actual": -0.6058394160583942,
+                "expected": -0.27312506769572154,
+                "residual": -0.33271434836267266
+              },
+              "away": {
+                "actual": 0.2116788321167883,
+                "expected": -0.19238447265898584,
+                "residual": 0.4040633047757741
+              }
+            },
+            "st": {
+              "home": {
+                "actual": -0.8540145985401459,
+                "expected": -0.09808699742976568,
+                "residual": -0.7559276011103803
+              },
+              "away": {
+                "actual": -0.6642335766423357,
+                "expected": -0.06910197463467432,
+                "residual": -0.5951316020076614
+              },
+              "diff": -0.1607959991027189
+            }
+          },
+          "matchupDetail": {
+            "homeOffEdge": -1.6247811308247395,
+            "awayOffEdge": 0.646742472218989,
+            "yppMatchup": -1.1357618015218642,
+            "homeOppAdjYpgEdge": -0.4452536785246881,
+            "awayOppAdjYpgEdge": 1.1538810793840266,
+            "oppAdjYpgMatchup": -0.7995673789543574,
+            "passResidualDiff": -0.3923440346827702
+          },
+          "home": {
+            "power": {
+              "start": 94,
+              "current": 107,
+              "delta": 13,
+              "team": "Buffalo"
+            },
+            "agg": {
+              "rank": 122,
+              "agg": 87.14,
+              "team": "Buffalo"
+            },
+            "passD": {
+              "rank": 79,
+              "yards": 195.5,
+              "att": 325,
+              "comp": 184,
+              "compPct": 56.6,
+              "td": 14,
+              "int": 4,
+              "grade": 9,
+              "opp": 10.71,
+              "team": "Buffalo"
+            },
+            "offYpp": {
+              "rank": 121,
+              "rushAtt": 467,
+              "passAtt": 319,
+              "yards": 3892,
+              "ypp": 5,
+              "team": "Buffalo"
+            },
+            "defYpp": {
+              "rank": 77,
+              "rushAtt": 408,
+              "passAtt": 325,
+              "yards": 4056,
+              "ypp": 5.5,
+              "team": "Buffalo"
+            },
+            "offOppYpg": {
+              "rank": 89,
+              "average": -12,
+              "team": "BUFFALO"
+            },
+            "defOppYpg": {
+              "rank": 111,
+              "average": -32.1,
+              "team": "BUFFALO"
+            },
+            "st": {
+              "rank": 120,
+              "stIncK": 8.8,
+              "netPunts": 36.6,
+              "prOff": 7.3,
+              "oppNetP": 39.1,
+              "krOff": 23.2,
+              "oppNetKo": 43.2,
+              "netKo": 39.7,
+              "td": -2,
+              "stRating": 5.88,
+              "stRank": 128,
+              "kickerRating": 2.9,
+              "kickerRank": 61,
+              "fgTotal": "15-19",
+              "fgPct": 79,
+              "fg50Plus": "1-1",
+              "team": "Buffalo"
+            }
+          },
+          "away": {
+            "power": {
+              "start": 104,
+              "current": 110,
+              "delta": 6,
+              "team": "Toledo"
+            },
+            "agg": {
+              "rank": 79,
+              "agg": 99.12,
+              "team": "Toledo"
+            },
+            "passD": {
+              "rank": 47,
+              "yards": 187.6,
+              "att": 351,
+              "comp": 187,
+              "compPct": 53.3,
+              "td": 14,
+              "int": 6,
+              "grade": 10,
+              "opp": 10.34,
+              "team": "Toledo"
+            },
+            "offYpp": {
+              "rank": 26,
+              "rushAtt": 437,
+              "passAtt": 329,
+              "yards": 4824,
+              "ypp": 6.3,
+              "team": "Toledo"
+            },
+            "defYpp": {
+              "rank": 8,
+              "rushAtt": 377,
+              "passAtt": 351,
+              "yards": 3205,
+              "ypp": 4.4,
+              "team": "Toledo"
+            },
+            "offOppYpg": {
+              "rank": 25,
+              "average": 68.7,
+              "team": "TOLEDO"
+            },
+            "defOppYpg": {
+              "rank": 55,
+              "average": 26.8,
+              "team": "TOLEDO"
+            },
+            "st": {
+              "rank": 117,
+              "stIncK": 9,
+              "netPunts": 39.3,
+              "prOff": 10.2,
+              "oppNetP": 40.7,
+              "krOff": 15.5,
+              "oppNetKo": 41.1,
+              "netKo": 38.9,
+              "td": 0,
+              "stRating": 6.78,
+              "stRank": 115,
+              "kickerRating": 2.23,
+              "kickerRank": 105,
+              "fgTotal": "11-15",
+              "fgPct": 73,
+              "fg50Plus": "0-0",
+              "team": "Toledo"
+            }
+          },
+          "baseFairHomeMargin": -7.2912890922959575,
+          "adjustedFairHomeMargin": -7.040340984571236,
+          "governance": "ACTIVE_CAPPED_RESIDUAL",
+          "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
+          "totalImpact": 0
+        },
+        "sourceValid": true
+      },
+      "modelHomeMargin": -5.95611902115483,
+      "spreadLean": "Buffalo",
+      "selectedModel": "ensemble",
+      "shadowModels": {
+        "version": "market-anchor-candidate-v1",
+        "researchOnly": true,
+        "promoted": false,
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "computedAt": "2026-11-29T04:24:52.086Z",
+        "marketAnchorCandidate": {
+          "homeMargin": -7.040340984571236
+        },
+        "ensembleAnchorCandidate": {
+          "homeMargin": -5.95611902115483
+        }
+      },
+      "modelComputation": {
+        "version": "1.2-input-integrity",
+        "computedAt": "2026-11-29T04:24:52.086Z",
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "marketAnchorSource": "preserved-named-market-model",
+        "comparableCoverage": true
+      },
+      "marketCalibratedFair": "Toledo -7",
+      "marketCalibratedHomeMargin": -7.040340984571236,
+      "multiModel": {
+        "market": {
+          "fair": "Toledo -7",
+          "homeMargin": -7.040340984571236,
+          "edge": 0.040340984571235694,
+          "side": "Toledo",
+          "confidence": "Low",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "base": -7,
+            "power": -0.1266666666666666,
+            "units": -0.1646224256292906,
+            "anchorSource": "preserved-named-market-model",
+            "philInseason": {
+              "adjustment": 0.25094810772472176,
+              "powerMargin": -3,
+              "powerAdj": 1.2873867276887871,
+              "profileAdj": -0.2864386199640655,
+              "matchupAdj": -0.75,
+              "cap": 0.85,
+              "sourceDate": "2026-11-22"
+            }
+          }
+        },
+        "independent": {
+          "fair": "Toledo -5",
+          "homeMargin": -5.069028323814134,
+          "edge": 1.930971676185866,
+          "side": "Buffalo",
+          "confidence": "High",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "sources": [
+              {
+                "name": "Independent preseason/unit composite",
+                "margin": -5.100244178220486,
+                "weight": 0.45
+              },
+              {
+                "name": "ESPN FPI",
+                "margin": -7.305999999999999,
+                "weight": 0.35
+              },
+              {
+                "name": "Phil current power",
+                "margin": -1.0840922180745787,
+                "weight": 0.2
+              }
+            ],
+            "opponentAdjustedLive": 0
+          }
+        },
+        "ensemble": {
+          "fair": "Toledo -6",
+          "homeMargin": -5.95611902115483,
+          "edge": 1.04388097884517,
+          "side": "Buffalo",
+          "confidence": "Low",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "independent": -5.069028323814134,
+            "marketCalibrated": -7.040340984571236,
+            "independentWeight": 0.55,
+            "marketWeight": 0.44999999999999996,
+            "agreement": false
+          },
+          "tags": [],
+          "decisionScore": 1.2735347941911073
+        }
+      }
     },
     {
       "gameId": "ESPN-401869545",
@@ -237,24 +2561,87 @@
       "currentTotal": null,
       "currentMoneyline": null,
       "marketSource": null,
-      "modelSpread": null,
+      "modelSpread": "Georgia -3",
       "modelTotal": null,
       "modelEdgeMagnitude": null,
       "finalExecutableEdge": null,
-      "independentFootballFair": null,
-      "independentFootballHomeMargin": null,
+      "independentFootballFair": "Georgia -3",
+      "independentFootballHomeMargin": 3.023093740210707,
       "independentFootballEdge": null,
       "independentFootballSide": null,
-      "independentFootballConfidence": null,
+      "independentFootballConfidence": "High",
       "priority": "low",
-      "stage": "deep-dive-pending",
-      "deepDiveStatus": "PENDING",
-      "deepDiveEvidenceCount": 0,
-      "confidence": "pending",
+      "stage": "deep-dive-complete-source-limited",
+      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
+      "deepDiveEvidenceCount": 8,
+      "confidence": "High",
       "informationQuality": "source-limited",
-      "thresholdStatus": "MARKET/EXECUTION PENDING · DEEP DIVE PENDING",
-      "action": "RESEARCH — Deep Dive not yet evidence-complete",
-      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward."
+      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET LIMITED",
+      "action": "PASS/WATCH pending Bet Activation Gate",
+      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward.",
+      "modelLean": null,
+      "modelGrade": null,
+      "modelComponents": {
+        "base": null,
+        "power": 0,
+        "units": 0,
+        "confidence": 0.8400000000000001,
+        "prePhilHomeMargin": null,
+        "anchorSource": "preserved-named-market-model",
+        "modelVersion": "input-integrity-v2",
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_MARKET_UNAVAILABLE"
+      },
+      "modelHomeMargin": 3.023093740210707,
+      "spreadLean": null,
+      "selectedModel": "independent",
+      "shadowModels": null,
+      "modelComputation": {
+        "version": "1.2-input-integrity",
+        "computedAt": "2026-11-29T04:24:52.100Z",
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "marketAnchorSource": null,
+        "comparableCoverage": true
+      },
+      "marketCalibratedFair": null,
+      "marketCalibratedHomeMargin": null,
+      "multiModel": {
+        "market": null,
+        "independent": {
+          "fair": "Georgia -3",
+          "homeMargin": 3.023093740210707,
+          "edge": null,
+          "side": null,
+          "confidence": "High",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "sources": [
+              {
+                "name": "Independent preseason/unit composite",
+                "margin": 2.8956214833759595,
+                "weight": 0.45
+              },
+              {
+                "name": "ESPN FPI",
+                "margin": 3.881999999999998,
+                "weight": 0.35
+              },
+              {
+                "name": "Phil current power",
+                "margin": 1.8068203634576316,
+                "weight": 0.2
+              }
+            ],
+            "opponentAdjustedLive": 0
+          }
+        },
+        "ensemble": null
+      }
     },
     {
       "gameId": "ESPN-401869532",
@@ -267,24 +2654,407 @@
       "currentTotal": 53.5,
       "currentMoneyline": "North Texas +220 / UTSA -270",
       "marketSource": "ESPN DraftKings",
-      "modelSpread": null,
-      "modelTotal": null,
-      "modelEdgeMagnitude": null,
+      "modelSpread": "UTSA -5",
+      "modelTotal": 53,
+      "modelEdgeMagnitude": 2.5328197859302257,
       "finalExecutableEdge": null,
-      "independentFootballFair": null,
-      "independentFootballHomeMargin": null,
-      "independentFootballEdge": null,
-      "independentFootballSide": null,
-      "independentFootballConfidence": null,
+      "independentFootballFair": "UTSA -2",
+      "independentFootballHomeMargin": 1.8721075669844691,
+      "independentFootballEdge": 5.627892433015531,
+      "independentFootballSide": "North Texas",
+      "independentFootballConfidence": "High",
       "priority": "low",
-      "stage": "deep-dive-pending",
-      "deepDiveStatus": "PENDING",
-      "deepDiveEvidenceCount": 0,
-      "confidence": "pending",
+      "stage": "deep-dive-complete-source-limited",
+      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
+      "deepDiveEvidenceCount": 9,
+      "confidence": "Low",
       "informationQuality": "market-available",
-      "thresholdStatus": "MARKET AVAILABLE · DEEP DIVE PENDING",
-      "action": "RESEARCH — Deep Dive not yet evidence-complete",
-      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward."
+      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET AVAILABLE",
+      "action": "PASS/WATCH pending Bet Activation Gate",
+      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward.",
+      "marketModelAnchor": {
+        "baseHomeMargin": 7.5,
+        "source": "selected-week-opening-market",
+        "sourceMarket": "UTSA -7.5",
+        "sourceObservedAt": "2026-11-29T04:24:50.332Z",
+        "calibrationStatus": "prospective-week-initialization"
+      },
+      "modelLean": "Lean UTSA",
+      "modelGrade": "Watch",
+      "modelComponents": {
+        "base": 7.5,
+        "power": 0.4677380952380952,
+        "units": 0.41177257525083605,
+        "confidence": 0.45833333333333337,
+        "prePhilHomeMargin": 8.379510670488932,
+        "anchorSource": "preserved-named-market-model",
+        "modelVersion": "input-integrity-v2",
+        "philInseason": {
+          "adjustment": 0.3705361122406612,
+          "powerAdj": 1.1461467988533203,
+          "profileAdj": -0.5293408531611441,
+          "matchupAdj": -0.24626983345151499,
+          "profileRaw": -0.7562012188016345,
+          "matchupRaw": -0.28972921582531175,
+          "powerMargin": 12.2,
+          "philCompositeMargin": 11.424389313387339,
+          "coverage": 6,
+          "cap": 0.85,
+          "sourceDate": "2026-11-22",
+          "categoryResiduals": {
+            "agg": {
+              "home": {
+                "actual": -0.18248175182481752,
+                "expected": 0.14375630269217618,
+                "residual": -0.3262380545169937
+              },
+              "away": {
+                "actual": 0.40145985401459855,
+                "expected": -0.22984764780726488,
+                "residual": 0.6313075018218635
+              },
+              "diff": -0.9575455563388572
+            },
+            "passD": {
+              "home": {
+                "actual": 0.2116788321167883,
+                "expected": 0.0959509945508043,
+                "residual": 0.11572783756598401
+              },
+              "away": {
+                "actual": -0.8248175182481752,
+                "expected": -0.15341317207840469,
+                "residual": -0.6714043461697705
+              },
+              "diff": 0.7871321837357546
+            },
+            "offYpp": {
+              "home": {
+                "actual": -0.021897810218978103,
+                "expected": 0.07053929801690392,
+                "residual": -0.09243710823588203
+              },
+              "away": {
+                "actual": 0.9124087591240876,
+                "expected": -0.1127831714055583,
+                "residual": 1.025191930529646
+              }
+            },
+            "defYpp": {
+              "home": {
+                "actual": -0.24087591240875914,
+                "expected": 0.08675596009124313,
+                "residual": -0.32763187250000225
+              },
+              "away": {
+                "actual": -0.5474452554744526,
+                "expected": -0.1387115068125527,
+                "residual": -0.4087337486618998
+              }
+            },
+            "offOppYpg": {
+              "home": {
+                "actual": -0.5328467153284672,
+                "expected": 0.09228300890858841,
+                "residual": -0.6251297242370556
+              },
+              "away": {
+                "actual": 0.9124087591240876,
+                "expected": -0.14754853966740425,
+                "residual": 1.0599572987914918
+              }
+            },
+            "defOppYpg": {
+              "home": {
+                "actual": 0.27007299270072993,
+                "expected": 0.10366437580904483,
+                "residual": 0.1664086168916851
+              },
+              "away": {
+                "actual": -0.4306569343065693,
+                "expected": -0.16547094098007398,
+                "residual": -0.26518599332649534
+              }
+            },
+            "st": {
+              "home": {
+                "actual": -0.45985401459854014,
+                "expected": 0.03717644228066066,
+                "residual": -0.4970304568792008
+              },
+              "away": {
+                "actual": -0.27007299270072993,
+                "expected": -0.05944030036964387,
+                "residual": -0.21063269233108606
+              },
+              "diff": -0.2863977645481147
+            }
+          },
+          "matchupDetail": {
+            "homeOffEdge": 0.3162966404260178,
+            "awayOffEdge": 1.3528238030296482,
+            "yppMatchup": -0.5182635813018153,
+            "homeOppAdjYpgEdge": -0.35994373091056026,
+            "awayOppAdjYpgEdge": 0.8935486818998067,
+            "oppAdjYpgMatchup": -0.6267462064051835,
+            "passResidualDiff": 0.7871321837357546
+          },
+          "home": {
+            "power": {
+              "start": 126,
+              "current": 121,
+              "delta": -5,
+              "team": "UTSA"
+            },
+            "agg": {
+              "rank": 82,
+              "agg": 97.89,
+              "team": "UTSA"
+            },
+            "passD": {
+              "rank": 55,
+              "yards": 200.3,
+              "att": 317,
+              "comp": 185,
+              "compPct": 58.4,
+              "td": 15,
+              "int": 8,
+              "grade": 9.9,
+              "opp": 12.48,
+              "team": "UTSA"
+            },
+            "offYpp": {
+              "rank": 71,
+              "rushAtt": 410,
+              "passAtt": 330,
+              "yards": 4240,
+              "ypp": 5.7,
+              "team": "UTSA"
+            },
+            "defYpp": {
+              "rank": 86,
+              "rushAtt": 439,
+              "passAtt": 317,
+              "yards": 4226,
+              "ypp": 5.6,
+              "team": "UTSA"
+            },
+            "offOppYpg": {
+              "rank": 106,
+              "average": -26.9,
+              "team": "UTSA"
+            },
+            "defOppYpg": {
+              "rank": 51,
+              "average": 29.4,
+              "team": "UTSA"
+            },
+            "st": {
+              "rank": 82,
+              "stIncK": 10.5,
+              "netPunts": 38.3,
+              "prOff": 8.1,
+              "oppNetP": 41.3,
+              "krOff": 26.7,
+              "oppNetKo": 38.6,
+              "netKo": 38.5,
+              "td": 0,
+              "stRating": 7.27,
+              "stRank": 101,
+              "kickerRating": 3.23,
+              "kickerRank": 36,
+              "fgTotal": "13-16",
+              "fgPct": 81,
+              "fg50Plus": "2-2",
+              "team": "UTSA"
+            }
+          },
+          "away": {
+            "power": {
+              "start": 105,
+              "current": 111,
+              "delta": 6,
+              "team": "North Texas"
+            },
+            "agg": {
+              "rank": 42,
+              "agg": 106.8,
+              "team": "North Texas"
+            },
+            "passD": {
+              "rank": 126,
+              "yards": 219.5,
+              "att": 296,
+              "comp": 188,
+              "compPct": 63.5,
+              "td": 24,
+              "int": 9,
+              "grade": 6.7,
+              "opp": 11.99,
+              "team": "North Texas"
+            },
+            "offYpp": {
+              "rank": 7,
+              "rushAtt": 417,
+              "passAtt": 376,
+              "yards": 5572,
+              "ypp": 7,
+              "team": "North Texas"
+            },
+            "defYpp": {
+              "rank": 107,
+              "rushAtt": 427,
+              "passAtt": 296,
+              "yards": 4319,
+              "ypp": 6,
+              "team": "North Texas"
+            },
+            "offOppYpg": {
+              "rank": 7,
+              "average": 117.2,
+              "team": "NORTH TEXAS"
+            },
+            "defOppYpg": {
+              "rank": 99,
+              "average": -11.6,
+              "team": "NORTH TEXAS"
+            },
+            "st": {
+              "rank": 75,
+              "stIncK": 10.7,
+              "netPunts": 37.4,
+              "prOff": 15.7,
+              "oppNetP": 36.9,
+              "krOff": 15.3,
+              "oppNetKo": 43.8,
+              "netKo": 41.6,
+              "td": 1,
+              "stRating": 7.65,
+              "stRank": 88,
+              "kickerRating": 3.03,
+              "kickerRank": 51,
+              "fgTotal": "13-16",
+              "fgPct": 81,
+              "fg50Plus": "0-2",
+              "team": "North Texas"
+            }
+          },
+          "baseFairHomeMargin": 8.379510670488932,
+          "adjustedFairHomeMargin": 8.750046782729592,
+          "governance": "ACTIVE_CAPPED_RESIDUAL",
+          "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
+          "totalImpact": 0
+        },
+        "sourceValid": true
+      },
+      "modelHomeMargin": 4.967180214069774,
+      "spreadLean": "North Texas",
+      "selectedModel": "ensemble",
+      "shadowModels": {
+        "version": "market-anchor-candidate-v1",
+        "researchOnly": true,
+        "promoted": false,
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "computedAt": "2026-11-29T04:24:52.106Z",
+        "marketAnchorCandidate": {
+          "homeMargin": 8.750046782729592
+        },
+        "ensembleAnchorCandidate": {
+          "homeMargin": 4.967180214069774
+        }
+      },
+      "modelComputation": {
+        "version": "1.2-input-integrity",
+        "computedAt": "2026-11-29T04:24:52.106Z",
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "marketAnchorSource": "preserved-named-market-model",
+        "comparableCoverage": true
+      },
+      "marketCalibratedFair": "UTSA -9",
+      "marketCalibratedHomeMargin": 8.750046782729592,
+      "multiModel": {
+        "market": {
+          "fair": "UTSA -9",
+          "homeMargin": 8.750046782729592,
+          "edge": 1.2500467827295925,
+          "side": "UTSA",
+          "confidence": "Low",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "base": 7.5,
+            "power": 0.4677380952380952,
+            "units": 0.41177257525083605,
+            "anchorSource": "preserved-named-market-model",
+            "philInseason": {
+              "adjustment": 0.3705361122406612,
+              "powerMargin": 12.2,
+              "powerAdj": 1.1461467988533203,
+              "profileAdj": -0.5293408531611441,
+              "matchupAdj": -0.24626983345151499,
+              "cap": 0.85,
+              "sourceDate": "2026-11-22"
+            }
+          }
+        },
+        "independent": {
+          "fair": "UTSA -2",
+          "homeMargin": 1.8721075669844691,
+          "edge": 5.627892433015531,
+          "side": "North Texas",
+          "confidence": "High",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "sources": [
+              {
+                "name": "Independent preseason/unit composite",
+                "margin": 1.977732048003148,
+                "weight": 0.45
+              },
+              {
+                "name": "ESPN FPI",
+                "margin": -0.516,
+                "weight": 0.35
+              },
+              {
+                "name": "Phil current power",
+                "margin": 5.813640726915262,
+                "weight": 0.2
+              }
+            ],
+            "opponentAdjustedLive": 0
+          }
+        },
+        "ensemble": {
+          "fair": "UTSA -5",
+          "homeMargin": 4.967180214069774,
+          "edge": 2.5328197859302257,
+          "side": "North Texas",
+          "confidence": "Low",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "independent": 1.8721075669844691,
+            "marketCalibrated": 8.750046782729592,
+            "independentWeight": 0.55,
+            "marketWeight": 0.44999999999999996,
+            "agreement": false
+          },
+          "tags": [
+            "Competitive-Game Edge",
+            "Key-Number Cross"
+          ],
+          "decisionScore": 3.740040138834875
+        }
+      }
     },
     {
       "gameId": "ESPN-401869534",
@@ -307,14 +3077,49 @@
       "independentFootballSide": null,
       "independentFootballConfidence": null,
       "priority": "low",
-      "stage": "deep-dive-pending",
-      "deepDiveStatus": "PENDING",
-      "deepDiveEvidenceCount": 0,
-      "confidence": "pending",
+      "stage": "deep-dive-complete-source-limited",
+      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
+      "deepDiveEvidenceCount": 6,
+      "confidence": "coverage-limited",
       "informationQuality": "source-limited",
-      "thresholdStatus": "MARKET/EXECUTION PENDING · DEEP DIVE PENDING",
-      "action": "RESEARCH — Deep Dive not yet evidence-complete",
-      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward."
+      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET LIMITED",
+      "action": "PASS/WATCH pending Bet Activation Gate",
+      "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward.",
+      "modelLean": null,
+      "modelGrade": null,
+      "modelComponents": {
+        "base": null,
+        "power": 0,
+        "units": 0,
+        "confidence": 0.7200000000000001,
+        "prePhilHomeMargin": null,
+        "anchorSource": "preserved-named-market-model",
+        "modelVersion": "input-integrity-v2",
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
+      },
+      "modelHomeMargin": null,
+      "spreadLean": null,
+      "shadowModels": null,
+      "modelComputation": {
+        "version": "1.2-input-integrity",
+        "computedAt": "2026-11-29T04:24:52.107Z",
+        "inputDates": {
+          "fpi": "2026-11-29T04:24:11.670Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-11-29T04:24:11.586Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "marketAnchorSource": null,
+        "comparableCoverage": false
+      },
+      "marketCalibratedFair": null,
+      "marketCalibratedHomeMargin": null,
+      "multiModel": {
+        "market": null,
+        "independent": null,
+        "ensemble": null
+      }
     }
   ],
   "bestBets": [],
@@ -325,19 +3130,28 @@
     "reason": "No selected-week official bet has cleared the governed Bet Activation Gate. Market observations or raw model discrepancies alone cannot satisfy Final Executable Edge."
   },
   "runtimePersistence": {
-    "status": "ROLLOVER-BOOTSTRAP",
-    "source": "ESPN selected-week schedule",
-    "renderedRowCount": 0,
-    "deepDiveCompleteCount": 0,
-    "capturedAt": "2026-11-29T04:24:05.225Z"
+    "status": "ACTIVE",
+    "source": "https://cfb-betting-intelligence.netlify.app/",
+    "capturedAt": "2026-11-29T04:27:46.196Z",
+    "selectedWeek": "Week 14",
+    "modelPromotion": {
+      "marketCount": 7,
+      "independentCount": 8,
+      "ensembleCount": 7,
+      "rejected": 0
+    },
+    "renderedRowCount": 10,
+    "deepDiveCompleteCount": 10,
+    "deepDiveFullEvidenceCount": 0,
+    "deepDiveSourceLimitedCount": 10
   },
   "modelRuntime": {
-    "week": 13,
-    "promotedGameCount": 0,
-    "totalPromotedGameCount": 0,
-    "independentGameCount": 0,
-    "rejectedFallbackCount": 1,
-    "generatedAt": "2026-11-29T03:26:27.177Z",
+    "week": 14,
+    "promotedGameCount": 7,
+    "totalPromotedGameCount": 7,
+    "independentGameCount": 8,
+    "rejectedFallbackCount": 3,
+    "generatedAt": "2026-11-29T04:24:51.664Z",
     "status": "browser-governed-model-active",
     "note": "Only source-valid model outputs are promoted. Zero-information Pick/0.0 fallbacks are explicitly rejected; finalExecutableEdge remains separately gated."
   },

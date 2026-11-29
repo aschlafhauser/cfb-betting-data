@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "status": "prospective-live",
-  "updatedAt": "2026-11-29T04:18:42.816Z",
+  "updatedAt": "2026-11-29T04:27:46.383Z",
   "research": {
     "selectedBand": "+3.5 to +7",
     "primaryRule": "Underdog between +3.5 and +7 with at least 2 of 3 advantages (rest/schedule, non-explosive down-to-down efficiency, QB passing efficiency/YPA) plus a verified live moneyline better than the frozen fair-ML estimate.",
@@ -26,7 +26,7 @@
     "criterionAssessment": {
       "version": "v1.1-governed-2026-09-12",
       "status": "COMPLETE",
-      "assessedAt": "2026-11-29T04:18:42.742Z",
+      "assessedAt": "2026-11-29T04:27:46.300Z",
       "timing": "Complete during Sunday kickoff / Monday early-week screen; refresh after material schedule, statistical, QB or availability changes.",
       "methods": {
         "rest": "PASS when ESPN FPI prior-schedule rank shows the underdog faced a schedule at least 10 ranks stronger (lower rank). Otherwise FAIL; absence of a comparable opponent row cannot create a pass.",
@@ -36,7 +36,7 @@
       "provenance": [
         "data/espn-fpi-current.json",
         "data/team-metrics-current.json",
-        "data/upset-research-2026-w13.json"
+        "data/upset-research-2026-w14.json"
       ]
     }
   },
@@ -47,10 +47,10 @@
     "executionRule": "After the 2-of-3 profile qualifies, verified live ML must be better than model fair ML."
   },
   "sundayWeek2Rerun": {
-    "timestamp": "2026-11-29T04:18:42.742Z",
+    "timestamp": "2026-11-29T04:27:46.300Z",
     "result": "CURRENT SCREEN + CRITERIA COMPLETE",
-    "criterionAssessment": "0/0 candidates fully assessed",
-    "note": "Canonical board produced 0 +3.5-to-+7 underdogs. All three football-profile criteria are governed and complete; moneyline availability/value remains a separate gate."
+    "criterionAssessment": "2/2 candidates fully assessed",
+    "note": "Canonical board produced 2 +3.5-to-+7 underdogs. All three football-profile criteria are governed and complete; moneyline availability/value remains a separate gate."
   },
   "candidates": [
     {
@@ -1577,6 +1577,104 @@
       "note": "All three football-profile criteria are explicitly assessed from governed schedule, opponent-adjusted efficiency, QB/YPA and completed Deep Dive evidence. Price remains a separate execution gate.",
       "historicalStatus": "CURRENT-SCREEN",
       "lifecycleStatus": "HISTORICAL"
+    },
+    {
+      "week": 14,
+      "canonicalGameId": "ESPN-401869546",
+      "legacyGameId": null,
+      "team": "Louisiana Tech",
+      "opponent": "Georgia Southern",
+      "modelSpread": "Georgia Southern -2",
+      "currentSpread": "+3.5",
+      "currentMoneyline": "+130",
+      "moneylineStatus": "CURRENT",
+      "moneylineSource": "ESPN DraftKings",
+      "moneylineTimestamp": "2026-11-29T04:27:46.196Z",
+      "moneylineExecutionVerified": false,
+      "profileScore": 4.3,
+      "researchTier": "D",
+      "qualifiers": {
+        "rest": {
+          "qualifies": true,
+          "reason": "Material schedule edge: ESPN FPI prior-schedule rank 86 vs 110; PASS requires the underdog's prior schedule to be at least 10 ranks stronger (lower rank).",
+          "source": "ESPN FPI prior schedule-strength rank",
+          "sourceUpdatedAt": "2026-11-29T04:24:11.670Z",
+          "status": "PASS"
+        },
+        "nonExplosive": {
+          "qualifies": true,
+          "reason": "Advantage: ESPN opponent-adjusted total per-play efficiency 66.6 vs 56.0.",
+          "source": "ESPN opponent-adjusted total efficiency",
+          "sourceUpdatedAt": "2026-11-29T04:24:11.670Z",
+          "status": "PASS"
+        },
+        "qbYpa": {
+          "qualifies": true,
+          "reason": "PASS: governed current passing YPA is 8.7 vs 7.5; PASS requires at least a +0.5 YPA edge when the Deep Dive does not identify a directional QB advantage.",
+          "source": "ESPN team metrics yards per pass attempt",
+          "sourceUpdatedAt": "2026-11-29T04:24:11.586Z",
+          "status": "PASS"
+        }
+      },
+      "qualifierCount": 3,
+      "profileQualifies": true,
+      "criterionAssessmentStatus": "COMPLETE",
+      "criterionAssessmentVersion": "v1.1-governed-2026-09-12",
+      "criterionAssessedAt": "2026-11-29T04:27:46.300Z",
+      "mlValueQualifies": null,
+      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
+      "status": "CURRENT-SCREEN",
+      "action": "Football profile qualifies; evaluate the separate fair-ML value gate at the current governed price.",
+      "note": "All three football-profile criteria are explicitly assessed from governed schedule, opponent-adjusted efficiency, QB/YPA and completed Deep Dive evidence. Price remains a separate execution gate."
+    },
+    {
+      "week": 14,
+      "canonicalGameId": "ESPN-401869536",
+      "legacyGameId": null,
+      "team": "Buffalo",
+      "opponent": "Toledo",
+      "modelSpread": "Toledo -6",
+      "currentSpread": "+7",
+      "currentMoneyline": "+215",
+      "moneylineStatus": "CURRENT",
+      "moneylineSource": "ESPN DraftKings",
+      "moneylineTimestamp": "2026-11-29T04:27:46.196Z",
+      "moneylineExecutionVerified": false,
+      "profileScore": 2,
+      "researchTier": "D",
+      "qualifiers": {
+        "rest": {
+          "qualifies": true,
+          "reason": "Material schedule edge: ESPN FPI prior-schedule rank 124 vs 138; PASS requires the underdog's prior schedule to be at least 10 ranks stronger (lower rank).",
+          "source": "ESPN FPI prior schedule-strength rank",
+          "sourceUpdatedAt": "2026-11-29T04:24:11.670Z",
+          "status": "PASS"
+        },
+        "nonExplosive": {
+          "qualifies": false,
+          "reason": "No advantage: ESPN opponent-adjusted total per-play efficiency 32.9 vs 46.5.",
+          "source": "ESPN opponent-adjusted total efficiency",
+          "sourceUpdatedAt": "2026-11-29T04:24:11.670Z",
+          "status": "FAIL"
+        },
+        "qbYpa": {
+          "qualifies": false,
+          "reason": "FAIL: governed current passing YPA is 5.6 vs 8.2; PASS requires at least a +0.5 YPA edge when the Deep Dive does not identify a directional QB advantage.",
+          "source": "ESPN team metrics yards per pass attempt",
+          "sourceUpdatedAt": "2026-11-29T04:24:11.586Z",
+          "status": "FAIL"
+        }
+      },
+      "qualifierCount": 1,
+      "profileQualifies": false,
+      "criterionAssessmentStatus": "COMPLETE",
+      "criterionAssessmentVersion": "v1.1-governed-2026-09-12",
+      "criterionAssessedAt": "2026-11-29T04:27:46.300Z",
+      "mlValueQualifies": null,
+      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
+      "status": "CURRENT-SCREEN",
+      "action": "No Special: football profile clears 1/3 criteria; retain as an in-band watchlist candidate.",
+      "note": "All three football-profile criteria are explicitly assessed from governed schedule, opponent-adjusted efficiency, QB/YPA and completed Deep Dive evidence. Price remains a separate execution gate."
     }
   ],
   "parlayLab": [],
@@ -1609,5 +1707,5 @@
     "weekBindingFixedAt": "2026-08-30T08:30:00-04:00",
     "week0Handling": "No retroactive official wager was created."
   },
-  "week": 13
+  "week": 14
 }

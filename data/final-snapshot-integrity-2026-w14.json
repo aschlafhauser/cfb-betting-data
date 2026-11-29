@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "cfb-final-snapshot-integrity-v2",
+  "sport": "CFB",
+  "season": 2026,
+  "week": 14,
+  "verifiedAt": "2026-11-29T04:27:46.479Z",
+  "status": "IN_PROGRESS",
+  "blocking": false,
+  "counts": {
+    "selectedWeekGames": 10,
+    "validPreKickoffSnapshots": 0,
+    "pendingBeforeKickoff": 10,
+    "invalidKickoffProvenance": 0,
+    "permanentFailures": 0,
+    "acknowledgedPermanentExceptions": 0,
+    "unacknowledgedPermanentFailures": 0
+  },
+  "permanentFailures": [],
+  "acknowledgedFailures": [],
+  "unacknowledgedFailures": [],
+  "invalidKickoffGames": [],
+  "pendingGames": [
+    {
+      "canonicalGameId": "ESPN-401869535",
+      "game": "Jacksonville State at Liberty",
+      "kickoff": "2026-12-05T00:00:00.000Z",
+      "status": "PENDING",
+      "snapshotFile": null,
+      "frozenAt": null
+    },
+    {
+      "canonicalGameId": "ESPN-401869546",
+      "game": "Louisiana Tech at Georgia Southern",
+      "kickoff": "2026-12-05T00:00:00.000Z",
+      "status": "PENDING",
+      "snapshotFile": null,
+      "frozenAt": null
+    },
+    {
+      "canonicalGameId": "ESPN-401869533",
+      "game": "Texas Tech at Utah",
+      "kickoff": "2026-12-05T01:00:00.000Z",
+      "status": "PENDING",
+      "snapshotFile": null,
+      "frozenAt": null
+    },
+    {
+      "canonicalGameId": "ESPN-401869542",
+      "game": "San Diego State at Boise State",
+      "kickoff": "2026-12-05T01:00:00.000Z",
+      "status": "PENDING",
+      "snapshotFile": null,
+      "frozenAt": null
+    },
+    {
+      "canonicalGameId": "ESPN-401874049",
+      "game": "TBD at New Mexico",
+      "kickoff": "2026-12-05T02:00:00.000Z",
+      "status": "PENDING",
+      "snapshotFile": null,
+      "frozenAt": null
+    },
+    {
+      "canonicalGameId": "ESPN-401858318",
+      "game": "Wake Forest at Miami",
+      "kickoff": "2026-12-05T17:00:00.000Z",
+      "status": "PENDING",
+      "snapshotFile": null,
+      "frozenAt": null
+    },
+    {
+      "canonicalGameId": "ESPN-401869536",
+      "game": "Toledo at Buffalo",
+      "kickoff": "2026-12-05T17:00:00.000Z",
+      "status": "PENDING",
+      "snapshotFile": null,
+      "frozenAt": null
+    },
+    {
+      "canonicalGameId": "ESPN-401869545",
+      "game": "Texas at Georgia",
+      "kickoff": "2026-12-05T21:00:00.000Z",
+      "status": "PENDING",
+      "snapshotFile": null,
+      "frozenAt": null
+    },
+    {
+      "canonicalGameId": "ESPN-401869532",
+      "game": "North Texas at UTSA",
+      "kickoff": "2026-12-06T01:00:00.000Z",
+      "status": "PENDING",
+      "snapshotFile": null,
+      "frozenAt": null
+    },
+    {
+      "canonicalGameId": "ESPN-401869534",
+      "game": "TBD at TBD",
+      "kickoff": "2026-12-06T01:00:00.000Z",
+      "status": "PENDING",
+      "snapshotFile": null,
+      "frozenAt": null
+    }
+  ],
+  "passedGames": [],
+  "clearedMalformedLegacyFailures": [],
+  "exceptionLedger": "data/final-snapshot-exceptions.json",
+  "governance": "A missed or invalid pre-kickoff snapshot is never reconstructed or backfilled. A specifically acknowledged historical exception remains permanently visible in this audit but does not keep the current decision system in a false failed state. Any new, unacknowledged miss remains a blocking failure. A prior failure may be cleared only when its recorded kickoff is demonstrably malformed outside the governed season and the canonical kickoff was still in the future when the false failure was first detected."
+}
