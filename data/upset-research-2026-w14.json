@@ -2,7 +2,7 @@
   "version": "3.0-25pt-evidence-capped-research",
   "season": 2026,
   "week": 14,
-  "updatedAt": "2026-11-30T15:15:28.421Z",
+  "updatedAt": "2026-11-30T15:23:54.974Z",
   "status": "PROSPECTIVE-RESEARCH-ONLY",
   "isolation": {
     "productionFairImpact": 0,
@@ -41,12 +41,126 @@
   },
   "coverage": {
     "allUnderdogs": 9,
-    "underdogSpecial": 1,
+    "underdogSpecial": 2,
     "upsetLab": 3,
-    "intermediate": 5,
+    "intermediate": 4,
     "routingViolations": 0
   },
   "underdogSpecial": [
+    {
+      "week": 14,
+      "canonicalGameId": "ESPN-401858318",
+      "team": "Wake Forest",
+      "opponent": "Miami",
+      "currentSpread": "+3.5",
+      "band": "UNDERDOG-SPECIAL",
+      "profileScore": 4.4,
+      "score25": 4.4,
+      "scoreMax": 25,
+      "tier": "D",
+      "components": {
+        "qbStability": 0,
+        "trenchResistance": 2.6,
+        "explosivePath": 1.5,
+        "compression": 0.3,
+        "havocVolatility": 0,
+        "coachingSituational": 0,
+        "availability": 0,
+        "productionModel": 0,
+        "independentModel": 0
+      },
+      "componentEvidence": {
+        "qbStability": {
+          "quality": "LIMITED",
+          "reason": "Season QB EPA missing: capped at 1/4 despite matchup opportunity."
+        },
+        "trenchResistance": {
+          "quality": "PARTIAL",
+          "reason": "Team aggregate and defensive production with capped trench matchup adjustment; line-specific metrics pending."
+        },
+        "explosivePath": {
+          "quality": "PARTIAL",
+          "reason": "YPP-based research proxy. Current observed explosive rates are retained in scoring signals without additional unvalidated score weight."
+        },
+        "compression": {
+          "quality": "PARTIAL",
+          "reason": "Market total alone capped at 1.25/3; possession and drive evidence required for maximum."
+        },
+        "havocVolatility": {
+          "quality": "LIMITED",
+          "reason": "Requires observed opponent-adjusted havoc and opponent turnover-worthy rate; no prose-only points."
+        },
+        "coachingSituational": {
+          "quality": "MISSING",
+          "reason": "No verified quantified situational advantage; neutral."
+        },
+        "availability": {
+          "quality": "MISSING",
+          "reason": "Verified net impact only; unknown is neutral."
+        },
+        "productionModel": {
+          "quality": "ESTIMATED",
+          "reason": "Outright-win probability relative to implied benchmark, not ATS edge."
+        },
+        "independentModel": {
+          "quality": "ESTIMATED-CORRELATED",
+          "reason": "Win-probability corroboration with shared-input credit capped at 1/2."
+        }
+      },
+      "signals": {
+        "observedExplosivePassRate": 0.2646239554317549,
+        "observedExplosiveRushRate": 0.14858490566037735,
+        "observedSackRateAllowed": 0.04456824512534819,
+        "observedDefensiveSackRate": 0.056179775280898875,
+        "statisticsUpdatedAt": "2026-11-30T15:22:09.924Z",
+        "qbSeasonEpa": null,
+        "qbRecentEpa": null,
+        "qbStarterConfirmed": false,
+        "opponentPassDefenseRank": 70,
+        "teamOffenseYppRank": 1,
+        "teamAggregateRank": 6,
+        "teamDefensiveYppRank": 12,
+        "marketTotal": 58.5,
+        "neutralPacePossessions": null,
+        "driveSuccessRate": null,
+        "havocRate": null,
+        "opponentTurnoverWorthyRate": null,
+        "marketWinProbability": 0.43554580738864324,
+        "productionWinProbability": 0.44467194473763105,
+        "independentWinProbability": 0.44467194473763105
+      },
+      "priceStatus": "NO_EXECUTABLE_MONEYLINE",
+      "estimatedWinProbability": 0.44467194473763105,
+      "marketWinProbability": 0.43554580738864324,
+      "narrative": {
+        "upsetCase": "Wake Forest has an upset path built around enough trench resistance to avoid a one-sided game, an explosive-play matchup path. Wake Forest OL/RB vs Miami DL/LB — Miami ++",
+        "whyItCouldFail": "The case can fail if no clear QB/passing advantage, neither pricing model currently supports the underdog.",
+        "keyThingsToWatch": [
+          "pressure rate and line-of-scrimmage control",
+          "game pace / possession count",
+          "late availability and inactives"
+        ],
+        "evidence": [
+          "Wake Forest OL/RB vs Miami DL/LB — Miami ++",
+          "Wake Forest QB/WR vs Miami DB — Miami ++",
+          "Miami OL/RB vs Wake Forest DL/LB — Miami +",
+          "Phil Steele current power rating: Wake Forest 145 vs Miami 139.",
+          "Canonical selected-week market: Wake Forest +3.5, total 58.5; production model no directional support edge 0.36290675947805173; Football Independent Wake Forest edge 0.5106423859510594."
+        ]
+      },
+      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
+      "informationQuality": "source-limited",
+      "researchFlags": {
+        "highProfile": false,
+        "modelSupport": false,
+        "volatilityPath": false
+      },
+      "scoreAudit": {
+        "version": "v3.0-25pt-evidence-capped",
+        "rule": "25-point directional rubric. Qualitative credit requires underdog-favorable evidence; model support is directional; no keyword-presence points."
+      },
+      "governance": "RESEARCH-ONLY — cannot alter production fair, model weights, Bet Activation Gate, official ledger, units or historical snapshots."
+    },
     {
       "week": 14,
       "canonicalGameId": "ESPN-401874049",
@@ -112,7 +226,7 @@
         "observedExplosiveRushRate": null,
         "observedSackRateAllowed": null,
         "observedDefensiveSackRate": null,
-        "statisticsUpdatedAt": "2026-11-30T15:15:27.920Z",
+        "statisticsUpdatedAt": "2026-11-30T15:22:09.924Z",
         "qbSeasonEpa": null,
         "qbRecentEpa": null,
         "qbStarterConfirmed": false,
@@ -226,7 +340,7 @@
         "observedExplosiveRushRate": 0.13144329896907217,
         "observedSackRateAllowed": 0.07672634271099744,
         "observedDefensiveSackRate": 0.07061503416856492,
-        "statisticsUpdatedAt": "2026-11-30T15:15:27.920Z",
+        "statisticsUpdatedAt": "2026-11-30T15:22:09.924Z",
         "qbSeasonEpa": null,
         "qbRecentEpa": null,
         "qbStarterConfirmed": false,
@@ -341,7 +455,7 @@
         "observedExplosiveRushRate": 0.14659685863874344,
         "observedSackRateAllowed": 0.038011695906432746,
         "observedDefensiveSackRate": 0.06684491978609626,
-        "statisticsUpdatedAt": "2026-11-30T15:15:27.920Z",
+        "statisticsUpdatedAt": "2026-11-30T15:22:09.924Z",
         "qbSeasonEpa": null,
         "qbRecentEpa": null,
         "qbStarterConfirmed": false,
@@ -456,7 +570,7 @@
         "observedExplosiveRushRate": 0.12376237623762376,
         "observedSackRateAllowed": 0.029154518950437316,
         "observedDefensiveSackRate": 0.06082725060827251,
-        "statisticsUpdatedAt": "2026-11-30T15:15:27.920Z",
+        "statisticsUpdatedAt": "2026-11-30T15:22:09.924Z",
         "qbSeasonEpa": null,
         "qbRecentEpa": null,
         "qbStarterConfirmed": false,
@@ -572,7 +686,7 @@
         "observedExplosiveRushRate": 0.1681614349775785,
         "observedSackRateAllowed": 0.06267806267806268,
         "observedDefensiveSackRate": 0.06640625,
-        "statisticsUpdatedAt": "2026-11-30T15:15:27.920Z",
+        "statisticsUpdatedAt": "2026-11-30T15:22:09.924Z",
         "qbSeasonEpa": null,
         "qbRecentEpa": null,
         "qbStarterConfirmed": false,
@@ -613,120 +727,6 @@
       "researchFlags": {
         "highProfile": false,
         "modelSupport": true,
-        "volatilityPath": false
-      },
-      "scoreAudit": {
-        "version": "v3.0-25pt-evidence-capped",
-        "rule": "25-point directional rubric. Qualitative credit requires underdog-favorable evidence; model support is directional; no keyword-presence points."
-      },
-      "governance": "RESEARCH-ONLY — cannot alter production fair, model weights, Bet Activation Gate, official ledger, units or historical snapshots."
-    },
-    {
-      "week": 14,
-      "canonicalGameId": "ESPN-401858318",
-      "team": "Wake Forest",
-      "opponent": "Miami",
-      "currentSpread": "+3",
-      "band": "INTERMEDIATE",
-      "profileScore": 4.4,
-      "score25": 4.4,
-      "scoreMax": 25,
-      "tier": "D",
-      "components": {
-        "qbStability": 0,
-        "trenchResistance": 2.6,
-        "explosivePath": 1.5,
-        "compression": 0.3,
-        "havocVolatility": 0,
-        "coachingSituational": 0,
-        "availability": 0,
-        "productionModel": 0,
-        "independentModel": 0
-      },
-      "componentEvidence": {
-        "qbStability": {
-          "quality": "LIMITED",
-          "reason": "Season QB EPA missing: capped at 1/4 despite matchup opportunity."
-        },
-        "trenchResistance": {
-          "quality": "PARTIAL",
-          "reason": "Team aggregate and defensive production with capped trench matchup adjustment; line-specific metrics pending."
-        },
-        "explosivePath": {
-          "quality": "PARTIAL",
-          "reason": "YPP-based research proxy. Current observed explosive rates are retained in scoring signals without additional unvalidated score weight."
-        },
-        "compression": {
-          "quality": "PARTIAL",
-          "reason": "Market total alone capped at 1.25/3; possession and drive evidence required for maximum."
-        },
-        "havocVolatility": {
-          "quality": "LIMITED",
-          "reason": "Requires observed opponent-adjusted havoc and opponent turnover-worthy rate; no prose-only points."
-        },
-        "coachingSituational": {
-          "quality": "MISSING",
-          "reason": "No verified quantified situational advantage; neutral."
-        },
-        "availability": {
-          "quality": "MISSING",
-          "reason": "Verified net impact only; unknown is neutral."
-        },
-        "productionModel": {
-          "quality": "ESTIMATED",
-          "reason": "Outright-win probability relative to implied benchmark, not ATS edge."
-        },
-        "independentModel": {
-          "quality": "ESTIMATED-CORRELATED",
-          "reason": "Win-probability corroboration with shared-input credit capped at 1/2."
-        }
-      },
-      "signals": {
-        "observedExplosivePassRate": 0.2646239554317549,
-        "observedExplosiveRushRate": 0.14858490566037735,
-        "observedSackRateAllowed": 0.04456824512534819,
-        "observedDefensiveSackRate": 0.056179775280898875,
-        "statisticsUpdatedAt": "2026-11-30T15:15:27.920Z",
-        "qbSeasonEpa": null,
-        "qbRecentEpa": null,
-        "qbStarterConfirmed": false,
-        "opponentPassDefenseRank": 70,
-        "teamOffenseYppRank": 1,
-        "teamAggregateRank": 6,
-        "teamDefensiveYppRank": 12,
-        "marketTotal": 58.5,
-        "neutralPacePossessions": null,
-        "driveSuccessRate": null,
-        "havocRate": null,
-        "opponentTurnoverWorthyRate": null,
-        "marketWinProbability": 0.44467194473763105,
-        "productionWinProbability": 0.44467194473763105,
-        "independentWinProbability": 0.44467194473763105
-      },
-      "priceStatus": "NO_EXECUTABLE_MONEYLINE",
-      "estimatedWinProbability": 0.44467194473763105,
-      "marketWinProbability": 0.44467194473763105,
-      "narrative": {
-        "upsetCase": "Wake Forest has an upset path built around enough trench resistance to avoid a one-sided game, an explosive-play matchup path. Wake Forest OL/RB vs Miami DL/LB — Miami ++",
-        "whyItCouldFail": "The case can fail if no clear QB/passing advantage, neither pricing model currently supports the underdog.",
-        "keyThingsToWatch": [
-          "pressure rate and line-of-scrimmage control",
-          "game pace / possession count",
-          "late availability and inactives"
-        ],
-        "evidence": [
-          "Wake Forest OL/RB vs Miami DL/LB — Miami ++",
-          "Wake Forest QB/WR vs Miami DB — Miami ++",
-          "Miami OL/RB vs Wake Forest DL/LB — Miami +",
-          "Phil Steele current power rating: Wake Forest 145 vs Miami 139.",
-          "Canonical selected-week market: Wake Forest +3, total 58.5; production model no directional support edge 0.13709324052194827; Football Independent Wake Forest edge 0.010642385951059374."
-        ]
-      },
-      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
-      "informationQuality": "source-limited",
-      "researchFlags": {
-        "highProfile": false,
-        "modelSupport": false,
         "volatilityPath": false
       },
       "scoreAudit": {
@@ -800,7 +800,7 @@
         "observedExplosiveRushRate": 0.14473684210526316,
         "observedSackRateAllowed": 0.03282828282828283,
         "observedDefensiveSackRate": 0.061764705882352944,
-        "statisticsUpdatedAt": "2026-11-30T15:15:27.920Z",
+        "statisticsUpdatedAt": "2026-11-30T15:22:09.924Z",
         "qbSeasonEpa": null,
         "qbRecentEpa": null,
         "qbStarterConfirmed": false,
@@ -915,7 +915,7 @@
         "observedExplosiveRushRate": 0.11306532663316583,
         "observedSackRateAllowed": 0.0797872340425532,
         "observedDefensiveSackRate": 0.07894736842105263,
-        "statisticsUpdatedAt": "2026-11-30T15:15:27.920Z",
+        "statisticsUpdatedAt": "2026-11-30T15:22:09.924Z",
         "qbSeasonEpa": null,
         "qbRecentEpa": null,
         "qbStarterConfirmed": false,
@@ -1029,7 +1029,7 @@
         "observedExplosiveRushRate": 0.11530398322851153,
         "observedSackRateAllowed": 0.05084745762711865,
         "observedDefensiveSackRate": 0.04032258064516129,
-        "statisticsUpdatedAt": "2026-11-30T15:15:27.920Z",
+        "statisticsUpdatedAt": "2026-11-30T15:22:09.924Z",
         "qbSeasonEpa": null,
         "qbRecentEpa": null,
         "qbStarterConfirmed": false,
