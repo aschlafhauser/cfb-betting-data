@@ -3,13 +3,13 @@
   "sport": "CFB",
   "season": 2026,
   "week": 14,
-  "verifiedAt": "2026-12-04T16:25:22.089Z",
+  "verifiedAt": "2026-12-04T17:23:13.230Z",
   "status": "IN_PROGRESS",
   "blocking": false,
   "counts": {
     "selectedWeekGames": 10,
-    "validPreKickoffSnapshots": 0,
-    "pendingBeforeKickoff": 10,
+    "validPreKickoffSnapshots": 1,
+    "pendingBeforeKickoff": 9,
     "invalidKickoffProvenance": 0,
     "permanentFailures": 0,
     "acknowledgedPermanentExceptions": 0,
@@ -20,14 +20,6 @@
   "unacknowledgedFailures": [],
   "invalidKickoffGames": [],
   "pendingGames": [
-    {
-      "canonicalGameId": "ESPN-401869535",
-      "game": "Jacksonville State at Liberty",
-      "kickoff": "2026-12-04T23:00:00.000Z",
-      "status": "PENDING",
-      "snapshotFile": null,
-      "frozenAt": null
-    },
     {
       "canonicalGameId": "ESPN-401869546",
       "game": "Louisiana Tech at Georgia Southern",
@@ -101,7 +93,16 @@
       "frozenAt": null
     }
   ],
-  "passedGames": [],
+  "passedGames": [
+    {
+      "canonicalGameId": "ESPN-401869535",
+      "game": "Jacksonville State at Liberty",
+      "kickoff": "2026-12-04T23:00:00.000Z",
+      "status": "PASS",
+      "snapshotFile": "data/final-snapshots/2026-w14-ESPN-401869535.json",
+      "frozenAt": "2026-12-04T17:23:13.187Z"
+    }
+  ],
   "clearedMalformedLegacyFailures": [],
   "exceptionLedger": "data/final-snapshot-exceptions.json",
   "governance": "A missed or invalid pre-kickoff snapshot is never reconstructed or backfilled. A specifically acknowledged historical exception remains permanently visible in this audit but does not keep the current decision system in a false failed state. Any new, unacknowledged miss remains a blocking failure. A prior failure may be cleared only when its recorded kickoff is demonstrably malformed outside the governed season and the canonical kickoff was still in the future when the false failure was first detected."
