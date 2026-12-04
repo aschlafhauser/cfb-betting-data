@@ -1,14 +1,14 @@
 {
   "season": 2026,
   "week": 14,
-  "updatedAt": "2026-12-04T18:28:11.941Z",
+  "updatedAt": "2026-12-04T19:23:38.439Z",
   "status": "PASS-WITH-IN-PROGRESS-GATES",
   "healthyDefinition": "No hard data/runtime gate may fail. Persisted live-browser, statistical-display and market-derived-integrity failures are sticky until their explicit clean verification path clears them.",
   "gates": {
     "currentWeekContent": {
       "status": "PASS-WITH-SOURCE-LIMITS",
       "blocking": false,
-      "checkedAt": "2026-12-04T18:26:59.209Z",
+      "checkedAt": "2026-12-04T19:23:38.439Z",
       "unstartedGames": 10,
       "expertContextGames": 0,
       "materialWrittenAnalysisGames": 0,
@@ -82,14 +82,14 @@
     "statisticalDisplay": {
       "status": "PASS",
       "blocking": true,
-      "verifiedAt": "2026-12-04T18:26:51.012Z",
+      "verifiedAt": "2026-12-04T19:23:28.094Z",
       "artifact": "data/statistical-display-integrity-2026-w14.json",
       "detail": "Team/stat coverage 17/17; ESPN FPI 137 numeric teams; sampled rendered statistical panels 10/10; FPI-eligible panels 8/8."
     },
     "marketDerivedIntegrity": {
       "status": "PASS",
       "blocking": true,
-      "verifiedAt": "2026-12-04T18:26:59.168Z",
+      "verifiedAt": "2026-12-04T19:23:38.385Z",
       "artifact": "data/market-derived-integrity-2026-w14.json",
       "detail": "Independently reconciled 24 model/market arithmetic records across 8 fully comparable priced games; 2 priced games remain explicitly coverage-limited rather than receiving zero-information model fallbacks. Verified Football Independent fair invariance under market mutation and sampled rendered Ensemble fair/edge agreement."
     },
@@ -122,28 +122,27 @@
       "detail": "New Deep Dive, Market Movers, unified upset research, Underdog and Longshot derived records use canonical game IDs. Legacy expert/audit records remain bridged/reconciled separately rather than rewritten."
     },
     "productionVerifier": {
-      "status": "PASS",
+      "status": "PENDING-LIVE-CHECK",
       "priorFailure": false,
-      "verifiedAt": "2026-12-04T18:28:11.941Z",
-      "detail": "Explicit selected-week live decision-system, identity, Phil, FPI/statistical, multi-model independence, market-derived, every-tab and mobile/stability verification passed."
+      "detail": "Live portal verification runs after runtime artifacts are committed/deployed; only an explicit clean browser run may certify current production health."
     },
     "finalSnapshotIntegrity": {
       "status": "IN_PROGRESS",
       "blocking": false,
-      "verifiedAt": "2026-12-04T18:26:43.870Z",
+      "verifiedAt": "2026-12-04T19:23:16.919Z",
       "artifact": "data/final-snapshot-integrity-2026-w14.json",
-      "validSnapshots": 2,
-      "pendingBeforeKickoff": 8,
+      "validSnapshots": 4,
+      "pendingBeforeKickoff": 6,
       "permanentFailures": [],
       "acknowledgedExceptions": [],
       "unacknowledgedFailures": [],
-      "detail": "2 valid immutable snapshots; 8 games remain pending before kickoff."
+      "detail": "4 valid immutable snapshots; 6 games remain pending before kickoff."
     },
     "preKickoffSnapshots": {
       "status": "IN_PROGRESS",
       "blocking": false,
       "artifact": "data/final-snapshot-integrity-2026-w14.json",
-      "detail": "2 valid immutable snapshots; 8 games remain pending before kickoff."
+      "detail": "4 valid immutable snapshots; 6 games remain pending before kickoff."
     }
   },
   "failures": [],
