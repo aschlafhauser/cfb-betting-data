@@ -1,14 +1,14 @@
 {
   "season": 2026,
   "week": 14,
-  "updatedAt": "2026-12-05T22:32:16.337Z",
-  "status": "FAIL",
+  "updatedAt": "2026-12-05T23:23:48.238Z",
+  "status": "PENDING-LIVE-VERIFICATION",
   "healthyDefinition": "No hard data/runtime gate may fail. Persisted live-browser, statistical-display and market-derived-integrity failures are sticky until their explicit clean verification path clears them.",
   "gates": {
     "currentWeekContent": {
       "status": "PASS-WITH-SOURCE-LIMITS",
       "blocking": false,
-      "checkedAt": "2026-12-05T22:23:34.698Z",
+      "checkedAt": "2026-12-05T23:23:48.184Z",
       "unstartedGames": 2,
       "expertContextGames": 0,
       "materialWrittenAnalysisGames": 0,
@@ -58,14 +58,14 @@
     "statisticalDisplay": {
       "status": "PASS",
       "blocking": true,
-      "verifiedAt": "2026-12-05T22:23:23.071Z",
+      "verifiedAt": "2026-12-05T23:23:36.583Z",
       "artifact": "data/statistical-display-integrity-2026-w14.json",
       "detail": "Team/stat coverage 17/17; ESPN FPI 137 numeric teams; sampled rendered statistical panels 10/10; FPI-eligible panels 8/8."
     },
     "marketDerivedIntegrity": {
       "status": "PASS",
       "blocking": true,
-      "verifiedAt": "2026-12-05T22:23:34.659Z",
+      "verifiedAt": "2026-12-05T23:23:48.150Z",
       "artifact": "data/market-derived-integrity-2026-w14.json",
       "detail": "Independently reconciled 3 model/market arithmetic records across 1 fully comparable priced games; 1 priced games remain explicitly coverage-limited rather than receiving zero-information model fallbacks. Verified Football Independent fair invariance under market mutation and sampled rendered Ensemble fair/edge agreement."
     },
@@ -98,15 +98,16 @@
       "detail": "New Deep Dive, Market Movers, unified upset research, Underdog and Longshot derived records use canonical game IDs. Legacy expert/audit records remain bridged/reconciled separately rather than rewritten."
     },
     "productionVerifier": {
-      "status": "FAIL",
+      "status": "PENDING-REVERIFICATION",
       "priorFailure": true,
-      "verifiedAt": "2026-12-05T22:32:16.337Z",
-      "detail": "Explicit live-browser certification failed and remains sticky until every dedicated verifier passes. Outcomes: failure."
+      "detail": "Prior live-browser failure retained as audit debt while this run performs explicit clean recertification; no PASS is asserted until every live verifier succeeds.",
+      "stagedAt": "2026-12-05T23:23:48.238Z",
+      "priorFailureDetail": "Persisted live-browser verification failure remains unresolved: Explicit live-browser certification failed and remains sticky until every dedicated verifier passes. Outcomes: failure.. This hard FAIL is sticky across ordinary manifest regeneration and may be cleared only by an explicit clean live-browser verification with zero browser/page/runtime errors."
     },
     "finalSnapshotIntegrity": {
       "status": "PASS",
       "blocking": false,
-      "verifiedAt": "2026-12-05T22:23:18.079Z",
+      "verifiedAt": "2026-12-05T23:23:31.697Z",
       "artifact": "data/final-snapshot-integrity-2026-w14.json",
       "validSnapshots": 10,
       "pendingBeforeKickoff": 0,
@@ -122,11 +123,11 @@
       "detail": "10 valid immutable snapshots; 0 games remain pending before kickoff."
     }
   },
-  "failures": [],
+  "failures": [
+    "productionVerifier"
+  ],
   "currentPriorityQueue": [
-    "Run fresh live-browser production verification",
-    "Maintain injury/market/expert refreshes through kickoff",
-    "Freeze each final pre-kickoff snapshot"
+    "productionVerifier: Persisted live-browser verification failure remains unresolved: Explicit live-browser certification failed and remains sticky until every dedicated verifier passes. Outcomes: failure.. This hard FAIL is sticky across ordinary manifest regeneration and may be cleared only by an explicit clean live-browser verification with zero browser/page/runtime errors."
   ],
   "notificationPolicy": "Notify only for material handicap evidence, material confidence/disagreement change, official activation or unresolved hard gate failure."
 }
