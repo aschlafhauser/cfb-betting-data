@@ -1,14 +1,14 @@
 {
   "season": 2026,
   "week": 14,
-  "updatedAt": "2026-12-05T13:25:28.091Z",
+  "updatedAt": "2026-12-05T14:23:51.696Z",
   "status": "PASS-WITH-IN-PROGRESS-GATES",
   "healthyDefinition": "No hard data/runtime gate may fail. Persisted live-browser, statistical-display and market-derived-integrity failures are sticky until their explicit clean verification path clears them.",
   "gates": {
     "currentWeekContent": {
       "status": "PASS-WITH-SOURCE-LIMITS",
       "blocking": false,
-      "checkedAt": "2026-12-05T13:24:18.075Z",
+      "checkedAt": "2026-12-05T14:23:51.696Z",
       "unstartedGames": 5,
       "expertContextGames": 0,
       "materialWrittenAnalysisGames": 0,
@@ -67,14 +67,14 @@
     "statisticalDisplay": {
       "status": "PASS",
       "blocking": true,
-      "verifiedAt": "2026-12-05T13:24:05.335Z",
+      "verifiedAt": "2026-12-05T14:23:39.447Z",
       "artifact": "data/statistical-display-integrity-2026-w14.json",
       "detail": "Team/stat coverage 17/17; ESPN FPI 137 numeric teams; sampled rendered statistical panels 10/10; FPI-eligible panels 8/8."
     },
     "marketDerivedIntegrity": {
       "status": "PASS",
       "blocking": true,
-      "verifiedAt": "2026-12-05T13:24:18.039Z",
+      "verifiedAt": "2026-12-05T14:23:51.660Z",
       "artifact": "data/market-derived-integrity-2026-w14.json",
       "detail": "Independently reconciled 12 model/market arithmetic records across 4 fully comparable priced games; 1 priced games remain explicitly coverage-limited rather than receiving zero-information model fallbacks. Verified Football Independent fair invariance under market mutation and sampled rendered Ensemble fair/edge agreement."
     },
@@ -107,15 +107,14 @@
       "detail": "New Deep Dive, Market Movers, unified upset research, Underdog and Longshot derived records use canonical game IDs. Legacy expert/audit records remain bridged/reconciled separately rather than rewritten."
     },
     "productionVerifier": {
-      "status": "PASS",
+      "status": "PENDING-LIVE-CHECK",
       "priorFailure": false,
-      "verifiedAt": "2026-12-05T13:25:28.090Z",
-      "detail": "Explicit selected-week live decision-system, identity, Phil, FPI/statistical, multi-model independence, market-derived, every-tab and mobile/stability verification passed."
+      "detail": "Live portal verification runs after runtime artifacts are committed/deployed; only an explicit clean browser run may certify current production health."
     },
     "finalSnapshotIntegrity": {
       "status": "IN_PROGRESS",
       "blocking": false,
-      "verifiedAt": "2026-12-05T13:23:59.810Z",
+      "verifiedAt": "2026-12-05T14:23:33.725Z",
       "artifact": "data/final-snapshot-integrity-2026-w14.json",
       "validSnapshots": 7,
       "pendingBeforeKickoff": 3,
