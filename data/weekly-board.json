@@ -1,6 +1,6 @@
 {
   "week": 14,
-  "updatedAt": "2026-12-05T01:21:54.845Z",
+  "updatedAt": "2026-12-05T01:24:08.360Z",
   "marketSource": "CBS Sports Week 2 boards + targeted current-book cross-checks; complete slate sourced from current Week 2 schedule feed",
   "scheduleCoverage": {
     "completeSlate": true,
@@ -11,7 +11,7 @@
     "scheduleHydrationError": null,
     "marketGameCount": 6,
     "deepDiveCompleteCount": 10,
-    "note": "Canonical Week 14 refreshed from one ESPN snapshot: schedule=10; priced markets=6. Fresh indicative CBS fallback quotes retain their own source and timestamp. Missing quotes remain null and are never carried forward as a mixed snapshot.",
+    "note": "Canonical Week 14: schedule=10/10; completed research=10/10; full-evidence=0; source-limited=10.",
     "deepDiveFullEvidenceCount": 0,
     "deepDiveSourceLimitedCount": 10,
     "marketSnapshotAt": "2026-12-05T01:21:54.845Z"
@@ -872,7 +872,7 @@
       "deepDiveEvidenceCount": 9,
       "confidence": "Medium",
       "informationQuality": "market-available",
-      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET AVAILABLE",
+      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET LIMITED",
       "action": "PASS/WATCH pending Bet Activation Gate",
       "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward.",
       "marketModelAnchor": {
@@ -1287,7 +1287,7 @@
       "deepDiveEvidenceCount": 9,
       "confidence": "High",
       "informationQuality": "market-available",
-      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET AVAILABLE",
+      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET LIMITED",
       "action": "PASS/WATCH pending Bet Activation Gate",
       "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward.",
       "marketModelAnchor": {
@@ -1918,11 +1918,11 @@
       "shadowModels": null,
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-12-05T00:41:21.130Z",
+        "computedAt": "2026-12-05T01:22:36.572Z",
         "inputDates": {
-          "fpi": "2026-12-05T00:40:46.354Z",
+          "fpi": "2026-12-05T01:22:07.109Z",
           "phil": "2026-11-22",
-          "metrics": "2026-12-05T00:40:46.134Z",
+          "metrics": "2026-12-05T01:22:06.703Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": null,
@@ -1957,7 +1957,7 @@
       "currentMoneyline": "Wake Forest +130 / Miami -155",
       "marketSource": "ESPN DraftKings",
       "modelSpread": "Miami -3",
-      "modelTotal": 57.5,
+      "modelTotal": null,
       "modelEdgeMagnitude": 0.13709324052194827,
       "finalExecutableEdge": null,
       "independentFootballFair": "Miami -3",
@@ -1981,8 +1981,8 @@
         "sourceObservedAt": "2026-11-29T04:24:50.325Z",
         "calibrationStatus": "prospective-week-initialization"
       },
-      "modelLean": "Lean Miami",
-      "modelGrade": "Watch",
+      "modelLean": null,
+      "modelGrade": null,
       "modelComponents": {
         "base": 3,
         "power": 0.3989285714285714,
@@ -2247,7 +2247,8 @@
           "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
           "totalImpact": 0
         },
-        "sourceValid": true
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
       },
       "modelHomeMargin": 3.1370932405219483,
       "spreadLean": "Miami",
@@ -2257,12 +2258,12 @@
         "researchOnly": true,
         "promoted": false,
         "inputDates": {
-          "fpi": "2026-12-05T00:40:46.354Z",
+          "fpi": "2026-12-05T01:22:07.109Z",
           "phil": "2026-11-22",
-          "metrics": "2026-12-05T00:40:46.134Z",
+          "metrics": "2026-12-05T01:22:06.703Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
-        "computedAt": "2026-12-05T00:41:21.130Z",
+        "computedAt": "2026-12-05T01:22:36.573Z",
         "marketAnchorCandidate": {
           "homeMargin": 3.3176590062111795
         },
@@ -2272,11 +2273,11 @@
       },
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-12-05T00:41:21.130Z",
+        "computedAt": "2026-12-05T01:22:36.573Z",
         "inputDates": {
-          "fpi": "2026-12-05T00:40:46.354Z",
+          "fpi": "2026-12-05T01:22:07.109Z",
           "phil": "2026-11-22",
-          "metrics": "2026-12-05T00:40:46.134Z",
+          "metrics": "2026-12-05T01:22:06.703Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": "preserved-named-market-model",
@@ -2369,7 +2370,7 @@
       "currentMoneyline": "Toledo -305 / Buffalo +245",
       "marketSource": "ESPN DraftKings",
       "modelSpread": "Toledo -6",
-      "modelTotal": 49,
+      "modelTotal": null,
       "modelEdgeMagnitude": 1.6651338826791244,
       "finalExecutableEdge": null,
       "independentFootballFair": "Toledo -5",
@@ -2393,8 +2394,8 @@
         "sourceObservedAt": "2026-11-29T04:24:50.327Z",
         "calibrationStatus": "prospective-week-initialization"
       },
-      "modelLean": "Lean Buffalo",
-      "modelGrade": "Watch",
+      "modelLean": null,
+      "modelGrade": null,
       "modelComponents": {
         "base": -7,
         "power": -0.1266666666666666,
@@ -2659,7 +2660,8 @@
           "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
           "totalImpact": 0
         },
-        "sourceValid": true
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
       },
       "modelHomeMargin": -5.834866117320876,
       "spreadLean": "Buffalo",
@@ -2669,12 +2671,12 @@
         "researchOnly": true,
         "promoted": false,
         "inputDates": {
-          "fpi": "2026-12-05T00:40:46.354Z",
+          "fpi": "2026-12-05T01:22:07.109Z",
           "phil": "2026-11-22",
-          "metrics": "2026-12-05T00:40:46.134Z",
+          "metrics": "2026-12-05T01:22:06.703Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
-        "computedAt": "2026-12-05T00:41:21.137Z",
+        "computedAt": "2026-12-05T01:22:36.584Z",
         "marketAnchorCandidate": {
           "homeMargin": -7.303172807580986
         },
@@ -2684,11 +2686,11 @@
       },
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-12-05T00:41:21.137Z",
+        "computedAt": "2026-12-05T01:22:36.584Z",
         "inputDates": {
-          "fpi": "2026-12-05T00:40:46.354Z",
+          "fpi": "2026-12-05T01:22:07.109Z",
           "phil": "2026-11-22",
-          "metrics": "2026-12-05T00:40:46.134Z",
+          "metrics": "2026-12-05T01:22:06.703Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": "preserved-named-market-model",
@@ -2785,7 +2787,7 @@
       "currentMoneyline": "Texas +275 / Georgia -345",
       "marketSource": "ESPN DraftKings",
       "modelSpread": "Georgia -6",
-      "modelTotal": 43.5,
+      "modelTotal": null,
       "modelEdgeMagnitude": 1.7236941122268394,
       "finalExecutableEdge": null,
       "independentFootballFair": "Georgia -3.5",
@@ -2802,8 +2804,8 @@
       "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET AVAILABLE",
       "action": "PASS/WATCH pending Bet Activation Gate",
       "notes": "Canonical Week 14 schedule row. No prior-week model, expert, injury or execution state carried forward.",
-      "modelLean": "Lean Georgia",
-      "modelGrade": "Watch",
+      "modelLean": null,
+      "modelGrade": null,
       "modelComponents": {
         "base": 9.5,
         "power": 0,
@@ -3068,7 +3070,8 @@
           "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
           "totalImpact": 0
         },
-        "sourceValid": true
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
       },
       "modelHomeMargin": 5.776305887773161,
       "spreadLean": "Texas",
@@ -3078,12 +3081,12 @@
         "researchOnly": true,
         "promoted": false,
         "inputDates": {
-          "fpi": "2026-12-05T00:40:46.354Z",
+          "fpi": "2026-12-05T01:22:07.109Z",
           "phil": "2026-11-22",
-          "metrics": "2026-12-05T00:40:46.134Z",
+          "metrics": "2026-12-05T01:22:06.703Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
-        "computedAt": "2026-12-05T00:41:21.147Z",
+        "computedAt": "2026-12-05T01:22:36.600Z",
         "marketAnchorCandidate": {
           "homeMargin": 7.310142957016158
         },
@@ -3093,11 +3096,11 @@
       },
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-12-05T00:41:21.147Z",
+        "computedAt": "2026-12-05T01:22:36.600Z",
         "inputDates": {
-          "fpi": "2026-12-05T00:40:46.354Z",
+          "fpi": "2026-12-05T01:22:07.109Z",
           "phil": "2026-11-22",
-          "metrics": "2026-12-05T00:40:46.134Z",
+          "metrics": "2026-12-05T01:22:06.703Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": "preserved-named-market-model",
@@ -3200,7 +3203,7 @@
       "currentMoneyline": "North Texas +170 / UTSA -205",
       "marketSource": "ESPN DraftKings",
       "modelSpread": "UTSA -5",
-      "modelTotal": 57,
+      "modelTotal": null,
       "modelEdgeMagnitude": 0.4641610159733496,
       "finalExecutableEdge": null,
       "independentFootballFair": "UTSA -2",
@@ -3224,8 +3227,8 @@
         "sourceObservedAt": "2026-11-29T04:24:50.332Z",
         "calibrationStatus": "prospective-week-initialization"
       },
-      "modelLean": "Lean UTSA",
-      "modelGrade": "Watch",
+      "modelLean": null,
+      "modelGrade": null,
       "modelComponents": {
         "base": 7.5,
         "power": 0.4677380952380952,
@@ -3490,7 +3493,8 @@
           "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
           "totalImpact": 0
         },
-        "sourceValid": true
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
       },
       "modelHomeMargin": 4.96416101597335,
       "spreadLean": "UTSA",
@@ -3500,12 +3504,12 @@
         "researchOnly": true,
         "promoted": false,
         "inputDates": {
-          "fpi": "2026-12-05T00:40:46.354Z",
+          "fpi": "2026-12-05T01:22:07.109Z",
           "phil": "2026-11-22",
-          "metrics": "2026-12-05T00:40:46.134Z",
+          "metrics": "2026-12-05T01:22:06.703Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
-        "computedAt": "2026-12-05T00:41:21.154Z",
+        "computedAt": "2026-12-05T01:22:36.610Z",
         "marketAnchorCandidate": {
           "homeMargin": 6.229510670488931
         },
@@ -3515,11 +3519,11 @@
       },
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-12-05T00:41:21.154Z",
+        "computedAt": "2026-12-05T01:22:36.610Z",
         "inputDates": {
-          "fpi": "2026-12-05T00:40:46.354Z",
+          "fpi": "2026-12-05T01:22:07.109Z",
           "phil": "2026-11-22",
-          "metrics": "2026-12-05T00:40:46.134Z",
+          "metrics": "2026-12-05T01:22:06.703Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": "preserved-named-market-model",
@@ -3647,11 +3651,11 @@
       "shadowModels": null,
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-12-05T00:41:21.155Z",
+        "computedAt": "2026-12-05T01:22:36.612Z",
         "inputDates": {
-          "fpi": "2026-12-05T00:40:46.354Z",
+          "fpi": "2026-12-05T01:22:07.109Z",
           "phil": "2026-11-22",
-          "metrics": "2026-12-05T00:40:46.134Z",
+          "metrics": "2026-12-05T01:22:06.703Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": null,
@@ -3678,7 +3682,7 @@
   "runtimePersistence": {
     "status": "ACTIVE",
     "source": "https://cfb-betting-intelligence.netlify.app/",
-    "capturedAt": "2026-12-05T00:42:26.293Z",
+    "capturedAt": "2026-12-05T01:24:08.360Z",
     "selectedWeek": "Week 14",
     "modelPromotion": {
       "marketCount": 8,
@@ -3693,11 +3697,11 @@
   },
   "modelRuntime": {
     "week": 14,
-    "promotedGameCount": 6,
-    "totalPromotedGameCount": 6,
-    "independentGameCount": 6,
-    "rejectedFallbackCount": 2,
-    "generatedAt": "2026-12-05T00:41:20.402Z",
+    "promotedGameCount": 0,
+    "totalPromotedGameCount": 0,
+    "independentGameCount": 0,
+    "rejectedFallbackCount": 6,
+    "generatedAt": "2026-12-05T01:22:36.140Z",
     "status": "browser-governed-model-active",
     "note": "Only source-valid model outputs are promoted. Zero-information Pick/0.0 fallbacks are explicitly rejected; finalExecutableEdge remains separately gated."
   },
