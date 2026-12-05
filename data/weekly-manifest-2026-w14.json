@@ -1,21 +1,20 @@
 {
   "season": 2026,
   "week": 14,
-  "updatedAt": "2026-12-05T01:25:42.824Z",
-  "status": "FAIL",
+  "updatedAt": "2026-12-05T02:28:24.191Z",
+  "status": "PENDING-LIVE-VERIFICATION",
   "healthyDefinition": "No hard data/runtime gate may fail. Persisted live-browser, statistical-display and market-derived-integrity failures are sticky until their explicit clean verification path clears them.",
   "gates": {
     "currentWeekContent": {
       "status": "PASS-WITH-SOURCE-LIMITS",
       "blocking": false,
-      "checkedAt": "2026-12-05T01:24:30.066Z",
-      "unstartedGames": 6,
+      "checkedAt": "2026-12-05T02:28:24.134Z",
+      "unstartedGames": 5,
       "expertContextGames": 0,
       "materialWrittenAnalysisGames": 0,
       "availabilityRecordGames": 0,
       "fullTranscriptReviewComplete": false,
       "missingExpertContext": [
-        "ESPN-401874049",
         "ESPN-401858318",
         "ESPN-401869536",
         "ESPN-401869545",
@@ -23,7 +22,6 @@
         "ESPN-401869534"
       ],
       "missingMaterialAnalysis": [
-        "ESPN-401874049",
         "ESPN-401858318",
         "ESPN-401869536",
         "ESPN-401869545",
@@ -31,7 +29,6 @@
         "ESPN-401869534"
       ],
       "missingAvailabilityReports": [
-        "ESPN-401874049",
         "ESPN-401858318",
         "ESPN-401869536",
         "ESPN-401869545",
@@ -48,15 +45,15 @@
     },
     "marketCoverage": {
       "status": "PASS",
-      "minimumRequired": 6,
-      "actualMarketGames": 6,
-      "dueGames": 6,
-      "dueMarketGames": 6,
-      "startedGamesExcluded": 4,
+      "minimumRequired": 5,
+      "actualMarketGames": 5,
+      "dueGames": 5,
+      "dueMarketGames": 5,
+      "startedGamesExcluded": 5,
       "laterGamesOutsideBlockingWindow": 0,
       "explicitSourceLimitedExemptions": [],
       "deadlineHours": 72,
-      "detail": "Current spread/total coverage is complete for every unstarted market-eligible game. 4 started game(s) are excluded from live-price coverage and governed separately by immutable pre-kickoff snapshot integrity."
+      "detail": "Current spread/total coverage is complete for every unstarted market-eligible game. 5 started game(s) are excluded from live-price coverage and governed separately by immutable pre-kickoff snapshot integrity."
     },
     "deepDiveEvidence": {
       "status": "PASS",
@@ -70,16 +67,16 @@
     "statisticalDisplay": {
       "status": "PASS",
       "blocking": true,
-      "verifiedAt": "2026-12-05T01:24:16.522Z",
+      "verifiedAt": "2026-12-05T02:28:11.835Z",
       "artifact": "data/statistical-display-integrity-2026-w14.json",
       "detail": "Team/stat coverage 17/17; ESPN FPI 137 numeric teams; sampled rendered statistical panels 10/10; FPI-eligible panels 8/8."
     },
     "marketDerivedIntegrity": {
       "status": "PASS",
       "blocking": true,
-      "verifiedAt": "2026-12-05T01:24:30.012Z",
+      "verifiedAt": "2026-12-05T02:28:24.093Z",
       "artifact": "data/market-derived-integrity-2026-w14.json",
-      "detail": "Independently reconciled 12 model/market arithmetic records across 4 fully comparable priced games; 2 priced games remain explicitly coverage-limited rather than receiving zero-information model fallbacks. Verified Football Independent fair invariance under market mutation and sampled rendered Ensemble fair/edge agreement."
+      "detail": "Independently reconciled 12 model/market arithmetic records across 4 fully comparable priced games; 1 priced games remain explicitly coverage-limited rather than receiving zero-information model fallbacks. Verified Football Independent fair invariance under market mutation and sampled rendered Ensemble fair/edge agreement."
     },
     "unifiedUpsetResearch": {
       "status": "PASS",
@@ -95,7 +92,7 @@
     },
     "longshotUpsetLab": {
       "status": "PASS",
-      "detail": "Canonical longshot spread screen refreshed with 1 visible candidates."
+      "detail": "Canonical longshot spread screen refreshed with 0 visible candidates."
     },
     "expertEpisodeInventory": {
       "status": "IN_PROGRESS",
@@ -110,15 +107,16 @@
       "detail": "New Deep Dive, Market Movers, unified upset research, Underdog and Longshot derived records use canonical game IDs. Legacy expert/audit records remain bridged/reconciled separately rather than rewritten."
     },
     "productionVerifier": {
-      "status": "FAIL",
+      "status": "PENDING-REVERIFICATION",
       "priorFailure": true,
-      "verifiedAt": "2026-12-05T01:25:42.824Z",
-      "detail": "Explicit live-browser certification failed and remains sticky until every dedicated verifier passes. Outcomes: failure."
+      "detail": "Prior live-browser failure retained as audit debt while this run performs explicit clean recertification; no PASS is asserted until every live verifier succeeds.",
+      "stagedAt": "2026-12-05T02:28:24.191Z",
+      "priorFailureDetail": "Persisted live-browser verification failure remains unresolved: Explicit live-browser certification failed and remains sticky until every dedicated verifier passes. Outcomes: failure.. This hard FAIL is sticky across ordinary manifest regeneration and may be cleared only by an explicit clean live-browser verification with zero browser/page/runtime errors."
     },
     "finalSnapshotIntegrity": {
       "status": "IN_PROGRESS",
       "blocking": false,
-      "verifiedAt": "2026-12-05T01:24:08.974Z",
+      "verifiedAt": "2026-12-05T02:28:06.326Z",
       "artifact": "data/final-snapshot-integrity-2026-w14.json",
       "validSnapshots": 5,
       "pendingBeforeKickoff": 5,
