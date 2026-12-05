@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "cfb-frozen-pre-kickoff-v2",
+  "snapshotType": "frozen-pre-kickoff",
+  "sport": "CFB",
+  "season": 2026,
+  "week": 14,
+  "canonicalGameId": "ESPN-401869536",
+  "matchup": "Toledo at Buffalo",
+  "kickoff": "2026-12-05T17:00:00.000Z",
+  "frozenAt": "2026-12-05T11:22:52.315Z",
+  "minutesBeforeKickoff": 337.1,
+  "immutable": true,
+  "market": {
+    "spread": "Toledo -7.5",
+    "total": 49.5,
+    "moneyline": "Toledo -305 / Buffalo +245",
+    "source": "ESPN DraftKings",
+    "observedAt": "2026-12-05T11:22:52.041Z"
+  },
+  "models": {
+    "marketCalibratedFair": "Toledo -7",
+    "marketCalibratedHomeMargin": -6.953172807580986,
+    "marketCalibratedEdge": 0.5468271924190136,
+    "independentFair": "Toledo -5",
+    "independentHomeMargin": -5.101228323814134,
+    "independentEdge": 2.3987716761858664,
+    "independentSide": "Buffalo",
+    "ensembleFair": "Toledo -6",
+    "ensembleHomeMargin": -5.842006117320874,
+    "ensembleEdge": 1.6579938826791256,
+    "selectedModel": "ensemble",
+    "governedFair": "Toledo -6",
+    "governedTotal": 49
+  },
+  "shadowModels": {
+    "version": "market-anchor-candidate-v1",
+    "researchOnly": true,
+    "promoted": false,
+    "inputDates": {
+      "fpi": "2026-12-05T11:21:28.189Z",
+      "phil": "2026-11-22",
+      "metrics": "2026-12-05T11:21:27.741Z",
+      "live": "2026-09-06T08:41:55-05:00"
+    },
+    "computedAt": "2026-12-05T11:21:48.990Z",
+    "marketAnchorCandidate": {
+      "homeMargin": -7.303172807580986
+    },
+    "ensembleAnchorCandidate": {
+      "homeMargin": -6.092103341509217
+    }
+  },
+  "modelComputation": {
+    "version": "1.2-input-integrity",
+    "computedAt": "2026-12-05T11:21:48.990Z",
+    "inputDates": {
+      "fpi": "2026-12-05T11:21:28.189Z",
+      "phil": "2026-11-22",
+      "metrics": "2026-12-05T11:21:27.741Z",
+      "live": "2026-09-06T08:41:55-05:00"
+    },
+    "marketAnchorSource": "preserved-named-market-model",
+    "comparableCoverage": true
+  },
+  "marketModelAnchor": {
+    "baseHomeMargin": -7,
+    "source": "selected-week-opening-market",
+    "sourceMarket": "Toledo -7",
+    "sourceObservedAt": "2026-11-29T04:24:50.327Z",
+    "calibrationStatus": "prospective-week-initialization"
+  },
+  "decision": {
+    "stage": "deep-dive-complete-source-limited",
+    "priority": "low",
+    "action": "PASS/WATCH pending Bet Activation Gate",
+    "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET AVAILABLE",
+    "finalExecutableEdge": null
+  },
+  "availability": {
+    "injuryStatus": null,
+    "weather": null
+  },
+  "provenance": {
+    "boardUpdatedAt": "2026-12-05T11:22:52.041Z",
+    "runtimePersistence": {
+      "status": "ACTIVE",
+      "source": "https://cfb-betting-intelligence.netlify.app/",
+      "capturedAt": "2026-12-05T11:22:52.041Z",
+      "selectedWeek": "Week 14",
+      "modelPromotion": {
+        "marketCount": 8,
+        "independentCount": 8,
+        "ensembleCount": 8,
+        "rejected": 0
+      },
+      "renderedRowCount": 10,
+      "deepDiveCompleteCount": 10,
+      "deepDiveFullEvidenceCount": 0,
+      "deepDiveSourceLimitedCount": 10
+    }
+  },
+  "governance": "Immutable prospective snapshot written before kickoff. Never overwrite or reconstruct after kickoff."
+}
