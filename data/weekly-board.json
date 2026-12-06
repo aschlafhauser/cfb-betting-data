@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updatedAt": "2026-12-06T06:29:46.658Z",
+  "updatedAt": "2026-12-06T06:31:26.851Z",
   "marketSource": "CBS Sports Week 2 boards + targeted current-book cross-checks; complete slate sourced from current Week 2 schedule feed",
   "scheduleCoverage": {
     "completeSlate": true,
@@ -11,7 +11,7 @@
     "scheduleHydrationError": null,
     "marketGameCount": 1,
     "deepDiveCompleteCount": 1,
-    "note": "Canonical Week 15 refreshed from one ESPN snapshot: schedule=1; priced markets=1. Fresh indicative CBS fallback quotes retain their own source and timestamp. Missing quotes remain null and are never carried forward as a mixed snapshot.",
+    "note": "Canonical Week 15: schedule=1/1; completed research=1/1; full-evidence=0; source-limited=1.",
     "deepDiveFullEvidenceCount": 0,
     "deepDiveSourceLimitedCount": 1,
     "marketSnapshotAt": "2026-12-06T06:29:46.658Z"
@@ -31,12 +31,12 @@
       "currentMoneyline": "Navy -105 / Army -115",
       "marketSource": "ESPN Draft Kings",
       "modelSpread": "Pick",
-      "modelTotal": 39,
-      "modelEdgeMagnitude": 1.3620504406043445,
+      "modelTotal": null,
+      "modelEdgeMagnitude": 1.3612104406043446,
       "finalExecutableEdge": null,
       "independentFootballFair": "Pick",
-      "independentFootballHomeMargin": -0.03906426621932357,
-      "independentFootballEdge": 1.5390642662193237,
+      "independentFootballHomeMargin": -0.03766426621932362,
+      "independentFootballEdge": 1.5376642662193236,
       "independentFootballSide": "Navy",
       "independentFootballConfidence": "High",
       "priority": "low",
@@ -55,8 +55,8 @@
         "sourceObservedAt": "2026-12-06T01:22:12.719Z",
         "calibrationStatus": "prospective-week-initialization"
       },
-      "modelLean": "Lean Navy",
-      "modelGrade": "Watch",
+      "modelLean": null,
+      "modelGrade": null,
       "modelComponents": {
         "base": 1.5,
         "power": -0.11047619047619045,
@@ -322,9 +322,10 @@
           "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
           "totalImpact": 0
         },
-        "sourceValid": true
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
       },
-      "modelHomeMargin": 0.13794955939565548,
+      "modelHomeMargin": 0.13878955939565546,
       "spreadLean": "Navy",
       "selectedModel": "ensemble",
       "shadowModels": {
@@ -332,26 +333,26 @@
         "researchOnly": true,
         "promoted": false,
         "inputDates": {
-          "fpi": "2026-12-06T05:21:37.516Z",
+          "fpi": "2026-12-06T06:29:51.152Z",
           "phil": "2026-11-22",
-          "metrics": "2026-12-06T05:21:37.317Z",
+          "metrics": "2026-12-06T06:29:51.049Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
-        "computedAt": "2026-12-06T05:22:08.897Z",
+        "computedAt": "2026-12-06T06:30:33.059Z",
         "marketAnchorCandidate": {
           "homeMargin": 0.40347029781812405
         },
         "ensembleAnchorCandidate": {
-          "homeMargin": 0.13794955939565548
+          "homeMargin": 0.13878955939565546
         }
       },
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-12-06T05:22:08.897Z",
+        "computedAt": "2026-12-06T06:30:33.059Z",
         "inputDates": {
-          "fpi": "2026-12-06T05:21:37.516Z",
+          "fpi": "2026-12-06T06:29:51.152Z",
           "phil": "2026-11-22",
-          "metrics": "2026-12-06T05:21:37.317Z",
+          "metrics": "2026-12-06T06:29:51.049Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": "preserved-named-market-model",
@@ -385,8 +386,8 @@
         },
         "independent": {
           "fair": "Pick",
-          "homeMargin": -0.03906426621932357,
-          "edge": 1.5390642662193237,
+          "homeMargin": -0.03766426621932362,
+          "edge": 1.5376642662193236,
           "side": "Navy",
           "confidence": "High",
           "modelVersion": "1.2-input-integrity",
@@ -399,7 +400,7 @@
               },
               {
                 "name": "ESPN FPI",
-                "margin": 1.2640000000000002,
+                "margin": 1.2680000000000002,
                 "weight": 0.35
               },
               {
@@ -413,13 +414,13 @@
         },
         "ensemble": {
           "fair": "Pick",
-          "homeMargin": 0.13794955939565548,
-          "edge": 1.3620504406043445,
+          "homeMargin": 0.13878955939565546,
+          "edge": 1.3612104406043446,
           "side": "Navy",
           "confidence": "High",
           "modelVersion": "1.2-input-integrity",
           "components": {
-            "independent": -0.03906426621932357,
+            "independent": -0.03766426621932362,
             "marketCalibrated": 0.40347029781812405,
             "independentWeight": 0.6,
             "marketWeight": 0.4,
@@ -428,7 +429,7 @@
           "tags": [
             "Model Consensus"
           ],
-          "decisionScore": 2.2117015375373006
+          "decisionScore": 2.2106767375373004
         }
       },
       "marketUpdatedAt": "2026-12-06T06:29:46.658Z",
@@ -445,7 +446,7 @@
   "runtimePersistence": {
     "status": "ACTIVE",
     "source": "https://cfb-betting-intelligence.netlify.app/",
-    "capturedAt": "2026-12-06T05:23:03.579Z",
+    "capturedAt": "2026-12-06T06:31:26.851Z",
     "selectedWeek": "Week 15",
     "modelPromotion": {
       "marketCount": 1,
@@ -460,11 +461,11 @@
   },
   "modelRuntime": {
     "week": 15,
-    "promotedGameCount": 1,
-    "totalPromotedGameCount": 1,
-    "independentGameCount": 1,
-    "rejectedFallbackCount": 0,
-    "generatedAt": "2026-12-06T05:22:08.404Z",
+    "promotedGameCount": 0,
+    "totalPromotedGameCount": 0,
+    "independentGameCount": 0,
+    "rejectedFallbackCount": 1,
+    "generatedAt": "2026-12-06T06:30:32.940Z",
     "status": "browser-governed-model-active",
     "note": "Only source-valid model outputs are promoted. Zero-information Pick/0.0 fallbacks are explicitly rejected; finalExecutableEdge remains separately gated."
   },
