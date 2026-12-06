@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "cfb-final-snapshot-integrity-v2",
+  "sport": "CFB",
+  "season": 2026,
+  "week": 15,
+  "verifiedAt": "2026-12-06T01:23:07.031Z",
+  "status": "IN_PROGRESS",
+  "blocking": false,
+  "counts": {
+    "selectedWeekGames": 1,
+    "validPreKickoffSnapshots": 0,
+    "pendingBeforeKickoff": 1,
+    "invalidKickoffProvenance": 0,
+    "permanentFailures": 0,
+    "acknowledgedPermanentExceptions": 0,
+    "unacknowledgedPermanentFailures": 0
+  },
+  "permanentFailures": [],
+  "acknowledgedFailures": [],
+  "unacknowledgedFailures": [],
+  "invalidKickoffGames": [],
+  "pendingGames": [
+    {
+      "canonicalGameId": "ESPN-401862844",
+      "game": "Navy at Army",
+      "kickoff": "2026-12-12T20:00:00.000Z",
+      "status": "PENDING",
+      "snapshotFile": null,
+      "frozenAt": null
+    }
+  ],
+  "passedGames": [],
+  "clearedMalformedLegacyFailures": [],
+  "exceptionLedger": "data/final-snapshot-exceptions.json",
+  "governance": "A missed or invalid pre-kickoff snapshot is never reconstructed or backfilled. A specifically acknowledged historical exception remains permanently visible in this audit but does not keep the current decision system in a false failed state. Any new, unacknowledged miss remains a blocking failure. A prior failure may be cleared only when its recorded kickoff is demonstrably malformed outside the governed season and the canonical kickoff was still in the future when the false failure was first detected."
+}

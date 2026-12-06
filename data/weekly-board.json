@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updatedAt": "2026-12-06T01:21:22.200Z",
+  "updatedAt": "2026-12-06T01:23:06.750Z",
   "marketSource": "CBS Sports Week 2 boards + targeted current-book cross-checks; complete slate sourced from current Week 2 schedule feed",
   "scheduleCoverage": {
     "completeSlate": true,
@@ -10,8 +10,10 @@
     "scheduleHydration": "ROLLED-FORWARD",
     "scheduleHydrationError": null,
     "marketGameCount": 1,
-    "deepDiveCompleteCount": 0,
-    "note": "Governed rollover from Week 14 to Week 15. Prior-week immutable audit debt remains in prior-week artifacts and is not backfilled."
+    "deepDiveCompleteCount": 1,
+    "note": "Canonical Week 15: schedule=1/1; completed research=1/1; full-evidence=0; source-limited=1.",
+    "deepDiveFullEvidenceCount": 0,
+    "deepDiveSourceLimitedCount": 1
   },
   "governance": "Bet Activation Gate v1.1. Preseason priors preserved; conservative Week 1 opponent-adjusted team/unit updates only. No system-level weights changed. Expert Intelligence v1 is qualitative residual only. Independent Football Fair/Edge may be recorded only when genuinely emitted by the underlying engine; none is reverse-engineered here.",
   "modelStatus": "CURRENT-PERSISTED",
@@ -27,24 +29,408 @@
       "currentTotal": 38.5,
       "currentMoneyline": "Navy -105 / Army -115",
       "marketSource": "ESPN Draft Kings",
-      "modelSpread": null,
+      "modelSpread": "Pick",
       "modelTotal": null,
-      "modelEdgeMagnitude": null,
+      "modelEdgeMagnitude": 1.3620504406043445,
       "finalExecutableEdge": null,
-      "independentFootballFair": null,
-      "independentFootballHomeMargin": null,
-      "independentFootballEdge": null,
-      "independentFootballSide": null,
-      "independentFootballConfidence": null,
+      "independentFootballFair": "Pick",
+      "independentFootballHomeMargin": -0.03906426621932357,
+      "independentFootballEdge": 1.5390642662193237,
+      "independentFootballSide": "Navy",
+      "independentFootballConfidence": "High",
       "priority": "low",
-      "stage": "deep-dive-pending",
-      "deepDiveStatus": "PENDING",
-      "deepDiveEvidenceCount": 0,
-      "confidence": "pending",
+      "stage": "deep-dive-complete-source-limited",
+      "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
+      "deepDiveEvidenceCount": 9,
+      "confidence": "High",
       "informationQuality": "market-available",
-      "thresholdStatus": "MARKET AVAILABLE · DEEP DIVE PENDING",
-      "action": "RESEARCH — Deep Dive not yet evidence-complete",
-      "notes": "Canonical Week 15 schedule row. No prior-week model, expert, injury or execution state carried forward."
+      "thresholdStatus": "COMPLETE SOURCE LIMITED · MARKET AVAILABLE",
+      "action": "PASS/WATCH pending Bet Activation Gate",
+      "notes": "Canonical Week 15 schedule row. No prior-week model, expert, injury or execution state carried forward.",
+      "marketModelAnchor": {
+        "baseHomeMargin": 1.5,
+        "source": "selected-week-opening-market",
+        "sourceMarket": "Army -1.5",
+        "sourceObservedAt": "2026-12-06T01:22:12.719Z",
+        "calibrationStatus": "prospective-week-initialization"
+      },
+      "modelLean": null,
+      "modelGrade": null,
+      "modelComponents": {
+        "base": 1.5,
+        "power": -0.11047619047619045,
+        "units": -0.13605351170568555,
+        "confidence": 0.7483333333333334,
+        "prePhilHomeMargin": 1.253470297818124,
+        "anchorSource": "preserved-named-market-model",
+        "modelVersion": "input-integrity-v2",
+        "philInseason": {
+          "adjustment": -0.85,
+          "powerAdj": -1.576041089345437,
+          "profileAdj": 0.15708344532232868,
+          "matchupAdj": -0.1428625274382685,
+          "profileRaw": 0.224404921889041,
+          "matchupRaw": -0.1680735616920806,
+          "powerMargin": -4,
+          "philCompositeMargin": -3.98577908211594,
+          "coverage": 6,
+          "cap": 0.85,
+          "sourceDate": "2026-12-02",
+          "categoryResiduals": {
+            "agg": {
+              "home": {
+                "actual": -0.24087591240875914,
+                "expected": -0.267648947688233,
+                "residual": 0.02677303527947386
+              },
+              "away": {
+                "actual": -0.0948905109489051,
+                "expected": -0.11796078241578661,
+                "residual": 0.02307027146688151
+              },
+              "diff": 0.0037027638125923523
+            },
+            "passD": {
+              "home": {
+                "actual": -0.708029197080292,
+                "expected": -0.175811697518846,
+                "residual": -0.5322174995614459
+              },
+              "away": {
+                "actual": -0.9562043795620438,
+                "expected": -0.07748539860253092,
+                "residual": -0.878718980959513
+              },
+              "diff": 0.346501481398067
+            },
+            "offYpp": {
+              "home": {
+                "actual": 0.25547445255474455,
+                "expected": -0.1269608760782371,
+                "residual": 0.3824353286329817
+              },
+              "away": {
+                "actual": 0.5474452554744526,
+                "expected": -0.05595540131107715,
+                "residual": 0.6034006567855297
+              }
+            },
+            "defYpp": {
+              "home": {
+                "actual": -0.8248175182481752,
+                "expected": -0.16021155260326556,
+                "residual": -0.6646059656449096
+              },
+              "away": {
+                "actual": -0.781021897810219,
+                "expected": -0.0706099547947523,
+                "residual": -0.7104119430154667
+              }
+            },
+            "offOppYpg": {
+              "home": {
+                "actual": -0.5328467153284672,
+                "expected": -0.16928773985653994,
+                "residual": -0.3635589754719272
+              },
+              "away": {
+                "actual": 0.3284671532846715,
+                "expected": -0.07461009811306472,
+                "residual": 0.40307725139773626
+              }
+            },
+            "defOppYpg": {
+              "home": {
+                "actual": -0.4306569343065693,
+                "expected": -0.18562272615716022,
+                "residual": -0.2450342081494091
+              },
+              "away": {
+                "actual": 0.19708029197080293,
+                "expected": -0.08180940818476663,
+                "residual": 0.2788897001555696
+              }
+            },
+            "st": {
+              "home": {
+                "actual": 0.021897810218978103,
+                "expected": -0.06910197463467432,
+                "residual": 0.09099978485365243
+              },
+              "away": {
+                "actual": -0.6788321167883211,
+                "expected": -0.030455277574552513,
+                "residual": -0.6483768392137687
+              },
+              "diff": 0.7393766240674211
+            }
+          },
+          "matchupDetail": {
+            "homeOffEdge": 1.0928472716484485,
+            "awayOffEdge": 1.2680066224304394,
+            "yppMatchup": -0.08757967539099543,
+            "homeOppAdjYpgEdge": -0.6424486756274967,
+            "awayOppAdjYpgEdge": 0.6481114595471453,
+            "oppAdjYpgMatchup": -0.645280067587321,
+            "passResidualDiff": 0.346501481398067
+          },
+          "home": {
+            "power": {
+              "start": 121,
+              "current": 110,
+              "delta": -11,
+              "team": "Army West Point",
+              "sourceTeam": "Army"
+            },
+            "agg": {
+              "rank": 86,
+              "agg": 96.68,
+              "team": "Army"
+            },
+            "passD": {
+              "rank": 118,
+              "yards": 207.6,
+              "att": 290,
+              "comp": 187,
+              "compPct": 64.5,
+              "td": 16,
+              "int": 6,
+              "grade": 7.1,
+              "opp": 11.69,
+              "team": "Army West Point"
+            },
+            "offYpp": {
+              "rank": 52,
+              "rushAtt": 576,
+              "passAtt": 118,
+              "yards": 4126,
+              "ypp": 5.9,
+              "team": "Army West Point"
+            },
+            "defYpp": {
+              "rank": 126,
+              "rushAtt": 370,
+              "passAtt": 290,
+              "yards": 4173,
+              "ypp": 6.3,
+              "team": "Army West Point"
+            },
+            "offOppYpg": {
+              "rank": 106,
+              "average": -30.3,
+              "team": "ARMY"
+            },
+            "defOppYpg": {
+              "rank": 99,
+              "average": -9.9,
+              "team": "ARMY"
+            },
+            "st": {
+              "rank": 83,
+              "stIncK": 10.5,
+              "netPunts": 45.6,
+              "prOff": 9.6,
+              "oppNetP": 37.7,
+              "krOff": 14.7,
+              "oppNetKo": 46.4,
+              "netKo": 40.9,
+              "td": 1,
+              "stRating": 8.08,
+              "stRank": 68,
+              "kickerRating": 2.41,
+              "kickerRank": 96,
+              "fgTotal": "7-10",
+              "fgPct": 70,
+              "fg50Plus": "2-3",
+              "team": "Army"
+            }
+          },
+          "away": {
+            "power": {
+              "start": 118,
+              "current": 114,
+              "delta": -4,
+              "team": "Navy"
+            },
+            "agg": {
+              "rank": 76,
+              "agg": 99.57,
+              "team": "Navy"
+            },
+            "passD": {
+              "rank": 135,
+              "yards": 247.5,
+              "att": 298,
+              "comp": 197,
+              "compPct": 66.1,
+              "td": 21,
+              "int": 6,
+              "grade": 5.6,
+              "opp": 12.82,
+              "team": "Navy"
+            },
+            "offYpp": {
+              "rank": 32,
+              "rushAtt": 606,
+              "passAtt": 129,
+              "yards": 4537,
+              "ypp": 6.2,
+              "team": "Navy"
+            },
+            "defYpp": {
+              "rank": 123,
+              "rushAtt": 358,
+              "passAtt": 298,
+              "yards": 4118,
+              "ypp": 6.3,
+              "team": "Navy"
+            },
+            "offOppYpg": {
+              "rank": 47,
+              "average": 34.9,
+              "team": "NAVY"
+            },
+            "defOppYpg": {
+              "rank": 56,
+              "average": 25.1,
+              "team": "NAVY"
+            },
+            "st": {
+              "rank": 123,
+              "stIncK": 8.6,
+              "netPunts": 32.2,
+              "prOff": 5.6,
+              "oppNetP": 40.6,
+              "krOff": 22.9,
+              "oppNetKo": 45.2,
+              "netKo": 48.8,
+              "td": -2,
+              "stRating": 6.73,
+              "stRank": 116,
+              "kickerRating": 1.89,
+              "kickerRank": 118,
+              "fgTotal": "6-9",
+              "fgPct": 67,
+              "fg50Plus": "0-1",
+              "team": "Navy"
+            }
+          },
+          "baseFairHomeMargin": 1.253470297818124,
+          "adjustedFairHomeMargin": 0.40347029781812405,
+          "governance": "ACTIVE_CAPPED_RESIDUAL",
+          "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
+          "totalImpact": 0
+        },
+        "sourceValid": false,
+        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
+      },
+      "modelHomeMargin": 0.13794955939565548,
+      "spreadLean": "Navy",
+      "selectedModel": "ensemble",
+      "shadowModels": {
+        "version": "market-anchor-candidate-v1",
+        "researchOnly": true,
+        "promoted": false,
+        "inputDates": {
+          "fpi": "2026-12-06T01:21:26.737Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-12-06T01:21:26.703Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "computedAt": "2026-12-06T01:22:13.021Z",
+        "marketAnchorCandidate": {
+          "homeMargin": 0.40347029781812405
+        },
+        "ensembleAnchorCandidate": {
+          "homeMargin": 0.13794955939565548
+        }
+      },
+      "modelComputation": {
+        "version": "1.2-input-integrity",
+        "computedAt": "2026-12-06T01:22:13.021Z",
+        "inputDates": {
+          "fpi": "2026-12-06T01:21:26.737Z",
+          "phil": "2026-11-22",
+          "metrics": "2026-12-06T01:21:26.703Z",
+          "live": "2026-09-06T08:41:55-05:00"
+        },
+        "marketAnchorSource": "preserved-named-market-model",
+        "comparableCoverage": true
+      },
+      "marketCalibratedFair": "Army -0.5",
+      "marketCalibratedHomeMargin": 0.40347029781812405,
+      "multiModel": {
+        "market": {
+          "fair": "Army -0.5",
+          "homeMargin": 0.40347029781812405,
+          "edge": 1.096529702181876,
+          "side": "Navy",
+          "confidence": "High",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "base": 1.5,
+            "power": -0.11047619047619045,
+            "units": -0.13605351170568555,
+            "anchorSource": "preserved-named-market-model",
+            "philInseason": {
+              "adjustment": -0.85,
+              "powerMargin": -4,
+              "powerAdj": -1.576041089345437,
+              "profileAdj": 0.15708344532232868,
+              "matchupAdj": -0.1428625274382685,
+              "cap": 0.85,
+              "sourceDate": "2026-12-02"
+            }
+          }
+        },
+        "independent": {
+          "fair": "Pick",
+          "homeMargin": -0.03906426621932357,
+          "edge": 1.5390642662193237,
+          "side": "Navy",
+          "confidence": "High",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "sources": [
+              {
+                "name": "Independent preseason/unit composite",
+                "margin": -0.42749557348022815,
+                "weight": 0.45
+              },
+              {
+                "name": "ESPN FPI",
+                "margin": 1.2640000000000002,
+                "weight": 0.35
+              },
+              {
+                "name": "Phil current power",
+                "margin": -1.445456290766105,
+                "weight": 0.2
+              }
+            ],
+            "opponentAdjustedLive": 0
+          }
+        },
+        "ensemble": {
+          "fair": "Pick",
+          "homeMargin": 0.13794955939565548,
+          "edge": 1.3620504406043445,
+          "side": "Navy",
+          "confidence": "High",
+          "modelVersion": "1.2-input-integrity",
+          "components": {
+            "independent": -0.03906426621932357,
+            "marketCalibrated": 0.40347029781812405,
+            "independentWeight": 0.6,
+            "marketWeight": 0.4,
+            "agreement": true
+          },
+          "tags": [
+            "Model Consensus"
+          ],
+          "decisionScore": 2.2117015375373006
+        }
+      }
     }
   ],
   "bestBets": [],
@@ -55,19 +441,28 @@
     "reason": "No selected-week official bet has cleared the governed Bet Activation Gate. Market observations or raw model discrepancies alone cannot satisfy Final Executable Edge."
   },
   "runtimePersistence": {
-    "status": "ROLLOVER-BOOTSTRAP",
-    "source": "ESPN selected-week schedule",
-    "renderedRowCount": 0,
-    "deepDiveCompleteCount": 0,
-    "capturedAt": "2026-12-06T01:21:22.200Z"
+    "status": "ACTIVE",
+    "source": "https://cfb-betting-intelligence.netlify.app/",
+    "capturedAt": "2026-12-06T01:23:06.750Z",
+    "selectedWeek": "Week 15",
+    "modelPromotion": {
+      "marketCount": 1,
+      "independentCount": 1,
+      "ensembleCount": 1,
+      "rejected": 0
+    },
+    "renderedRowCount": 1,
+    "deepDiveCompleteCount": 1,
+    "deepDiveFullEvidenceCount": 0,
+    "deepDiveSourceLimitedCount": 1
   },
   "modelRuntime": {
-    "week": 14,
-    "promotedGameCount": 1,
-    "totalPromotedGameCount": 1,
-    "independentGameCount": 1,
+    "week": 15,
+    "promotedGameCount": 0,
+    "totalPromotedGameCount": 0,
+    "independentGameCount": 0,
     "rejectedFallbackCount": 1,
-    "generatedAt": "2026-12-06T00:44:14.607Z",
+    "generatedAt": "2026-12-06T01:22:12.827Z",
     "status": "browser-governed-model-active",
     "note": "Only source-valid model outputs are promoted. Zero-information Pick/0.0 fallbacks are explicitly rejected; finalExecutableEdge remains separately gated."
   },

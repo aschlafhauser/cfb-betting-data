@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "status": "prospective-live",
-  "updatedAt": "2026-12-06T01:15:04.871Z",
+  "updatedAt": "2026-12-06T01:23:06.929Z",
   "research": {
     "selectedBand": "+3.5 to +7",
     "primaryRule": "Underdog between +3.5 and +7 with at least 2 of 3 advantages (rest/schedule, non-explosive down-to-down efficiency, QB passing efficiency/YPA) plus a verified live moneyline better than the frozen fair-ML estimate.",
@@ -26,7 +26,7 @@
     "criterionAssessment": {
       "version": "v1.1-governed-2026-09-12",
       "status": "COMPLETE",
-      "assessedAt": "2026-12-06T01:15:04.802Z",
+      "assessedAt": "2026-12-06T01:23:06.850Z",
       "timing": "Complete during Sunday kickoff / Monday early-week screen; refresh after material schedule, statistical, QB or availability changes.",
       "methods": {
         "rest": "PASS when ESPN FPI prior-schedule rank shows the underdog faced a schedule at least 10 ranks stronger (lower rank). Otherwise FAIL; absence of a comparable opponent row cannot create a pass.",
@@ -36,7 +36,7 @@
       "provenance": [
         "data/espn-fpi-current.json",
         "data/team-metrics-current.json",
-        "data/upset-research-2026-w14.json"
+        "data/upset-research-2026-w15.json"
       ]
     }
   },
@@ -47,10 +47,10 @@
     "executionRule": "After the 2-of-3 profile qualifies, verified live ML must be better than model fair ML."
   },
   "sundayWeek2Rerun": {
-    "timestamp": "2026-12-06T01:15:04.802Z",
+    "timestamp": "2026-12-06T01:23:06.850Z",
     "result": "CURRENT SCREEN + CRITERIA COMPLETE",
-    "criterionAssessment": "1/1 candidates fully assessed",
-    "note": "Canonical board produced 1 +3.5-to-+7 underdogs. All three football-profile criteria are governed and complete; moneyline availability/value remains a separate gate."
+    "criterionAssessment": "0/0 candidates fully assessed",
+    "note": "Canonical board produced 0 +3.5-to-+7 underdogs. All three football-profile criteria are governed and complete; moneyline availability/value remains a separate gate."
   },
   "candidates": [
     {
@@ -1623,9 +1623,11 @@
       "criterionAssessedAt": "2026-12-06T01:15:04.802Z",
       "mlValueQualifies": null,
       "deepDiveStatus": "COMPLETE-SOURCE-LIMITED",
-      "status": "CURRENT-SCREEN",
-      "action": "Football profile qualifies; evaluate the separate fair-ML value gate at the current governed price.",
-      "note": "All three football-profile criteria are explicitly assessed from governed schedule, opponent-adjusted efficiency, QB/YPA and completed Deep Dive evidence. Price remains a separate execution gate."
+      "status": "HISTORICAL-SCREEN-CLOSED",
+      "action": "Historical record only; excluded from selected-week display and execution.",
+      "note": "All three football-profile criteria are explicitly assessed from governed schedule, opponent-adjusted efficiency, QB/YPA and completed Deep Dive evidence. Price remains a separate execution gate.",
+      "historicalStatus": "CURRENT-SCREEN",
+      "lifecycleStatus": "HISTORICAL"
     }
   ],
   "parlayLab": [],
@@ -1658,5 +1660,5 @@
     "weekBindingFixedAt": "2026-08-30T08:30:00-04:00",
     "week0Handling": "No retroactive official wager was created."
   },
-  "week": 14
+  "week": 15
 }
