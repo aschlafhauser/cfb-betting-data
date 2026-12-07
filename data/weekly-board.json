@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updatedAt": "2026-12-07T13:23:25.234Z",
+  "updatedAt": "2026-12-07T13:25:13.700Z",
   "marketSource": "CBS Sports Week 2 boards + targeted current-book cross-checks; complete slate sourced from current Week 2 schedule feed",
   "scheduleCoverage": {
     "completeSlate": true,
@@ -11,7 +11,7 @@
     "scheduleHydrationError": null,
     "marketGameCount": 1,
     "deepDiveCompleteCount": 1,
-    "note": "Canonical Week 15 refreshed from one ESPN snapshot: schedule=1; priced markets=1. Fresh indicative CBS fallback quotes retain their own source and timestamp. Missing quotes remain null and are never carried forward as a mixed snapshot.",
+    "note": "Canonical Week 15: schedule=1/1; completed research=1/1; full-evidence=0; source-limited=1.",
     "deepDiveFullEvidenceCount": 0,
     "deepDiveSourceLimitedCount": 1,
     "marketSnapshotAt": "2026-12-07T13:23:25.234Z"
@@ -31,7 +31,7 @@
       "currentMoneyline": "Navy -108 / Army -112",
       "marketSource": "ESPN DraftKings",
       "modelSpread": "Pick",
-      "modelTotal": null,
+      "modelTotal": 38,
       "modelEdgeMagnitude": 1.3612104406043446,
       "finalExecutableEdge": null,
       "independentFootballFair": "Pick",
@@ -55,8 +55,8 @@
         "sourceObservedAt": "2026-12-06T01:22:12.719Z",
         "calibrationStatus": "prospective-week-initialization"
       },
-      "modelLean": null,
-      "modelGrade": null,
+      "modelLean": "Lean Navy",
+      "modelGrade": "Watch",
       "modelComponents": {
         "base": 1.5,
         "power": -0.11047619047619045,
@@ -322,8 +322,7 @@
           "architecture": "POWER_PLUS_ORTHOGONAL_RESIDUALS",
           "totalImpact": 0
         },
-        "sourceValid": false,
-        "coverageGate": "WITHHELD_COMPARABLE_TEAM_COVERAGE"
+        "sourceValid": true
       },
       "modelHomeMargin": 0.13878955939565546,
       "spreadLean": "Navy",
@@ -333,12 +332,12 @@
         "researchOnly": true,
         "promoted": false,
         "inputDates": {
-          "fpi": "2026-12-07T12:28:45.795Z",
+          "fpi": "2026-12-07T13:23:27.878Z",
           "phil": "2026-11-22",
-          "metrics": "2026-12-07T12:28:45.761Z",
+          "metrics": "2026-12-07T13:23:27.846Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
-        "computedAt": "2026-12-07T12:29:29.265Z",
+        "computedAt": "2026-12-07T13:24:19.773Z",
         "marketAnchorCandidate": {
           "homeMargin": 0.40347029781812405
         },
@@ -348,11 +347,11 @@
       },
       "modelComputation": {
         "version": "1.2-input-integrity",
-        "computedAt": "2026-12-07T12:29:29.265Z",
+        "computedAt": "2026-12-07T13:24:19.773Z",
         "inputDates": {
-          "fpi": "2026-12-07T12:28:45.795Z",
+          "fpi": "2026-12-07T13:23:27.878Z",
           "phil": "2026-11-22",
-          "metrics": "2026-12-07T12:28:45.761Z",
+          "metrics": "2026-12-07T13:23:27.846Z",
           "live": "2026-09-06T08:41:55-05:00"
         },
         "marketAnchorSource": "preserved-named-market-model",
@@ -446,7 +445,7 @@
   "runtimePersistence": {
     "status": "ACTIVE",
     "source": "https://cfb-betting-intelligence.netlify.app/",
-    "capturedAt": "2026-12-07T12:30:22.867Z",
+    "capturedAt": "2026-12-07T13:25:13.700Z",
     "selectedWeek": "Week 15",
     "modelPromotion": {
       "marketCount": 1,
@@ -461,11 +460,11 @@
   },
   "modelRuntime": {
     "week": 15,
-    "promotedGameCount": 0,
-    "totalPromotedGameCount": 0,
-    "independentGameCount": 0,
-    "rejectedFallbackCount": 1,
-    "generatedAt": "2026-12-07T12:29:29.156Z",
+    "promotedGameCount": 1,
+    "totalPromotedGameCount": 1,
+    "independentGameCount": 1,
+    "rejectedFallbackCount": 0,
+    "generatedAt": "2026-12-07T13:24:19.555Z",
     "status": "browser-governed-model-active",
     "note": "Only source-valid model outputs are promoted. Zero-information Pick/0.0 fallbacks are explicitly rejected; finalExecutableEdge remains separately gated."
   },
