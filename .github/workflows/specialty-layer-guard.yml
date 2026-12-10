@@ -4,8 +4,6 @@ name: CFB specialty layer guard
 on:
   # The full runtime handles all push events. Two pending workflows sharing
   # one writer lock cancel each other even with cancel-in-progress false.
-  schedule:
-    - cron: '7 * * * *'
   workflow_dispatch:
 
 permissions:
